@@ -267,6 +267,34 @@
         "Regio": "Oost-Vlaanderen Zone - Waasland",
         "Description": " DMA toegevoegd aan Sint-Niklaas",
         "Time": "02-12-2026 15:29:39"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "4 - IJsselland (VRIJ)",
+        "Description": "04-2807 PM toegevoegd aan Deventer",
+        "Time": "02-12-2026 16:02:42"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "RA-SW SIG toegevoegd aan Ranst",
+        "Time": "02-12-2026 16:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": " WTA-G toegevoegd aan Sint-Niklaas",
+        "Time": "02-12-2026 16:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": " DB toegevoegd aan Sint-Niklaas",
+        "Time": "02-12-2026 16:02:50"
       }
     ],
     "removed": [
@@ -458,6 +486,48 @@
         "Regio": "Oost-Vlaanderen Zone - Waasland",
         "Description": "NCON1 LBC verwijderd van Sint-Niklaas",
         "Time": "02-12-2026 15:29:39"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": "N11 LW 30 verwijderd van Sint-Niklaas",
+        "Time": "02-12-2026 16:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": "N14 DB verwijderd van Sint-Niklaas",
+        "Time": "02-12-2026 16:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": "N8 DB verwijderd van Sint-Niklaas",
+        "Time": "02-12-2026 16:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": "N26 RBA verwijderd van Sint-Niklaas",
+        "Time": "02-12-2026 16:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": "G2 HZA verwijderd van Sint-Niklaas",
+        "Time": "02-12-2026 16:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": "N24 HV verwijderd van Sint-Niklaas",
+        "Time": "02-12-2026 16:02:50"
       }
     ],
     "changed": [
@@ -663,6 +733,34 @@
         "Regio": "Oost-Vlaanderen Zone - Waasland",
         "Description": "'N23' omgenummerd naar ''",
         "Time": "02-12-2026 15:29:39"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "7 - Gelderland-Midden (VGGM)",
+        "Description": "07-1441: Bijzonderheden van 'GP. Bezetting: 8 personen' naar 'Bezetting: 8 personen' aangepast",
+        "Time": "02-12-2026 16:02:42"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": ": Bijzonderheden van '' naar 'Met Q-AQA-160' aangepast",
+        "Time": "02-12-2026 16:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": "SN-ZMW-1: Afkorting van 'HV' naar 'HV-KR' aangepast",
+        "Time": "02-12-2026 16:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": "SN-ZMW-1: TypeVoertuig van 'Hulpverleningsvoertuig' naar 'Hulpverleningsvoertuig (met kraan)' aangepast",
+        "Time": "02-12-2026 16:02:50"
       }
     ]
   },
