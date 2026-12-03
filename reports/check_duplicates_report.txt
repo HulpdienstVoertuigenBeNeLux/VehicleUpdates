@@ -126,7 +126,7 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,841  (of 10,236 total)
+  Records checked : 6,843  (of 10,238 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  556 value(s) affected
@@ -1722,7 +1722,7 @@
       Adres       : Leopoldsburg
       Hulpdienst  : Brandweer
       Roepnummer  : B21
-      Kenteken    : 
+      Kenteken    : 2-DRW-212
       Adres       : Andenne
       Hulpdienst  : Brandweer
       Roepnummer  : B21
@@ -2298,7 +2298,7 @@
       Adres       : Leuven
       Hulpdienst  : Brandweer
       Roepnummer  : C19
-      Kenteken    : 
+      Kenteken    : 2-AWJ-668
       Adres       : Ath
       Hulpdienst  : Brandweer
       Roepnummer  : C19
@@ -2752,12 +2752,8 @@
       Roepnummer  : C54
       Kenteken    : HDM-666
 
-  >> 'C6'  (3x)
+  >> 'C6'  (2x)
       Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : C6
-      Kenteken    : 
-      Adres       : Lennik
       Hulpdienst  : Brandweer
       Roepnummer  : C6
       Kenteken    : 
@@ -2872,7 +2868,7 @@
       Adres       : Leuven
       Hulpdienst  : Brandweer
       Roepnummer  : C9
-      Kenteken    : 
+      Kenteken    : 1-LTS-354
       Adres       : Leuze-en-Hainaut
       Hulpdienst  : Brandweer
       Roepnummer  : C9
@@ -3922,7 +3918,7 @@
       Adres       : Leuven
       Hulpdienst  : Brandweer
       Roepnummer  : L13
-      Kenteken    : 
+      Kenteken    : 1-LTE-565
 
   >> 'L14'  (3x)
       Adres       : Sint-Truiden
@@ -3946,7 +3942,7 @@
       Adres       : Leuven
       Hulpdienst  : Brandweer
       Roepnummer  : L15
-      Kenteken    : 
+      Kenteken    : 2-DWZ-900
 
   >> 'L16'  (2x)
       Adres       : Hasselt
@@ -4012,7 +4008,11 @@
       Roepnummer  : L20
       Kenteken    : 
 
-  >> 'L21'  (4x)
+  >> 'L21'  (5x)
+      Adres       : Leopoldsburg
+      Hulpdienst  : Brandweer
+      Roepnummer  : L21
+      Kenteken    : 2-ACE-680
       Adres       : Bilzen-Hoeselt
       Hulpdienst  : Brandweer
       Roepnummer  : L21
@@ -4486,7 +4486,7 @@
       Adres       : Leopoldsburg
       Hulpdienst  : Brandweer
       Roepnummer  : M21
-      Kenteken    : 
+      Kenteken    : 1-JUU-681
       Adres       : Bilzen-Hoeselt
       Hulpdienst  : Brandweer
       Roepnummer  : M21
@@ -4658,11 +4658,7 @@
       Roepnummer  : M65
       Kenteken    : 
 
-  >> 'M81'  (3x)
-      Adres       : Lennik
-      Hulpdienst  : Brandweer
-      Roepnummer  : M81
-      Kenteken    : 
+  >> 'M81'  (2x)
       Adres       : Maldegem
       Hulpdienst  : Brandweer
       Roepnummer  : M81
@@ -4898,7 +4894,7 @@
       Adres       : Leuven
       Hulpdienst  : Brandweer
       Roepnummer  : P16
-      Kenteken    : 
+      Kenteken    : 1-LTE-606
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : P16
@@ -5138,11 +5134,7 @@
       Roepnummer  : P30
       Kenteken    : SYJ-368
 
-  >> 'P31'  (5x)
-      Adres       : Lennik
-      Hulpdienst  : Brandweer
-      Roepnummer  : P31
-      Kenteken    : 
+  >> 'P31'  (4x)
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : P31
@@ -5186,7 +5178,7 @@
       Adres       : Lennik
       Hulpdienst  : Brandweer
       Roepnummer  : P33
-      Kenteken    : 
+      Kenteken    : 2-JTM-699
       Adres       : Opwijk
       Hulpdienst  : Brandweer
       Roepnummer  : P33
@@ -5708,7 +5700,7 @@
       Roepnummer  : S02
       Kenteken    : 2-GNK-896
 
-  >> 'S09'  (3x)
+  >> 'S09'  (4x)
       Adres       : Bilzen-Hoeselt
       Hulpdienst  : Brandweer
       Roepnummer  : S09
@@ -5721,6 +5713,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : S09
       Kenteken    : 1-JSA-662
+      Adres       : Lennik
+      Hulpdienst  : Brandweer
+      Roepnummer  : S09
+      Kenteken    : 1-KCV-188
 
   >> 'S1'  (6x)
       Adres       : Duffel
@@ -5828,7 +5824,7 @@
       Adres       : Leuven
       Hulpdienst  : Brandweer
       Roepnummer  : S13
-      Kenteken    : 
+      Kenteken    : 1-YNF-539
 
   >> 'S14'  (4x)
       Adres       : Hasselt
@@ -6190,16 +6186,6 @@
       Roepnummer  : S8
       Kenteken    : 
 
-  >> 'S9'  (2x)
-      Adres       : Lennik
-      Hulpdienst  : Brandweer
-      Roepnummer  : S9
-      Kenteken    : 
-      Adres       : Héliport
-      Hulpdienst  : Brandweer
-      Roepnummer  : S9
-      Kenteken    : JRV-331
-
   >> 'SH1'  (3x)
       Adres       : Ardooie
       Hulpdienst  : Brandweer
@@ -6261,6 +6247,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T01
       Kenteken    : 1-BYZ-933
+
+  >> 'T03'  (2x)
+      Adres       : Heusden-Zolder
+      Hulpdienst  : Brandweer
+      Roepnummer  : T03
+      Kenteken    : 1-BYZ-943
+      Adres       : Lennik
+      Hulpdienst  : Brandweer
+      Roepnummer  : T03
+      Kenteken    : 1-WUP-950
 
   >> 'T06'  (2x)
       Adres       : Herk-de-Stad
@@ -6420,7 +6416,7 @@
       Adres       : Leuven
       Hulpdienst  : Brandweer
       Roepnummer  : T15
-      Kenteken    : 
+      Kenteken    : 1-LTE-420
       Adres       : Tournai
       Hulpdienst  : Brandweer
       Roepnummer  : T15
@@ -6514,7 +6510,7 @@
       Adres       : Leopoldsburg
       Hulpdienst  : Brandweer
       Roepnummer  : T21
-      Kenteken    : 
+      Kenteken    : 1-JHV-844
       Adres       : Bilzen-Hoeselt
       Hulpdienst  : Brandweer
       Roepnummer  : T21
@@ -6588,11 +6584,7 @@
       Roepnummer  : T26
       Kenteken    : 1-JXH-990
 
-  >> 'T3'  (5x)
-      Adres       : Lennik
-      Hulpdienst  : Brandweer
-      Roepnummer  : T3
-      Kenteken    : 
+  >> 'T3'  (4x)
       Adres       : Mouscron
       Hulpdienst  : Brandweer
       Roepnummer  : T3
@@ -6870,7 +6862,7 @@
       Adres       : Asse
       Hulpdienst  : Brandweer
       Roepnummer  : T8
-      Kenteken    : 1-WUP-950
+      Kenteken    : 1-WUP-958
       Adres       : Tournai
       Hulpdienst  : Brandweer
       Roepnummer  : T8
