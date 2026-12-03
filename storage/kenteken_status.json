@@ -69536,19 +69536,6 @@
     "last_tenaamstelling_check_date": "2026-12-01",
     "aantal_zitplaatsen": "4"
   },
-  "K-082-SN": {
-    "expiry": "2027-02-19",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "08-113"
-    ],
-    "last_check_date": "2026-05-24",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2021-02-19",
-    "last_tenaamstelling_check_date": "2026-12-01",
-    "aantal_zitplaatsen": "4"
-  },
   "GFL-37-Z": {
     "expiry": "2027-07-05",
     "checked": true,
@@ -109175,5 +109162,18 @@
     "datum_tenaamstelling_dt": "2021-02-09",
     "last_tenaamstelling_check_date": "2026-12-02",
     "aantal_zitplaatsen": "6"
+  },
+  "KZJ-68-F": {
+    "expiry": "2027-09-25",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "08-113"
+    ],
+    "last_check_date": "2026-12-03",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-09-25",
+    "last_tenaamstelling_check_date": "2026-12-03",
+    "aantal_zitplaatsen": "4"
   }
 }
