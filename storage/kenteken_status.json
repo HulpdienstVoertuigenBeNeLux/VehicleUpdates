@@ -4875,30 +4875,6 @@
     "last_tenaamstelling_check_date": "2026-11-30",
     "aantal_zitplaatsen": null
   },
-  "92-T-045": {
-    "expiry": null,
-    "checked": true,
-    "unknown": true,
-    "roepnummers": [
-      "02-02BMH"
-    ],
-    "last_check_date": "2026-11-30",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": null,
-    "last_tenaamstelling_check_date": "2026-11-30"
-  },
-  "98-C-036": {
-    "expiry": null,
-    "checked": true,
-    "unknown": true,
-    "roepnummers": [
-      "02-VLH1"
-    ],
-    "last_check_date": "2026-11-30",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": null,
-    "last_tenaamstelling_check_date": "2026-11-30"
-  },
   "34-WGP-8": {
     "expiry": "None",
     "checked": true,
@@ -57593,19 +57569,6 @@
     "last_tenaamstelling_check_date": "2026-12-01",
     "aantal_zitplaatsen": "7"
   },
-  "82-HHZ-8": {
-    "expiry": "2027-03-01",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "22-3981"
-    ],
-    "last_check_date": "2026-05-24",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2024-03-01",
-    "last_tenaamstelling_check_date": "2026-12-01",
-    "aantal_zitplaatsen": "5"
-  },
   "2-ZSJ-21": {
     "expiry": "2027-03-24",
     "checked": true,
@@ -57631,32 +57594,6 @@
     "datum_tenaamstelling_dt": "2017-09-26",
     "last_tenaamstelling_check_date": "2026-12-01",
     "aantal_zitplaatsen": "7"
-  },
-  "80-HHZ-8": {
-    "expiry": "2027-08-31",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "22-4081"
-    ],
-    "last_check_date": "2026-09-01",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2024-02-23",
-    "last_tenaamstelling_check_date": "2026-12-01",
-    "aantal_zitplaatsen": "5"
-  },
-  "83-BR-GR": {
-    "expiry": "2027-01-11",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "22-4082"
-    ],
-    "last_check_date": "2026-05-24",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2020-03-02",
-    "last_tenaamstelling_check_date": "2026-12-01",
-    "aantal_zitplaatsen": "6"
   },
   "09-BPK-1": {
     "expiry": "2027-03-11",
@@ -109201,5 +109138,69 @@
     "datum_tenaamstelling_dt": "2026-07-22",
     "last_tenaamstelling_check_date": "2026-12-04",
     "aantal_zitplaatsen": "4"
+  },
+  "T-285-BJ": {
+    "expiry": "2027-07-21",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "22-3981"
+    ],
+    "last_check_date": "2026-12-04",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2023-07-21",
+    "last_tenaamstelling_check_date": "2026-12-04",
+    "aantal_zitplaatsen": "5"
+  },
+  "40-ZKH-9": {
+    "expiry": "2027-01-29",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "22-4001"
+    ],
+    "last_check_date": "2026-12-04",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2013-01-29",
+    "last_tenaamstelling_check_date": "2026-12-04",
+    "aantal_zitplaatsen": "5"
+  },
+  "T-286-BJ": {
+    "expiry": "2027-07-21",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "22-4081"
+    ],
+    "last_check_date": "2026-12-04",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2023-07-21",
+    "last_tenaamstelling_check_date": "2026-12-04",
+    "aantal_zitplaatsen": "5"
+  },
+  "G-815-KV": {
+    "expiry": "2027-11-06",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "22-4082"
+    ],
+    "last_check_date": "2026-12-04",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2019-11-06",
+    "last_tenaamstelling_check_date": "2026-12-04",
+    "aantal_zitplaatsen": "8"
+  },
+  "TEST": {
+    "expiry": null,
+    "checked": true,
+    "unknown": true,
+    "roepnummers": [
+      "TEST"
+    ],
+    "last_check_date": "2026-12-04",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": null,
+    "last_tenaamstelling_check_date": "2026-12-04"
   }
 }
