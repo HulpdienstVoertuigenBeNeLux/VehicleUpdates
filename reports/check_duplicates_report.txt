@@ -8,7 +8,7 @@
   Region: NL
 ================================================================================
 
-  Records checked : 11,155  (of 16,128 total)
+  Records checked : 11,157  (of 16,130 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  8 value(s) affected
@@ -126,10 +126,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,839  (of 10,234 total)
+  Records checked : 6,837  (of 10,232 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  552 value(s) affected
+  Duplicate Roepnummer  --  555 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -880,11 +880,15 @@
       Roepnummer  : A2
       Kenteken    : 
 
-  >> 'A201'  (2x)
+  >> 'A201'  (3x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A201
       Kenteken    : 
+      Adres       : Grâce-Hollogne
+      Hulpdienst  : Ambulance
+      Roepnummer  : A201
+      Kenteken    : 2-CCQ-101
       Adres       : Arlon
       Hulpdienst  : Ambulance
       Roepnummer  : A201
@@ -1468,7 +1472,7 @@
       Adres       : Lichtervelde
       Hulpdienst  : Brandweer
       Roepnummer  : AP1
-      Kenteken    : 
+      Kenteken    : 1-JXC-995
       Adres       : Meulebeke
       Hulpdienst  : Brandweer
       Roepnummer  : AP1
@@ -1790,16 +1794,6 @@
       Roepnummer  : B51
       Kenteken    : 
 
-  >> 'B6'  (2x)
-      Adres       : Melsele
-      Hulpdienst  : Brandweer
-      Roepnummer  : B6
-      Kenteken    : 
-      Adres       : Leuze-en-Hainaut
-      Hulpdienst  : Brandweer
-      Roepnummer  : B6
-      Kenteken    : 
-
   >> 'B61'  (2x)
       Adres       : Maasmechelen
       Hulpdienst  : Brandweer
@@ -1842,7 +1836,7 @@
       Roepnummer  : B7
       Kenteken    : 
 
-  >> 'BE1'  (13x)
+  >> 'BE1'  (14x)
       Adres       : Ardooie
       Hulpdienst  : Brandweer
       Roepnummer  : BE1
@@ -1863,6 +1857,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : BE1
       Kenteken    : 1-SAX-515
+      Adres       : Lichtervelde
+      Hulpdienst  : Brandweer
+      Roepnummer  : BE1
+      Kenteken    : 1-JLT-912
       Adres       : Pittem
       Hulpdienst  : Brandweer
       Roepnummer  : BE1
@@ -2342,7 +2340,7 @@
       Adres       : Liège
       Hulpdienst  : Brandweer
       Roepnummer  : C201
-      Kenteken    : 
+      Kenteken    : 2-FBJ-268
       Adres       : Arlon
       Hulpdienst  : Brandweer
       Roepnummer  : C201
@@ -2892,7 +2890,17 @@
       Roepnummer  : CTR211
       Kenteken    : 
 
-  >> 'CW1'  (14x)
+  >> 'CTR219'  (2x)
+      Adres       : Liège
+      Hulpdienst  : Brandweer
+      Roepnummer  : CTR219
+      Kenteken    : GEEN
+      Adres       : Sart Tilman
+      Hulpdienst  : Brandweer
+      Roepnummer  : CTR219
+      Kenteken    : 
+
+  >> 'CW1'  (15x)
       Adres       : Aarsele
       Hulpdienst  : Brandweer
       Roepnummer  : CW1
@@ -2913,6 +2921,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : CW1
       Kenteken    : 1-NLF-756
+      Adres       : Lichtervelde
+      Hulpdienst  : Brandweer
+      Roepnummer  : CW1
+      Kenteken    : 1-VQA-379
       Adres       : Meulebeke
       Hulpdienst  : Brandweer
       Roepnummer  : CW1
@@ -3283,6 +3295,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : E2
       Kenteken    : 
+
+  >> 'E204'  (2x)
+      Adres       : Liège
+      Hulpdienst  : Brandweer
+      Roepnummer  : E204
+      Kenteken    : 
+      Adres       : Bertrix
+      Hulpdienst  : Brandweer
+      Roepnummer  : E204
+      Kenteken    : 1-KGH-586
 
   >> 'E209'  (2x)
       Adres       : Liège
@@ -4906,6 +4928,16 @@
       Roepnummer  : P202
       Kenteken    : 
 
+  >> 'P205'  (2x)
+      Adres       : Liège
+      Hulpdienst  : Brandweer
+      Roepnummer  : P205
+      Kenteken    : 
+      Adres       : Bouillon
+      Hulpdienst  : Brandweer
+      Roepnummer  : P205
+      Kenteken    : 1-KGH-746
+
   >> 'P206'  (2x)
       Adres       : Oupeye
       Hulpdienst  : Brandweer
@@ -5362,7 +5394,7 @@
       Roepnummer  : PC1
       Kenteken    : 
 
-  >> 'PV1'  (12x)
+  >> 'PV1'  (13x)
       Adres       : Aarsele
       Hulpdienst  : Brandweer
       Roepnummer  : PV1
@@ -5383,6 +5415,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : PV1
       Kenteken    : 2-DHT-705
+      Adres       : Lichtervelde
+      Hulpdienst  : Brandweer
+      Roepnummer  : PV1
+      Kenteken    : 1-NBB-724
       Adres       : Meulebeke
       Hulpdienst  : Brandweer
       Roepnummer  : PV1
@@ -6146,7 +6182,7 @@
       Adres       : Lichtervelde
       Hulpdienst  : Brandweer
       Roepnummer  : SI1
-      Kenteken    : 
+      Kenteken    : 1-JXC-927
       Adres       : Roeselare
       Hulpdienst  : Brandweer
       Roepnummer  : SI1
@@ -6443,6 +6479,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T20
       Kenteken    : PVO-125
+
+  >> 'T207'  (2x)
+      Adres       : Liège
+      Hulpdienst  : Brandweer
+      Roepnummer  : T207
+      Kenteken    : 192-BEH
+      Adres       : Oupeye
+      Hulpdienst  : Brandweer
+      Roepnummer  : T207
+      Kenteken    : 
 
   >> 'T21'  (6x)
       Adres       : Leopoldsburg
@@ -6920,7 +6966,7 @@
       Adres       : Lichtervelde
       Hulpdienst  : Brandweer
       Roepnummer  : TW1
-      Kenteken    : 
+      Kenteken    : 1-YAT-304
       Adres       : Meulebeke
       Hulpdienst  : Brandweer
       Roepnummer  : TW1
