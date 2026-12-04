@@ -264,6 +264,18 @@
     "uitlaatemissieniveau": "EURO 5 G"
   },
   {
+    "kenteken": "01BPH2",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "81",
+    "geluidsniveau_stationair": "88",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2018/932D",
+    "nettomaximumvermogen": "206.00",
+    "toerental_geluidsniveau": "1425",
+    "uitlaatemissieniveau": "EURO VI D"
+  },
+  {
     "kenteken": "01BBF7",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -376,18 +388,6 @@
     "uitlaatemissieniveau": "EURO VI C",
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0"
-  },
-  {
-    "kenteken": "01BPH2",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "81",
-    "geluidsniveau_stationair": "88",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2018/932D",
-    "nettomaximumvermogen": "206.00",
-    "toerental_geluidsniveau": "1425",
-    "uitlaatemissieniveau": "EURO VI D"
   },
   {
     "kenteken": "01BPP6",
@@ -1842,6 +1842,20 @@
     "uitlaatemissieniveau": "EURO 4"
   },
   {
+    "kenteken": "07ZSP5",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "4.50",
+    "co2_uitstoot_gecombineerd": "119",
+    "geluidsniveau_stationair": "73",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*566/2011F",
+    "uitstoot_deeltjes_licht": "0.00014",
+    "nettomaximumvermogen": "77.00",
+    "toerental_geluidsniveau": "2375",
+    "uitlaatemissieniveau": "EURO 5 F"
+  },
+  {
     "kenteken": "07BBD3",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -2032,18 +2046,16 @@
     "brandstof_omschrijving": null
   },
   {
-    "kenteken": "07ZSP5",
+    "kenteken": "08BZR4",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "4.50",
-    "co2_uitstoot_gecombineerd": "119",
-    "geluidsniveau_stationair": "73",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*566/2011F",
-    "uitstoot_deeltjes_licht": "0.00014",
-    "nettomaximumvermogen": "77.00",
-    "toerental_geluidsniveau": "2375",
-    "uitlaatemissieniveau": "EURO 5 F"
+    "geluidsniveau_rijdend": "79",
+    "geluidsniveau_stationair": "85",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
+    "nettomaximumvermogen": "240.00",
+    "toerental_geluidsniveau": "1425",
+    "uitlaatemissieniveau": "EURO VI E"
   },
   {
     "kenteken": "08BDB2",
@@ -2243,18 +2255,6 @@
     "emissiecode_omschrijving": "6",
     "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
     "nettomaximumvermogen": "235.00",
-    "toerental_geluidsniveau": "1425",
-    "uitlaatemissieniveau": "EURO VI E"
-  },
-  {
-    "kenteken": "08BZR4",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "79",
-    "geluidsniveau_stationair": "85",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
-    "nettomaximumvermogen": "240.00",
     "toerental_geluidsniveau": "1425",
     "uitlaatemissieniveau": "EURO VI E"
   },
@@ -2598,6 +2598,20 @@
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0",
     "elektriciteitsverbruik_volledig_elektrisch": "0"
+  },
+  {
+    "kenteken": "1SBB73",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "7.40",
+    "co2_uitstoot_gecombineerd": "194",
+    "geluidsniveau_stationair": "81",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*566/2011G",
+    "uitstoot_deeltjes_licht": "0.00218",
+    "nettomaximumvermogen": "74.00",
+    "toerental_geluidsniveau": "2625",
+    "uitlaatemissieniveau": "EURO 5 G"
   },
   {
     "kenteken": "10BBD1",
@@ -3418,6 +3432,18 @@
     "uitlaatemissieniveau": "EURO 5 G"
   },
   {
+    "kenteken": "13BDJ3",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_zwaar": "2005/55*2008/74G",
+    "uitstoot_deeltjes_zwaar": "0.00700",
+    "nettomaximumvermogen": "219.00",
+    "uitlaatemissieniveau": "EURO V",
+    "actieradius_extern_oplaadbaar": "0",
+    "actieradius": "0"
+  },
+  {
     "kenteken": "13BBZ9",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -3437,18 +3463,6 @@
     "milieuklasse_eg_goedkeuring_zwaar": "2005/55*2008/74G",
     "uitstoot_deeltjes_zwaar": "0.00700",
     "nettomaximumvermogen": "188.00",
-    "uitlaatemissieniveau": "EURO V",
-    "actieradius_extern_oplaadbaar": "0",
-    "actieradius": "0"
-  },
-  {
-    "kenteken": "13BDJ3",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_zwaar": "2005/55*2008/74G",
-    "uitstoot_deeltjes_zwaar": "0.00700",
-    "nettomaximumvermogen": "219.00",
     "uitlaatemissieniveau": "EURO V",
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0"
@@ -5323,20 +5337,6 @@
     "uitlaatemissieniveau": "EURO 6 T"
   },
   {
-    "kenteken": "1SBB73",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "7.40",
-    "co2_uitstoot_gecombineerd": "194",
-    "geluidsniveau_stationair": "81",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*566/2011G",
-    "uitstoot_deeltjes_licht": "0.00218",
-    "nettomaximumvermogen": "74.00",
-    "toerental_geluidsniveau": "2625",
-    "uitlaatemissieniveau": "EURO 5 G"
-  },
-  {
     "kenteken": "1SHV68",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -5660,6 +5660,14 @@
     "uitlaatemissieniveau": "EURO 5 K"
   },
   {
+    "kenteken": "2VSZ99",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "co2_uitstoot_gecombineerd": "222",
+    "emissiecode_omschrijving": "5",
+    "nettomaximumvermogen": "140.00"
+  },
+  {
     "kenteken": "20BBP8",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -5926,6 +5934,20 @@
     "nettomaximumvermogen": "103.00",
     "toerental_geluidsniveau": "2375",
     "uitlaatemissieniveau": "EURO 5 G"
+  },
+  {
+    "kenteken": "21TVV5",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "4.50",
+    "co2_uitstoot_gecombineerd": "119",
+    "geluidsniveau_stationair": "73",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*692/2008F",
+    "uitstoot_deeltjes_licht": "0.00014",
+    "nettomaximumvermogen": "77.00",
+    "toerental_geluidsniveau": "2375",
+    "uitlaatemissieniveau": "EURO 5 F"
   },
   {
     "kenteken": "21BBS2",
@@ -6195,20 +6217,6 @@
     "emissiecode_omschrijving": "5",
     "nettomaximumvermogen": "75.00",
     "toerental_geluidsniveau": "2375"
-  },
-  {
-    "kenteken": "21TVV5",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "4.50",
-    "co2_uitstoot_gecombineerd": "119",
-    "geluidsniveau_stationair": "73",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*692/2008F",
-    "uitstoot_deeltjes_licht": "0.00014",
-    "nettomaximumvermogen": "77.00",
-    "toerental_geluidsniveau": "2375",
-    "uitlaatemissieniveau": "EURO 5 F"
   },
   {
     "kenteken": "21TZRS",
@@ -7813,6 +7821,18 @@
     "brandstof_omschrijving": null
   },
   {
+    "kenteken": "28BXK5",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "79",
+    "geluidsniveau_stationair": "77",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
+    "nettomaximumvermogen": "220.00",
+    "toerental_geluidsniveau": "1350",
+    "uitlaatemissieniveau": "EURO VI E"
+  },
+  {
     "kenteken": "28BBZ3",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -8056,18 +8076,6 @@
     "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
     "nettomaximumvermogen": "235.00",
     "toerental_geluidsniveau": "1425",
-    "uitlaatemissieniveau": "EURO VI E"
-  },
-  {
-    "kenteken": "28BXK5",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "79",
-    "geluidsniveau_stationair": "77",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
-    "nettomaximumvermogen": "220.00",
-    "toerental_geluidsniveau": "1350",
     "uitlaatemissieniveau": "EURO VI E"
   },
   {
@@ -8627,14 +8635,6 @@
     "uitstoot_deeltjes_licht": "0.04420",
     "nettomaximumvermogen": "84.00",
     "uitlaatemissieniveau": "EURO 4"
-  },
-  {
-    "kenteken": "2VSZ99",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "co2_uitstoot_gecombineerd": "222",
-    "emissiecode_omschrijving": "5",
-    "nettomaximumvermogen": "140.00"
   },
   {
     "kenteken": "2VZB45",
@@ -11022,6 +11022,18 @@
     "uitlaatemissieniveau": "EURO 5 F"
   },
   {
+    "kenteken": "39BGL8",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_stationair": "87",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*64/2012B",
+    "nettomaximumvermogen": "158.00",
+    "toerental_geluidsniveau": "1650",
+    "uitlaatemissieniveau": "EURO VI B",
+    "co2_emissieklasse": "1"
+  },
+  {
     "kenteken": "39BBG8",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -11055,18 +11067,6 @@
     "uitlaatemissieniveau": "EURO V",
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0"
-  },
-  {
-    "kenteken": "39BGL8",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_stationair": "87",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*64/2012B",
-    "nettomaximumvermogen": "158.00",
-    "toerental_geluidsniveau": "1650",
-    "uitlaatemissieniveau": "EURO VI B",
-    "co2_emissieklasse": "1"
   },
   {
     "kenteken": "39BHJ1",
@@ -11758,18 +11758,16 @@
     "uitlaatemissieniveau": "EURO 5 K"
   },
   {
-    "kenteken": "40ZKH9",
+    "kenteken": "40BXJ4",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "3.70",
-    "co2_uitstoot_gecombineerd": "96",
-    "geluidsniveau_stationair": "71",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*566/2011F",
-    "uitstoot_deeltjes_licht": "0.00095",
-    "nettomaximumvermogen": "66.00",
-    "toerental_geluidsniveau": "2540",
-    "uitlaatemissieniveau": "EURO 5 F"
+    "geluidsniveau_rijdend": "71",
+    "geluidsniveau_stationair": "82",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
+    "nettomaximumvermogen": "140.00",
+    "toerental_geluidsniveau": "2850",
+    "uitlaatemissieniveau": "EURO VI E"
   },
   {
     "kenteken": "40BBD5",
@@ -12043,18 +12041,6 @@
     "uitlaatemissieniveau": "EURO VI E"
   },
   {
-    "kenteken": "40BXJ4",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "71",
-    "geluidsniveau_stationair": "82",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
-    "nettomaximumvermogen": "140.00",
-    "toerental_geluidsniveau": "2850",
-    "uitlaatemissieniveau": "EURO VI E"
-  },
-  {
     "kenteken": "40BXP8",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -12109,6 +12095,20 @@
   {
     "kenteken": "40WKPK",
     "brandstof_omschrijving": null
+  },
+  {
+    "kenteken": "40ZKH9",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "3.70",
+    "co2_uitstoot_gecombineerd": "96",
+    "geluidsniveau_stationair": "71",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*566/2011F",
+    "uitstoot_deeltjes_licht": "0.00095",
+    "nettomaximumvermogen": "66.00",
+    "toerental_geluidsniveau": "2540",
+    "uitlaatemissieniveau": "EURO 5 F"
   },
   {
     "kenteken": "41BBG8",
@@ -15288,7 +15288,7 @@
     "brandstof_omschrijving": null
   },
   {
-    "kenteken": "52BFR5",
+    "kenteken": "52BGF2",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "emissiecode_omschrijving": "6",
@@ -15299,7 +15299,7 @@
     "actieradius": "0"
   },
   {
-    "kenteken": "52BGF2",
+    "kenteken": "52BFR5",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "emissiecode_omschrijving": "6",
@@ -18700,6 +18700,20 @@
     "uitlaatemissieniveau": "EURO 5"
   },
   {
+    "kenteken": "63BKG3",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "76",
+    "geluidsniveau_stationair": "82",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*627/2014C",
+    "nettomaximumvermogen": "239.00",
+    "toerental_geluidsniveau": "1725",
+    "uitlaatemissieniveau": "EURO VI C",
+    "actieradius_extern_oplaadbaar": "0",
+    "actieradius": "0"
+  },
+  {
     "kenteken": "63BBK3",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -18753,20 +18767,6 @@
     "nettomaximumvermogen": "184.00",
     "toerental_geluidsniveau": "1650",
     "uitlaatemissieniveau": "EURO VI B",
-    "actieradius_extern_oplaadbaar": "0",
-    "actieradius": "0"
-  },
-  {
-    "kenteken": "63BKG3",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "76",
-    "geluidsniveau_stationair": "82",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*627/2014C",
-    "nettomaximumvermogen": "239.00",
-    "toerental_geluidsniveau": "1725",
-    "uitlaatemissieniveau": "EURO VI C",
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0"
   },
@@ -18981,6 +18981,19 @@
     "uitlaatemissieniveau": "EURO 5"
   },
   {
+    "kenteken": "64BVL5",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "81",
+    "geluidsniveau_stationair": "89",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*627/2014C",
+    "nettomaximumvermogen": "331.00",
+    "toerental_geluidsniveau": "1425",
+    "uitlaatemissieniveau": "EURO VI C",
+    "co2_emissieklasse": "1"
+  },
+  {
     "kenteken": "64BBK6",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -19179,19 +19192,6 @@
     "nettomaximumvermogen": "235.00",
     "toerental_geluidsniveau": "1425",
     "uitlaatemissieniveau": "EURO VI E"
-  },
-  {
-    "kenteken": "64BVL5",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "81",
-    "geluidsniveau_stationair": "89",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*627/2014C",
-    "nettomaximumvermogen": "331.00",
-    "toerental_geluidsniveau": "1425",
-    "uitlaatemissieniveau": "EURO VI C",
-    "co2_emissieklasse": "1"
   },
   {
     "kenteken": "64BXB3",
@@ -19517,6 +19517,20 @@
     "brandstof_omschrijving": null
   },
   {
+    "kenteken": "66BJX6",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "80",
+    "geluidsniveau_stationair": "86",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*627/2014A",
+    "nettomaximumvermogen": "200.00",
+    "toerental_geluidsniveau": "1650",
+    "uitlaatemissieniveau": "EURO VI A",
+    "actieradius_extern_oplaadbaar": "0",
+    "actieradius": "0"
+  },
+  {
     "kenteken": "66BBF9",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -19549,20 +19563,6 @@
     "nettomaximumvermogen": "213.00",
     "toerental_geluidsniveau": "1650",
     "uitlaatemissieniveau": "EURO VI B",
-    "actieradius_extern_oplaadbaar": "0",
-    "actieradius": "0"
-  },
-  {
-    "kenteken": "66BJX6",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "80",
-    "geluidsniveau_stationair": "86",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*627/2014A",
-    "nettomaximumvermogen": "200.00",
-    "toerental_geluidsniveau": "1650",
-    "uitlaatemissieniveau": "EURO VI A",
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0"
   },
@@ -19708,6 +19708,20 @@
   {
     "kenteken": "66WNHV",
     "brandstof_omschrijving": null
+  },
+  {
+    "kenteken": "67ZFD7",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "3.70",
+    "co2_uitstoot_gecombineerd": "96",
+    "geluidsniveau_stationair": "71",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*566/2011F",
+    "uitstoot_deeltjes_licht": "0.00095",
+    "nettomaximumvermogen": "66.00",
+    "toerental_geluidsniveau": "2540",
+    "uitlaatemissieniveau": "EURO 5 F"
   },
   {
     "kenteken": "67BBV4",
@@ -19882,20 +19896,6 @@
   {
     "kenteken": "67WRNG",
     "brandstof_omschrijving": null
-  },
-  {
-    "kenteken": "67ZFD7",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "3.70",
-    "co2_uitstoot_gecombineerd": "96",
-    "geluidsniveau_stationair": "71",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*566/2011F",
-    "uitstoot_deeltjes_licht": "0.00095",
-    "nettomaximumvermogen": "66.00",
-    "toerental_geluidsniveau": "2540",
-    "uitlaatemissieniveau": "EURO 5 F"
   },
   {
     "kenteken": "68BDL6",
@@ -21939,6 +21939,18 @@
     "toerental_geluidsniveau": "2625"
   },
   {
+    "kenteken": "76BZR1",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "79",
+    "geluidsniveau_stationair": "87",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
+    "nettomaximumvermogen": "220.00",
+    "toerental_geluidsniveau": "1350",
+    "uitlaatemissieniveau": "EURO VI E"
+  },
+  {
     "kenteken": "76BBHG",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -22167,18 +22179,6 @@
     "uitlaatemissieniveau": "EURO VI E"
   },
   {
-    "kenteken": "76BZR1",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "79",
-    "geluidsniveau_stationair": "87",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
-    "nettomaximumvermogen": "220.00",
-    "toerental_geluidsniveau": "1350",
-    "uitlaatemissieniveau": "EURO VI E"
-  },
-  {
     "kenteken": "76WKRR",
     "brandstof_omschrijving": null
   },
@@ -22199,6 +22199,18 @@
     "nettomaximumvermogen": "55.00",
     "toerental_geluidsniveau": "3150",
     "uitlaatemissieniveau": "EURO 5 F"
+  },
+  {
+    "kenteken": "77BZR1",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "79",
+    "geluidsniveau_stationair": "87",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
+    "nettomaximumvermogen": "220.00",
+    "toerental_geluidsniveau": "1350",
+    "uitlaatemissieniveau": "EURO VI E"
   },
   {
     "kenteken": "77BBL7",
@@ -22449,18 +22461,6 @@
     "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2022/2383E",
     "nettomaximumvermogen": "240.00",
     "toerental_geluidsniveau": "1425",
-    "uitlaatemissieniveau": "EURO VI E"
-  },
-  {
-    "kenteken": "77BZR1",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "79",
-    "geluidsniveau_stationair": "87",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
-    "nettomaximumvermogen": "220.00",
-    "toerental_geluidsniveau": "1350",
     "uitlaatemissieniveau": "EURO VI E"
   },
   {
@@ -23598,6 +23598,21 @@
     "uitlaatemissieniveau": "EURO 5 K"
   },
   {
+    "kenteken": "8XPR20",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "8.00",
+    "co2_uitstoot_gecombineerd": "211",
+    "geluidsniveau_rijdend": "73",
+    "geluidsniveau_stationair": "74",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*195/2013K",
+    "uitstoot_deeltjes_licht": "0.00039",
+    "nettomaximumvermogen": "103.00",
+    "toerental_geluidsniveau": "2375",
+    "uitlaatemissieniveau": "EURO 5 K"
+  },
+  {
     "kenteken": "80BDB9",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -23853,14 +23868,6 @@
     "uitlaatemissieniveau": "EURO 4"
   },
   {
-    "kenteken": "81BBD5",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "emissiecode_omschrijving": "5",
-    "nettomaximumvermogen": "248.00",
-    "uitlaatemissieniveau": "EURO V"
-  },
-  {
     "kenteken": "81BBJ4",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -23868,18 +23875,6 @@
     "milieuklasse_eg_goedkeuring_zwaar": "2005/55*2006/51G",
     "uitstoot_deeltjes_zwaar": "0.01200",
     "nettomaximumvermogen": "225.00",
-    "uitlaatemissieniveau": "EURO V",
-    "actieradius_extern_oplaadbaar": "0",
-    "actieradius": "0"
-  },
-  {
-    "kenteken": "81BDH3",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_zwaar": "2005/55*2008/74G",
-    "uitstoot_deeltjes_zwaar": "0.01300",
-    "nettomaximumvermogen": "184.00",
     "uitlaatemissieniveau": "EURO V",
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0"
@@ -23893,6 +23888,38 @@
     "nettomaximumvermogen": "175.00",
     "uitlaatemissieniveau": "EURO VI A",
     "co2_emissieklasse": "1"
+  },
+  {
+    "kenteken": "81BPG6",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "82",
+    "geluidsniveau_stationair": "80",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2018/932D",
+    "nettomaximumvermogen": "355.00",
+    "toerental_geluidsniveau": "1200",
+    "uitlaatemissieniveau": "EURO VI D"
+  },
+  {
+    "kenteken": "81BBD5",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "emissiecode_omschrijving": "5",
+    "nettomaximumvermogen": "248.00",
+    "uitlaatemissieniveau": "EURO V"
+  },
+  {
+    "kenteken": "81BDH3",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_zwaar": "2005/55*2008/74G",
+    "uitstoot_deeltjes_zwaar": "0.01300",
+    "nettomaximumvermogen": "184.00",
+    "uitlaatemissieniveau": "EURO V",
+    "actieradius_extern_oplaadbaar": "0",
+    "actieradius": "0"
   },
   {
     "kenteken": "81BDX2",
@@ -24038,18 +24065,6 @@
     "nettomaximumvermogen": "200.00",
     "toerental_geluidsniveau": "1350",
     "uitlaatemissieniveau": "EURO VI C"
-  },
-  {
-    "kenteken": "81BPG6",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "82",
-    "geluidsniveau_stationair": "80",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2018/932D",
-    "nettomaximumvermogen": "355.00",
-    "toerental_geluidsniveau": "1200",
-    "uitlaatemissieniveau": "EURO VI D"
   },
   {
     "kenteken": "81BPP6",
@@ -26667,21 +26682,6 @@
     "uitlaatemissieniveau": "EURO 5 K"
   },
   {
-    "kenteken": "8XPR20",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "8.00",
-    "co2_uitstoot_gecombineerd": "211",
-    "geluidsniveau_rijdend": "73",
-    "geluidsniveau_stationair": "74",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*195/2013K",
-    "uitstoot_deeltjes_licht": "0.00039",
-    "nettomaximumvermogen": "103.00",
-    "toerental_geluidsniveau": "2375",
-    "uitlaatemissieniveau": "EURO 5 K"
-  },
-  {
     "kenteken": "8ZRF27",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -27132,6 +27132,31 @@
     "nettomaximumvermogen": "55.00",
     "toerental_geluidsniveau": "2375",
     "uitlaatemissieniveau": "EURO 6 W"
+  },
+  {
+    "kenteken": "9VKP57",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_stationair": "81",
+    "emissiecode_omschrijving": "5",
+    "uitstoot_deeltjes_licht": "0.00100",
+    "nettomaximumvermogen": "140.00",
+    "toerental_geluidsniveau": "3000"
+  },
+  {
+    "kenteken": "9XTB16",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "8.00",
+    "co2_uitstoot_gecombineerd": "211",
+    "geluidsniveau_rijdend": "73",
+    "geluidsniveau_stationair": "74",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*195/2013K",
+    "uitstoot_deeltjes_licht": "0.00039",
+    "nettomaximumvermogen": "103.00",
+    "toerental_geluidsniveau": "2375",
+    "uitlaatemissieniveau": "EURO 5 K"
   },
   {
     "kenteken": "90BBF5",
@@ -30106,36 +30131,11 @@
     "nettomaximumvermogen": "140.00"
   },
   {
-    "kenteken": "9VKP57",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_stationair": "81",
-    "emissiecode_omschrijving": "5",
-    "uitstoot_deeltjes_licht": "0.00100",
-    "nettomaximumvermogen": "140.00",
-    "toerental_geluidsniveau": "3000"
-  },
-  {
     "kenteken": "9XND77",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "brandstofverbruik_gecombineerd": "8.00",
     "co2_uitstoot_gecombineerd": "211",
-    "geluidsniveau_stationair": "74",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*195/2013K",
-    "uitstoot_deeltjes_licht": "0.00039",
-    "nettomaximumvermogen": "103.00",
-    "toerental_geluidsniveau": "2375",
-    "uitlaatemissieniveau": "EURO 5 K"
-  },
-  {
-    "kenteken": "9XTB16",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "8.00",
-    "co2_uitstoot_gecombineerd": "211",
-    "geluidsniveau_rijdend": "73",
     "geluidsniveau_stationair": "74",
     "emissiecode_omschrijving": "5",
     "milieuklasse_eg_goedkeuring_licht": "715/2007*195/2013K",
@@ -30313,6 +30313,31 @@
     "uitlaatemissieniveau": "EURO 5 K"
   },
   {
+    "kenteken": "BB081V",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "79",
+    "geluidsniveau_stationair": "87",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
+    "nettomaximumvermogen": "460.00",
+    "toerental_geluidsniveau": "1200",
+    "uitlaatemissieniveau": "EURO VI E"
+  },
+  {
+    "kenteken": "BB240X",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "75",
+    "geluidsniveau_stationair": "87",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
+    "nettomaximumvermogen": "235.00",
+    "toerental_geluidsniveau": "1350",
+    "uitlaatemissieniveau": "EURO VI E",
+    "co2_emissieklasse": "1"
+  },
+  {
     "kenteken": "BB002S",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -30465,18 +30490,6 @@
     "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
     "nettomaximumvermogen": "220.00",
     "toerental_geluidsniveau": "1350",
-    "uitlaatemissieniveau": "EURO VI E"
-  },
-  {
-    "kenteken": "BB081V",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "79",
-    "geluidsniveau_stationair": "87",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
-    "nettomaximumvermogen": "460.00",
-    "toerental_geluidsniveau": "1200",
     "uitlaatemissieniveau": "EURO VI E"
   },
   {
@@ -30673,19 +30686,6 @@
     "nettomaximumvermogen": "315.00",
     "toerental_geluidsniveau": "1300",
     "uitlaatemissieniveau": "EURO VI E"
-  },
-  {
-    "kenteken": "BB240X",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_rijdend": "75",
-    "geluidsniveau_stationair": "87",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2019/1939E",
-    "nettomaximumvermogen": "235.00",
-    "toerental_geluidsniveau": "1350",
-    "uitlaatemissieniveau": "EURO VI E",
-    "co2_emissieklasse": "1"
   },
   {
     "kenteken": "BB248V",
@@ -32280,6 +32280,17 @@
     "uitlaatemissieniveau": "EURO 1"
   },
   {
+    "kenteken": "BD695P",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_stationair": "85",
+    "emissiecode_omschrijving": "4",
+    "milieuklasse_eg_goedkeuring_zwaar": "2005/55*2005/78B",
+    "nettomaximumvermogen": "302.00",
+    "toerental_geluidsniveau": "1425",
+    "uitlaatemissieniveau": "EURO IV"
+  },
+  {
     "kenteken": "BD004T",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -33547,17 +33558,6 @@
     "toerental_geluidsniveau": "2625",
     "uitlaatemissieniveau": "EURO VI E",
     "co2_emissieklasse": "1"
-  },
-  {
-    "kenteken": "BD695P",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "geluidsniveau_stationair": "85",
-    "emissiecode_omschrijving": "4",
-    "milieuklasse_eg_goedkeuring_zwaar": "2005/55*2005/78B",
-    "nettomaximumvermogen": "302.00",
-    "toerental_geluidsniveau": "1425",
-    "uitlaatemissieniveau": "EURO IV"
   },
   {
     "kenteken": "BD720X",
@@ -34844,6 +34844,14 @@
     "co2_emissieklasse": "1"
   },
   {
+    "kenteken": "BRHD65",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "emissiecode_omschrijving": "0",
+    "nettomaximumvermogen": "96.00",
+    "co2_emissieklasse": "1"
+  },
+  {
     "kenteken": "BRBF10",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -34921,14 +34929,6 @@
     "emissiecode_omschrijving": "3",
     "nettomaximumvermogen": "180.00",
     "uitlaatemissieniveau": "EURO 3"
-  },
-  {
-    "kenteken": "BRHD65",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "emissiecode_omschrijving": "0",
-    "nettomaximumvermogen": "96.00",
-    "co2_emissieklasse": "1"
   },
   {
     "kenteken": "BRHP99",
@@ -35348,6 +35348,14 @@
     "nettomaximumvermogen": "96.00"
   },
   {
+    "kenteken": "BTLH98",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "emissiecode_omschrijving": "4",
+    "nettomaximumvermogen": "188.00",
+    "uitlaatemissieniveau": "EURO 4"
+  },
+  {
     "kenteken": "BTBF04",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -35637,14 +35645,6 @@
   },
   {
     "kenteken": "BTJJ50",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "emissiecode_omschrijving": "4",
-    "nettomaximumvermogen": "188.00",
-    "uitlaatemissieniveau": "EURO 4"
-  },
-  {
-    "kenteken": "BTLH98",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "emissiecode_omschrijving": "4",
@@ -36697,6 +36697,14 @@
     "nettomaximumvermogen": "184.00",
     "uitlaatemissieniveau": "EEV",
     "co2_emissieklasse": "1"
+  },
+  {
+    "kenteken": "BXRS53",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "emissiecode_omschrijving": "4",
+    "nettomaximumvermogen": "270.00",
+    "uitlaatemissieniveau": "EURO 4"
   },
   {
     "kenteken": "BX89YH",
@@ -37797,14 +37805,6 @@
     "nettomaximumvermogen": "225.00",
     "uitlaatemissieniveau": "EURO 5",
     "co2_emissieklasse": "1"
-  },
-  {
-    "kenteken": "BXRS53",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "emissiecode_omschrijving": "4",
-    "nettomaximumvermogen": "270.00",
-    "uitlaatemissieniveau": "EURO 4"
   },
   {
     "kenteken": "BXRS78",
@@ -39581,21 +39581,61 @@
     "nominaal_continu_maximumvermogen": "1.70"
   },
   {
-    "kenteken": "G815KV",
+    "kenteken": "G079TL",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "5.90",
-    "co2_uitstoot_gecombineerd": "156",
-    "geluidsniveau_rijdend": "70",
-    "geluidsniveau_stationair": "80",
+    "brandstofverbruik_gecombineerd": "9.50",
+    "co2_uitstoot_gecombineerd": "249",
+    "geluidsniveau_rijdend": "71",
+    "geluidsniveau_stationair": "81",
     "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832DG",
-    "nettomaximumvermogen": "100.00",
-    "toerental_geluidsniveau": "3300",
-    "emis_deeltjes_type1_wltp": "0.87",
-    "emissie_co2_gecombineerd_wltp": "194",
-    "brandstof_verbruik_gecombineerd_wltp": "7.400",
-    "uitlaatemissieniveau": "EURO 6 DG"
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2017/1347D",
+    "nettomaximumvermogen": "140.00",
+    "toerental_geluidsniveau": "2850",
+    "uitlaatemissieniveau": "EURO VI D"
+  },
+  {
+    "kenteken": "G200SP",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "7.70",
+    "co2_uitstoot_gecombineerd": "202",
+    "geluidsniveau_rijdend": "68",
+    "geluidsniveau_stationair": "78",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2016/646Y",
+    "uitstoot_deeltjes_licht": "0.00159",
+    "nettomaximumvermogen": "130.00",
+    "toerental_geluidsniveau": "2375",
+    "uitlaatemissieniveau": "EURO 6 Y"
+  },
+  {
+    "kenteken": "G809TP",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "9.50",
+    "co2_uitstoot_gecombineerd": "249",
+    "geluidsniveau_rijdend": "71",
+    "geluidsniveau_stationair": "81",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2017/2400D",
+    "nettomaximumvermogen": "140.00",
+    "toerental_geluidsniveau": "2850",
+    "uitlaatemissieniveau": "EURO VI D"
+  },
+  {
+    "kenteken": "G810TP",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "9.50",
+    "co2_uitstoot_gecombineerd": "249",
+    "geluidsniveau_rijdend": "71",
+    "geluidsniveau_stationair": "81",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2017/2400D",
+    "nettomaximumvermogen": "140.00",
+    "toerental_geluidsniveau": "2850",
+    "uitlaatemissieniveau": "EURO VI D"
   },
   {
     "kenteken": "G015LX",
@@ -39776,20 +39816,6 @@
     "uitlaatemissieniveau": "EURO 4"
   },
   {
-    "kenteken": "G079TL",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "9.50",
-    "co2_uitstoot_gecombineerd": "249",
-    "geluidsniveau_rijdend": "71",
-    "geluidsniveau_stationair": "81",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2017/1347D",
-    "nettomaximumvermogen": "140.00",
-    "toerental_geluidsniveau": "2850",
-    "uitlaatemissieniveau": "EURO VI D"
-  },
-  {
     "kenteken": "G087DK",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -39930,21 +39956,6 @@
     "nettomaximumvermogen": "140.00",
     "toerental_geluidsniveau": "2850",
     "uitlaatemissieniveau": "EURO VI D"
-  },
-  {
-    "kenteken": "G200SP",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "7.70",
-    "co2_uitstoot_gecombineerd": "202",
-    "geluidsniveau_rijdend": "68",
-    "geluidsniveau_stationair": "78",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2016/646Y",
-    "uitstoot_deeltjes_licht": "0.00159",
-    "nettomaximumvermogen": "130.00",
-    "toerental_geluidsniveau": "2375",
-    "uitlaatemissieniveau": "EURO 6 Y"
   },
   {
     "kenteken": "G202VH",
@@ -40389,34 +40400,6 @@
     "uitlaatemissieniveau": "EURO 6 DG"
   },
   {
-    "kenteken": "G809TP",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "9.50",
-    "co2_uitstoot_gecombineerd": "249",
-    "geluidsniveau_rijdend": "71",
-    "geluidsniveau_stationair": "81",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2017/2400D",
-    "nettomaximumvermogen": "140.00",
-    "toerental_geluidsniveau": "2850",
-    "uitlaatemissieniveau": "EURO VI D"
-  },
-  {
-    "kenteken": "G810TP",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "9.50",
-    "co2_uitstoot_gecombineerd": "249",
-    "geluidsniveau_rijdend": "71",
-    "geluidsniveau_stationair": "81",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2017/2400D",
-    "nettomaximumvermogen": "140.00",
-    "toerental_geluidsniveau": "2850",
-    "uitlaatemissieniveau": "EURO VI D"
-  },
-  {
     "kenteken": "G812KV",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -40431,6 +40414,23 @@
     "emis_deeltjes_type1_wltp": "0.87",
     "emissie_co2_gecombineerd_wltp": "197",
     "brandstof_verbruik_gecombineerd_wltp": "7.500",
+    "uitlaatemissieniveau": "EURO 6 DG"
+  },
+  {
+    "kenteken": "G815KV",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "5.90",
+    "co2_uitstoot_gecombineerd": "156",
+    "geluidsniveau_rijdend": "70",
+    "geluidsniveau_stationair": "80",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832DG",
+    "nettomaximumvermogen": "100.00",
+    "toerental_geluidsniveau": "3300",
+    "emis_deeltjes_type1_wltp": "0.87",
+    "emissie_co2_gecombineerd_wltp": "194",
+    "brandstof_verbruik_gecombineerd_wltp": "7.400",
     "uitlaatemissieniveau": "EURO 6 DG"
   },
   {
@@ -41597,6 +41597,22 @@
     "uitlaatemissieniveau": "EURO VI E"
   },
   {
+    "kenteken": "GG837X",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Benzine",
+    "brandstofverbruik_gecombineerd": "4.10",
+    "co2_uitstoot_gecombineerd": "95",
+    "geluidsniveau_rijdend": "71",
+    "geluidsniveau_stationair": "78",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*136/2014J",
+    "nettomaximumvermogen": "44.00",
+    "toerental_geluidsniveau": "3750",
+    "uitlaatemissieniveau": "EURO 5 J",
+    "actieradius_extern_oplaadbaar": "0",
+    "actieradius": "0"
+  },
+  {
     "kenteken": "GG073K",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Benzine",
@@ -41714,22 +41730,6 @@
   },
   {
     "kenteken": "GG803P",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Benzine",
-    "brandstofverbruik_gecombineerd": "4.10",
-    "co2_uitstoot_gecombineerd": "95",
-    "geluidsniveau_rijdend": "71",
-    "geluidsniveau_stationair": "78",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*136/2014J",
-    "nettomaximumvermogen": "44.00",
-    "toerental_geluidsniveau": "3750",
-    "uitlaatemissieniveau": "EURO 5 J",
-    "actieradius_extern_oplaadbaar": "0",
-    "actieradius": "0"
-  },
-  {
-    "kenteken": "GG837X",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Benzine",
     "brandstofverbruik_gecombineerd": "4.10",
@@ -51562,6 +51562,40 @@
     "uitlaatemissieniveau": "AX"
   },
   {
+    "kenteken": "J484VN",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "6.40",
+    "co2_uitstoot_gecombineerd": "170",
+    "geluidsniveau_rijdend": "70",
+    "geluidsniveau_stationair": "80",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832DG",
+    "nettomaximumvermogen": "100.00",
+    "toerental_geluidsniveau": "3300",
+    "emis_deeltjes_type1_wltp": "0.86",
+    "emissie_co2_gecombineerd_wltp": "210",
+    "brandstof_verbruik_gecombineerd_wltp": "8.000",
+    "uitlaatemissieniveau": "EURO 6 DG"
+  },
+  {
+    "kenteken": "J923SX",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Benzine",
+    "brandstofverbruik_gecombineerd": "4.60",
+    "co2_uitstoot_gecombineerd": "105",
+    "geluidsniveau_rijdend": "69",
+    "geluidsniveau_stationair": "73",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832DG",
+    "nettomaximumvermogen": "70.00",
+    "toerental_geluidsniveau": "3750",
+    "emis_deeltjes_type1_wltp": "0.00",
+    "emissie_co2_gecombineerd_wltp": "127",
+    "brandstof_verbruik_gecombineerd_wltp": "5.600",
+    "uitlaatemissieniveau": "EURO 6 DG"
+  },
+  {
     "kenteken": "J012HP",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Benzine",
@@ -52943,23 +52977,6 @@
     "uitlaatemissieniveau": "EURO 6 DG"
   },
   {
-    "kenteken": "J484VN",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "6.40",
-    "co2_uitstoot_gecombineerd": "170",
-    "geluidsniveau_rijdend": "70",
-    "geluidsniveau_stationair": "80",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832DG",
-    "nettomaximumvermogen": "100.00",
-    "toerental_geluidsniveau": "3300",
-    "emis_deeltjes_type1_wltp": "0.86",
-    "emissie_co2_gecombineerd_wltp": "210",
-    "brandstof_verbruik_gecombineerd_wltp": "8.000",
-    "uitlaatemissieniveau": "EURO 6 DG"
-  },
-  {
     "kenteken": "J485VN",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -54047,23 +54064,6 @@
     "emis_deeltjes_type1_wltp": "0.48",
     "emissie_co2_gecombineerd_wltp": "139",
     "brandstof_verbruik_gecombineerd_wltp": "6.100",
-    "uitlaatemissieniveau": "EURO 6 DG"
-  },
-  {
-    "kenteken": "J923SX",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Benzine",
-    "brandstofverbruik_gecombineerd": "4.60",
-    "co2_uitstoot_gecombineerd": "105",
-    "geluidsniveau_rijdend": "69",
-    "geluidsniveau_stationair": "73",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832DG",
-    "nettomaximumvermogen": "70.00",
-    "toerental_geluidsniveau": "3750",
-    "emis_deeltjes_type1_wltp": "0.00",
-    "emissie_co2_gecombineerd_wltp": "127",
-    "brandstof_verbruik_gecombineerd_wltp": "5.600",
     "uitlaatemissieniveau": "EURO 6 DG"
   },
   {
@@ -66352,6 +66352,20 @@
     "uitlaatemissieniveau": "EURO VI E"
   },
   {
+    "kenteken": "L568NL",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "9.50",
+    "co2_uitstoot_gecombineerd": "249",
+    "geluidsniveau_rijdend": "71",
+    "geluidsniveau_stationair": "81",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2018/932D",
+    "nettomaximumvermogen": "140.00",
+    "toerental_geluidsniveau": "2850",
+    "uitlaatemissieniveau": "EURO VI D"
+  },
+  {
     "kenteken": "L006ZK",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -67430,20 +67444,6 @@
   },
   {
     "kenteken": "L567NL",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "9.50",
-    "co2_uitstoot_gecombineerd": "249",
-    "geluidsniveau_rijdend": "71",
-    "geluidsniveau_stationair": "81",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2018/932D",
-    "nettomaximumvermogen": "140.00",
-    "toerental_geluidsniveau": "2850",
-    "uitlaatemissieniveau": "EURO VI D"
-  },
-  {
-    "kenteken": "L568NL",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "brandstofverbruik_gecombineerd": "9.50",
@@ -73557,7 +73557,7 @@
     "uitlaatemissieniveau": "EURO 6 W"
   },
   {
-    "kenteken": "PG371Z",
+    "kenteken": "PG372Z",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "brandstofverbruik_gecombineerd": "6.00",
@@ -73572,7 +73572,7 @@
     "uitlaatemissieniveau": "EURO 6 W"
   },
   {
-    "kenteken": "PG372Z",
+    "kenteken": "PG371Z",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "brandstofverbruik_gecombineerd": "6.00",
@@ -74247,6 +74247,20 @@
     "uitlaatemissieniveau": "EURO 6 W"
   },
   {
+    "kenteken": "PX601V",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "4.50",
+    "co2_uitstoot_gecombineerd": "117",
+    "geluidsniveau_rijdend": "70",
+    "geluidsniveau_stationair": "73",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2016/646W",
+    "nettomaximumvermogen": "110.00",
+    "toerental_geluidsniveau": "2375",
+    "uitlaatemissieniveau": "EURO 6 W"
+  },
+  {
     "kenteken": "PX029Z",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -74469,20 +74483,6 @@
     "uitstoot_deeltjes_licht": "0.00070",
     "nettomaximumvermogen": "120.00",
     "toerental_geluidsniveau": "2850",
-    "uitlaatemissieniveau": "EURO 6 W"
-  },
-  {
-    "kenteken": "PX601V",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "4.50",
-    "co2_uitstoot_gecombineerd": "117",
-    "geluidsniveau_rijdend": "70",
-    "geluidsniveau_stationair": "73",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2016/646W",
-    "nettomaximumvermogen": "110.00",
-    "toerental_geluidsniveau": "2375",
     "uitlaatemissieniveau": "EURO 6 W"
   },
   {
@@ -76676,7 +76676,7 @@
     "uitlaatemissieniveau": "EURO 6 AP"
   },
   {
-    "kenteken": "RB414Z",
+    "kenteken": "RB415Z",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "brandstofverbruik_gecombineerd": "3.50",
@@ -76690,7 +76690,7 @@
     "uitlaatemissieniveau": "EURO 6 W"
   },
   {
-    "kenteken": "RB415Z",
+    "kenteken": "RB414Z",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "brandstofverbruik_gecombineerd": "3.50",
@@ -77232,6 +77232,21 @@
     "uitlaatemissieniveau": "EURO 6 W"
   },
   {
+    "kenteken": "RK924X",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "7.40",
+    "co2_uitstoot_gecombineerd": "194",
+    "geluidsniveau_rijdend": "70",
+    "geluidsniveau_stationair": "75",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2017/1151W",
+    "uitstoot_deeltjes_licht": "0.00061",
+    "nettomaximumvermogen": "130.00",
+    "toerental_geluidsniveau": "2550",
+    "uitlaatemissieniveau": "EURO 6 W"
+  },
+  {
     "kenteken": "RK061D",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -77321,21 +77336,6 @@
   },
   {
     "kenteken": "RK923X",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "7.40",
-    "co2_uitstoot_gecombineerd": "194",
-    "geluidsniveau_rijdend": "70",
-    "geluidsniveau_stationair": "75",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2017/1151W",
-    "uitstoot_deeltjes_licht": "0.00061",
-    "nettomaximumvermogen": "130.00",
-    "toerental_geluidsniveau": "2550",
-    "uitlaatemissieniveau": "EURO 6 W"
-  },
-  {
-    "kenteken": "RK924X",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "brandstofverbruik_gecombineerd": "7.40",
@@ -77561,6 +77561,21 @@
     "uitlaatemissieniveau": "EURO 6 W"
   },
   {
+    "kenteken": "RS232F",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "6.00",
+    "co2_uitstoot_gecombineerd": "158",
+    "geluidsniveau_rijdend": "74",
+    "geluidsniveau_stationair": "78",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2015/45W",
+    "uitstoot_deeltjes_licht": "0.00008",
+    "nettomaximumvermogen": "100.00",
+    "toerental_geluidsniveau": "2850",
+    "uitlaatemissieniveau": "EURO 6 W"
+  },
+  {
     "kenteken": "RS002D",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -77636,21 +77651,6 @@
     "nettomaximumvermogen": "70.00",
     "toerental_geluidsniveau": "2375",
     "uitlaatemissieniveau": "EURO 6 ZD"
-  },
-  {
-    "kenteken": "RS232F",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "6.00",
-    "co2_uitstoot_gecombineerd": "158",
-    "geluidsniveau_rijdend": "74",
-    "geluidsniveau_stationair": "78",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2015/45W",
-    "uitstoot_deeltjes_licht": "0.00008",
-    "nettomaximumvermogen": "100.00",
-    "toerental_geluidsniveau": "2850",
-    "uitlaatemissieniveau": "EURO 6 W"
   },
   {
     "kenteken": "RS234F",
@@ -80168,60 +80168,6 @@
     "elektriciteitsverbruik_volledig_elektrisch": "145"
   },
   {
-    "kenteken": "T285BJ",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Elektriciteit",
-    "emissiecode_omschrijving": "Z",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AP",
-    "nominaal_continu_maximumvermogen": "7.20",
-    "netto_max_vermogen_elektrisch": "9.00",
-    "klasse_hybride_elektrisch_voertuig": "NOVC-HEV",
-    "uitlaatemissieniveau": "EURO 6 AP"
-  },
-  {
-    "kenteken": "T285BJ",
-    "brandstof_volgnummer": "2",
-    "brandstof_omschrijving": "Benzine",
-    "geluidsniveau_rijdend": "65",
-    "geluidsniveau_stationair": "74",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AP",
-    "nettomaximumvermogen": "91.90",
-    "toerental_geluidsniveau": "3750",
-    "emis_deeltjes_type1_wltp": "0.74",
-    "emissie_co2_gecombineerd_wltp": "125",
-    "brandstof_verbruik_gecombineerd_wltp": "5.600",
-    "klasse_hybride_elektrisch_voertuig": "NOVC-HEV",
-    "uitlaatemissieniveau": "EURO 6 AP"
-  },
-  {
-    "kenteken": "T286BJ",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Elektriciteit",
-    "emissiecode_omschrijving": "Z",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AP",
-    "nominaal_continu_maximumvermogen": "7.20",
-    "netto_max_vermogen_elektrisch": "9.00",
-    "klasse_hybride_elektrisch_voertuig": "NOVC-HEV",
-    "uitlaatemissieniveau": "EURO 6 AP"
-  },
-  {
-    "kenteken": "T286BJ",
-    "brandstof_volgnummer": "2",
-    "brandstof_omschrijving": "Benzine",
-    "geluidsniveau_rijdend": "65",
-    "geluidsniveau_stationair": "74",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AP",
-    "nettomaximumvermogen": "91.90",
-    "toerental_geluidsniveau": "3750",
-    "emis_deeltjes_type1_wltp": "0.74",
-    "emissie_co2_gecombineerd_wltp": "125",
-    "brandstof_verbruik_gecombineerd_wltp": "5.600",
-    "klasse_hybride_elektrisch_voertuig": "NOVC-HEV",
-    "uitlaatemissieniveau": "EURO 6 AP"
-  },
-  {
     "kenteken": "T016TB",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Elektriciteit",
@@ -81351,6 +81297,33 @@
     "uitlaatemissieniveau": "EURO 6 AP"
   },
   {
+    "kenteken": "T285BJ",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Elektriciteit",
+    "emissiecode_omschrijving": "Z",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AP",
+    "nominaal_continu_maximumvermogen": "7.20",
+    "netto_max_vermogen_elektrisch": "9.00",
+    "klasse_hybride_elektrisch_voertuig": "NOVC-HEV",
+    "uitlaatemissieniveau": "EURO 6 AP"
+  },
+  {
+    "kenteken": "T285BJ",
+    "brandstof_volgnummer": "2",
+    "brandstof_omschrijving": "Benzine",
+    "geluidsniveau_rijdend": "65",
+    "geluidsniveau_stationair": "74",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AP",
+    "nettomaximumvermogen": "91.90",
+    "toerental_geluidsniveau": "3750",
+    "emis_deeltjes_type1_wltp": "0.74",
+    "emissie_co2_gecombineerd_wltp": "125",
+    "brandstof_verbruik_gecombineerd_wltp": "5.600",
+    "klasse_hybride_elektrisch_voertuig": "NOVC-HEV",
+    "uitlaatemissieniveau": "EURO 6 AP"
+  },
+  {
     "kenteken": "T285PL",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -81377,6 +81350,33 @@
     "emissie_co2_gecombineerd_wltp": "322",
     "brandstof_verbruik_gecombineerd_wltp": "12.289",
     "uitlaatemissieniveau": "EURO VI E"
+  },
+  {
+    "kenteken": "T286BJ",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Elektriciteit",
+    "emissiecode_omschrijving": "Z",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AP",
+    "nominaal_continu_maximumvermogen": "7.20",
+    "netto_max_vermogen_elektrisch": "9.00",
+    "klasse_hybride_elektrisch_voertuig": "NOVC-HEV",
+    "uitlaatemissieniveau": "EURO 6 AP"
+  },
+  {
+    "kenteken": "T286BJ",
+    "brandstof_volgnummer": "2",
+    "brandstof_omschrijving": "Benzine",
+    "geluidsniveau_rijdend": "65",
+    "geluidsniveau_stationair": "74",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AP",
+    "nettomaximumvermogen": "91.90",
+    "toerental_geluidsniveau": "3750",
+    "emis_deeltjes_type1_wltp": "0.74",
+    "emissie_co2_gecombineerd_wltp": "125",
+    "brandstof_verbruik_gecombineerd_wltp": "5.600",
+    "klasse_hybride_elektrisch_voertuig": "NOVC-HEV",
+    "uitlaatemissieniveau": "EURO 6 AP"
   },
   {
     "kenteken": "T295TR",
@@ -85440,21 +85440,6 @@
     "opgegeven_maximum_snelheid": "60.00"
   },
   {
-    "kenteken": "V018FN",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "7.00",
-    "co2_uitstoot_gecombineerd": "185",
-    "geluidsniveau_rijdend": "72",
-    "geluidsniveau_stationair": "73",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2016/646Y",
-    "uitstoot_deeltjes_licht": "0.00131",
-    "nettomaximumvermogen": "110.00",
-    "toerental_geluidsniveau": "2550",
-    "uitlaatemissieniveau": "EURO 6 Y"
-  },
-  {
     "kenteken": "V019TJ",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -85469,6 +85454,51 @@
     "uitlaatemissieniveau": "EURO 6 Y",
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0"
+  },
+  {
+    "kenteken": "V305TG",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "7.80",
+    "co2_uitstoot_gecombineerd": "204",
+    "geluidsniveau_rijdend": "73",
+    "geluidsniveau_stationair": "81",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2016/646ZF",
+    "uitstoot_deeltjes_licht": "0.00202",
+    "nettomaximumvermogen": "84.00",
+    "toerental_geluidsniveau": "2850",
+    "uitlaatemissieniveau": "EURO 6 ZF"
+  },
+  {
+    "kenteken": "V428TJ",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "6.60",
+    "co2_uitstoot_gecombineerd": "174",
+    "geluidsniveau_rijdend": "71",
+    "geluidsniveau_stationair": "77",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2015/45Y",
+    "uitstoot_deeltjes_licht": "0.00023",
+    "nettomaximumvermogen": "140.00",
+    "toerental_geluidsniveau": "2850",
+    "uitlaatemissieniveau": "EURO 6 Y"
+  },
+  {
+    "kenteken": "V018FN",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "7.00",
+    "co2_uitstoot_gecombineerd": "185",
+    "geluidsniveau_rijdend": "72",
+    "geluidsniveau_stationair": "73",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2016/646Y",
+    "uitstoot_deeltjes_licht": "0.00131",
+    "nettomaximumvermogen": "110.00",
+    "toerental_geluidsniveau": "2550",
+    "uitlaatemissieniveau": "EURO 6 Y"
   },
   {
     "kenteken": "V01NJH",
@@ -86861,21 +86891,6 @@
     "uitlaatemissieniveau": "EURO 6 Y"
   },
   {
-    "kenteken": "V305TG",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "7.80",
-    "co2_uitstoot_gecombineerd": "204",
-    "geluidsniveau_rijdend": "73",
-    "geluidsniveau_stationair": "81",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2016/646ZF",
-    "uitstoot_deeltjes_licht": "0.00202",
-    "nettomaximumvermogen": "84.00",
-    "toerental_geluidsniveau": "2850",
-    "uitlaatemissieniveau": "EURO 6 ZF"
-  },
-  {
     "kenteken": "V308KB",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -87710,21 +87725,6 @@
     "uitlaatemissieniveau": "EURO 5 M",
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0"
-  },
-  {
-    "kenteken": "V428TJ",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "6.60",
-    "co2_uitstoot_gecombineerd": "174",
-    "geluidsniveau_rijdend": "71",
-    "geluidsniveau_stationair": "77",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2015/45Y",
-    "uitstoot_deeltjes_licht": "0.00023",
-    "nettomaximumvermogen": "140.00",
-    "toerental_geluidsniveau": "2850",
-    "uitlaatemissieniveau": "EURO 6 Y"
   },
   {
     "kenteken": "V429TJ",
@@ -92125,6 +92125,14 @@
     "uitlaatemissieniveau": "EURO 6 AF"
   },
   {
+    "kenteken": "VG49GY",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "emissiecode_omschrijving": "0",
+    "nettomaximumvermogen": "116.00",
+    "uitlaatemissieniveau": "EURO 0"
+  },
+  {
     "kenteken": "VG084R",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -92163,14 +92171,6 @@
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0",
     "elektriciteitsverbruik_volledig_elektrisch": "0"
-  },
-  {
-    "kenteken": "VG49GY",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "emissiecode_omschrijving": "0",
-    "nettomaximumvermogen": "116.00",
-    "uitlaatemissieniveau": "EURO 0"
   },
   {
     "kenteken": "VG599K",
@@ -93672,6 +93672,23 @@
     "uitlaatemissieniveau": "EURO VI D"
   },
   {
+    "kenteken": "VK865H",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "7.90",
+    "co2_uitstoot_gecombineerd": "208",
+    "geluidsniveau_rijdend": "73",
+    "geluidsniveau_stationair": "81",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*136/2014M",
+    "uitstoot_deeltjes_licht": "0.00189",
+    "nettomaximumvermogen": "120.00",
+    "toerental_geluidsniveau": "2850",
+    "uitlaatemissieniveau": "EURO 5 M",
+    "actieradius_extern_oplaadbaar": "0",
+    "actieradius": "0"
+  },
+  {
     "kenteken": "VK17DJ",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -93727,23 +93744,6 @@
     "uitstoot_deeltjes_licht": "0.00100",
     "nettomaximumvermogen": "120.00",
     "toerental_geluidsniveau": "2375",
-    "uitlaatemissieniveau": "EURO 5 M",
-    "actieradius_extern_oplaadbaar": "0",
-    "actieradius": "0"
-  },
-  {
-    "kenteken": "VK865H",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "7.90",
-    "co2_uitstoot_gecombineerd": "208",
-    "geluidsniveau_rijdend": "73",
-    "geluidsniveau_stationair": "81",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*136/2014M",
-    "uitstoot_deeltjes_licht": "0.00189",
-    "nettomaximumvermogen": "120.00",
-    "toerental_geluidsniveau": "2850",
     "uitlaatemissieniveau": "EURO 5 M",
     "actieradius_extern_oplaadbaar": "0",
     "actieradius": "0"
@@ -96225,7 +96225,7 @@
     "uitlaatemissieniveau": "AX"
   },
   {
-    "kenteken": "VTD43Z",
+    "kenteken": "VTD44Z",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "geluidsniveau_rijdend": "71",
@@ -96240,7 +96240,7 @@
     "uitlaatemissieniveau": "EURO 6 AR"
   },
   {
-    "kenteken": "VTD44Z",
+    "kenteken": "VTD43Z",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "geluidsniveau_rijdend": "71",
@@ -97156,6 +97156,21 @@
     "uitlaatemissieniveau": "EURO 6 AR"
   },
   {
+    "kenteken": "VZ185D",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "8.40",
+    "co2_uitstoot_gecombineerd": "220",
+    "geluidsniveau_rijdend": "75",
+    "geluidsniveau_stationair": "78",
+    "emissiecode_omschrijving": "5",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*195/2013M",
+    "uitstoot_deeltjes_licht": "0.00053",
+    "nettomaximumvermogen": "120.00",
+    "toerental_geluidsniveau": "2700",
+    "uitlaatemissieniveau": "EURO 5 M"
+  },
+  {
     "kenteken": "VZ001G",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -97240,21 +97255,6 @@
     "nettomaximumvermogen": "103.00",
     "toerental_geluidsniveau": "2375",
     "uitlaatemissieniveau": "EURO 6 Y"
-  },
-  {
-    "kenteken": "VZ185D",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "8.40",
-    "co2_uitstoot_gecombineerd": "220",
-    "geluidsniveau_rijdend": "75",
-    "geluidsniveau_stationair": "78",
-    "emissiecode_omschrijving": "5",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*195/2013M",
-    "uitstoot_deeltjes_licht": "0.00053",
-    "nettomaximumvermogen": "120.00",
-    "toerental_geluidsniveau": "2700",
-    "uitlaatemissieniveau": "EURO 5 M"
   },
   {
     "kenteken": "VZ189X",
@@ -102252,15 +102252,6 @@
     "uitlaatemissieniveau": "AX"
   },
   {
-    "kenteken": "XS267H",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Elektriciteit",
-    "emissiecode_omschrijving": "Z",
-    "nominaal_continu_maximumvermogen": "60.00",
-    "netto_max_vermogen_elektrisch": "60.00",
-    "uitlaatemissieniveau": "AX"
-  },
-  {
     "kenteken": "XS467K",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -102276,6 +102267,15 @@
     "emissie_co2_gecombineerd_wltp": "196",
     "brandstof_verbruik_gecombineerd_wltp": "7.400",
     "uitlaatemissieniveau": "EURO 6 AD"
+  },
+  {
+    "kenteken": "XS267H",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Elektriciteit",
+    "emissiecode_omschrijving": "Z",
+    "nominaal_continu_maximumvermogen": "60.00",
+    "netto_max_vermogen_elektrisch": "60.00",
+    "uitlaatemissieniveau": "AX"
   },
   {
     "kenteken": "XS468K",
@@ -104297,6 +104297,23 @@
     "uitlaatemissieniveau": "EURO 6 EA"
   },
   {
+    "kenteken": "ZB430V",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "brandstofverbruik_gecombineerd": "6.60",
+    "co2_uitstoot_gecombineerd": "174",
+    "geluidsniveau_rijdend": "74",
+    "geluidsniveau_stationair": "78",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2017/1347AD",
+    "nettomaximumvermogen": "100.00",
+    "toerental_geluidsniveau": "2850",
+    "emis_deeltjes_type1_wltp": "0.69",
+    "emissie_co2_gecombineerd_wltp": "206",
+    "brandstof_verbruik_gecombineerd_wltp": "7.800",
+    "uitlaatemissieniveau": "EURO 6 AD"
+  },
+  {
     "kenteken": "ZB022H",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -104463,23 +104480,6 @@
   },
   {
     "kenteken": "ZB429V",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "brandstofverbruik_gecombineerd": "6.60",
-    "co2_uitstoot_gecombineerd": "174",
-    "geluidsniveau_rijdend": "74",
-    "geluidsniveau_stationair": "78",
-    "emissiecode_omschrijving": "6",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2017/1347AD",
-    "nettomaximumvermogen": "100.00",
-    "toerental_geluidsniveau": "2850",
-    "emis_deeltjes_type1_wltp": "0.69",
-    "emissie_co2_gecombineerd_wltp": "206",
-    "brandstof_verbruik_gecombineerd_wltp": "7.800",
-    "uitlaatemissieniveau": "EURO 6 AD"
-  },
-  {
-    "kenteken": "ZB430V",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
     "brandstofverbruik_gecombineerd": "6.60",
