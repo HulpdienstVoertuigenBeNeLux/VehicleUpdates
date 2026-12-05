@@ -414,6 +414,13 @@
         "Regio": "Oost-Vlaanderen Zone - Oost",
         "Description": "H62 HA toegevoegd aan Lokeren",
         "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "4 - IJsselland (VRIJ)",
+        "Description": "GEEN ICB toegevoegd aan ProRail ICB Zwolle",
+        "Time": "05-12-2026 21:03:19"
       }
     ],
     "removed": [
@@ -486,6 +493,13 @@
         "Regio": "Limburg Zone - Noord",
         "Description": "92 SLC verwijderd van Lommel",
         "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "24 - Zuid-Limburg",
+        "Description": "TEST TEST verwijderd van TEST",
+        "Time": "05-12-2026 21:03:19"
       }
     ],
     "changed": [
@@ -978,6 +992,20 @@
         "Regio": "Oost-Vlaanderen Zone - Oost",
         "Description": "'' omgenummerd naar 'L63'",
         "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "19 - Zeeland (VRZ)",
+        "Description": "19-2230: Kenteken van 'BT-BV-14' naar 'BF-231-D' aangepast",
+        "Time": "05-12-2026 21:03:19"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "19 - Zeeland (VRZ)",
+        "Description": "19-2230: Bijzonderheden van 'Bezetting: 9 personen.' naar 'Bezetting: 7 personen.' aangepast",
+        "Time": "05-12-2026 21:03:19"
       }
     ]
   },
