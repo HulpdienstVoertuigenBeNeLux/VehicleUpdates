@@ -351,6 +351,69 @@
         "Regio": "Oost-Vlaanderen Zone - Oost",
         "Description": " BMA toegevoegd aan Lokeren",
         "Time": "05-12-2026 19:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": " WTA-G toegevoegd aan Lommel",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "S50 DA toegevoegd aan Lommel",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": " AGS toegevoegd aan Lommel",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "LOM1 IGS-CMIC toegevoegd aan Lommel",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "LOM2 KPC toegevoegd aan Lommel",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": " RBA toegevoegd aan Lommel",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "E62 ELV toegevoegd aan Lokeren",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "H61 HA-KR toegevoegd aan Lokeren",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "H62 HA toegevoegd aan Lokeren",
+        "Time": "05-12-2026 20:03:24"
       }
     ],
     "removed": [
@@ -416,6 +479,13 @@
         "Regio": "Oost-Vlaanderen Zone - Waasland",
         "Description": "G7 CO verwijderd van Sint-Gillis-Waas",
         "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "92 SLC verwijderd van Lommel",
+        "Time": "05-12-2026 20:03:24"
       }
     ],
     "changed": [
@@ -670,6 +740,244 @@
         "Regio": "Oost-Vlaanderen Zone - Centrum",
         "Description": "LOCHRISTI 3: Kenteken van '' naar '2-BKF-232' aangepast",
         "Time": "05-12-2026 19:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "S60: Kenteken van '' naar '1-WSG-187' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "S59: Kenteken van '' naar '1-WSZ-200' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L61: Adres van 'Heusden-Zolder' naar 'Lokeren' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L61: Afkorting van 'HA' naar 'PM' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L61: TypeVoertuig van 'Haakarmvoertuig' naar 'Personeel / Materiaal Voertuig' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L61: Kenteken van '1-JSC-432' naar '1-KJK-678' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "L71: Kenteken van '1-KEH-643' naar '1-XMX-771' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S35: Afkorting van 'PM' naar 'DA' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S35: TypeVoertuig van 'Personeel / Materiaal Voertuig' naar 'Dienstauto' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S35: Kenteken van '1-JLC-845' naar '1-NNP-522' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S36: Afkorting van 'DA' naar 'PM' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S36: TypeVoertuig van 'Dienstauto' naar 'Personeel / Materiaal Voertuig' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S36: Kenteken van '1-NNP-522' naar '1-JLH-220' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L64: Adres van 'Hasselt' naar 'Lokeren' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L64: Afkorting van 'HA' naar 'PM' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L64: TypeVoertuig van 'Haakarmvoertuig' naar 'Personeel / Materiaal Voertuig' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L64: Kenteken van '1-KBJ-787' naar '1-XSH-058' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S34: Kenteken van '1-JLH-250' naar '1-JLC-845' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S33: Kenteken van '1-JLG-531' naar '1-JLH-250' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L62: Adres van 'Sint-Truiden' naar 'Lokeren' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L62: Afkorting van 'HA' naar 'PM' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L62: TypeVoertuig van 'Haakarmvoertuig' naar 'Personeel / Materiaal Voertuig' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L62: Kenteken van '' naar '1-JLD-132' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S32: Kenteken van '1-JLH-194' naar '1-JLG-531' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "D61: Kenteken van '' naar '1-KEH-643' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "P71: Kenteken van '1-JLC-619' naar '1-JLV-471' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": ": Afkorting van 'TW' naar 'VW' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": ": TypeVoertuig van 'Tankwagen' naar 'Vrachtwagen' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": ": Afkorting van 'TW' naar 'VW' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": ": TypeVoertuig van 'Tankwagen' naar 'Vrachtwagen' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "LOMMEL 1: Kenteken van '1-TGK-484' naar '2-CGD-095' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "LOMMEL 2: Kenteken van '' naar '1-TMZ-356' aangepast",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "'S37' omgenummerd naar 'S36'",
+        "Time": "05-12-2026 20:03:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "'' omgenummerd naar 'L63'",
+        "Time": "05-12-2026 20:03:24"
       }
     ]
   },

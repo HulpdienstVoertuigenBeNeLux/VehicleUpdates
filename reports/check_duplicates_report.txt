@@ -126,10 +126,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,823  (of 10,219 total)
+  Records checked : 6,807  (of 10,203 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  554 value(s) affected
+  Duplicate Roepnummer  --  555 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -1680,15 +1680,11 @@
       Roepnummer  : B11
       Kenteken    : 
 
-  >> 'B12'  (4x)
+  >> 'B12'  (3x)
       Adres       : Bree
       Hulpdienst  : Brandweer
       Roepnummer  : B12
       Kenteken    : 1-UVK-071
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : B12
-      Kenteken    : 
       Adres       : Genk
       Hulpdienst  : Brandweer
       Roepnummer  : B12
@@ -1814,12 +1810,8 @@
       Roepnummer  : B63
       Kenteken    : 
 
-  >> 'B7'  (5x)
+  >> 'B7'  (4x)
       Adres       : Sint-Job-in-'t-Goor
-      Hulpdienst  : Brandweer
-      Roepnummer  : B7
-      Kenteken    : 
-      Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : B7
       Kenteken    : 
@@ -2120,15 +2112,11 @@
       Roepnummer  : C105
       Kenteken    : 
 
-  >> 'C11'  (10x)
+  >> 'C11'  (9x)
       Adres       : Bree
       Hulpdienst  : Brandweer
       Roepnummer  : C11
       Kenteken    : 2-HGC-758
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : C11
-      Kenteken    : 
       Adres       : Genk
       Hulpdienst  : Brandweer
       Roepnummer  : C11
@@ -2298,15 +2286,11 @@
       Roepnummer  : C19
       Kenteken    : 1-UJN-960
 
-  >> 'C2'  (9x)
+  >> 'C2'  (8x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C2
       Kenteken    : GEEN
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : C2
-      Kenteken    : 
       Adres       : Opwijk
       Hulpdienst  : Brandweer
       Roepnummer  : C2
@@ -2634,15 +2618,11 @@
       Roepnummer  : C46
       Kenteken    : 
 
-  >> 'C5'  (5x)
+  >> 'C5'  (4x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C5
       Kenteken    : GEEN
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : C5
-      Kenteken    : 
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : C5
@@ -2707,16 +2687,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C54
       Kenteken    : HDM-666
-
-  >> 'C6'  (2x)
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : C6
-      Kenteken    : 
-      Adres       : Oudenaarde
-      Hulpdienst  : Brandweer
-      Roepnummer  : C6
-      Kenteken    : 
 
   >> 'C61'  (6x)
       Adres       : Maasmechelen
@@ -3520,7 +3490,7 @@
       Adres       : Lokeren
       Hulpdienst  : Brandweer
       Roepnummer  : E61
-      Kenteken    : 
+      Kenteken    : 1-JLC-827
       Adres       : Wavre
       Hulpdienst  : Brandweer
       Roepnummer  : E61
@@ -4142,25 +4112,17 @@
       Roepnummer  : L43
       Kenteken    : 
 
-  >> 'L5'  (3x)
+  >> 'L5'  (2x)
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : L5
-      Kenteken    : 
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : L5
-      Kenteken    : 
+      Kenteken    : 1-JUU-668
       Adres       : Zaventem
       Hulpdienst  : Brandweer
       Roepnummer  : L5
       Kenteken    : 
 
-  >> 'L51'  (4x)
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : L51
-      Kenteken    : 
+  >> 'L51'  (3x)
       Adres       : Bilzen-Hoeselt
       Hulpdienst  : Brandweer
       Roepnummer  : L51
@@ -4178,7 +4140,7 @@
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : L52
-      Kenteken    : 
+      Kenteken    : 1-JHJ-835
       Adres       : Maaseik
       Hulpdienst  : Brandweer
       Roepnummer  : L52
@@ -4188,7 +4150,7 @@
       Roepnummer  : L52
       Kenteken    : 
 
-  >> 'L61'  (2x)
+  >> 'L61'  (3x)
       Adres       : Maasmechelen
       Hulpdienst  : Brandweer
       Roepnummer  : L61
@@ -4197,8 +4159,22 @@
       Hulpdienst  : Brandweer
       Roepnummer  : L61
       Kenteken    : 1-JSC-432
+      Adres       : Lokeren
+      Hulpdienst  : Brandweer
+      Roepnummer  : L61
+      Kenteken    : 1-KJK-678
 
-  >> 'L63'  (3x)
+  >> 'L62'  (2x)
+      Adres       : Sint-Truiden
+      Hulpdienst  : Brandweer
+      Roepnummer  : L62
+      Kenteken    : 
+      Adres       : Lokeren
+      Hulpdienst  : Brandweer
+      Roepnummer  : L62
+      Kenteken    : 1-JLD-132
+
+  >> 'L63'  (4x)
       Adres       : Maasmechelen
       Hulpdienst  : Brandweer
       Roepnummer  : L63
@@ -4207,10 +4183,24 @@
       Hulpdienst  : Brandweer
       Roepnummer  : L63
       Kenteken    : 1-BYZ-940
+      Adres       : Lokeren
+      Hulpdienst  : Brandweer
+      Roepnummer  : L63
+      Kenteken    : 1-VTU-179
       Adres       : Belgiek
       Hulpdienst  : Brandweer
       Roepnummer  : L63
       Kenteken    : 
+
+  >> 'L64'  (2x)
+      Adres       : Hasselt
+      Hulpdienst  : Brandweer
+      Roepnummer  : L64
+      Kenteken    : 1-KBJ-787
+      Adres       : Lokeren
+      Hulpdienst  : Brandweer
+      Roepnummer  : L64
+      Kenteken    : 1-XSH-058
 
   >> 'L71'  (2x)
       Adres       : Voeren
@@ -4220,7 +4210,7 @@
       Adres       : Moerbeke
       Hulpdienst  : Brandweer
       Roepnummer  : L71
-      Kenteken    : 1-KEH-643
+      Kenteken    : 1-XMX-771
 
   >> 'LIER'  (2x)
       Adres       : Lier
@@ -4458,15 +4448,11 @@
       Roepnummer  : M21
       Kenteken    : 1-DYJ-430
 
-  >> 'M22'  (3x)
+  >> 'M22'  (2x)
       Adres       : Leopoldsburg
       Hulpdienst  : Brandweer
       Roepnummer  : M22
       Kenteken    : 1-VEP-676
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : M22
-      Kenteken    : 
       Adres       : Halle
       Hulpdienst  : Brandweer
       Roepnummer  : M22
@@ -5004,7 +4990,7 @@
       Roepnummer  : P214
       Kenteken    : 
 
-  >> 'P22'  (4x)
+  >> 'P22'  (3x)
       Adres       : Diest
       Hulpdienst  : Brandweer
       Roepnummer  : P22
@@ -5013,10 +4999,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P22
       Kenteken    : 1-GYP-184
-      Adres       : Buggenhout
-      Hulpdienst  : Brandweer
-      Roepnummer  : P22
-      Kenteken    : 1-JLV-471
       Adres       : Braine-L'Alleud
       Hulpdienst  : Brandweer
       Roepnummer  : P22
@@ -5304,6 +5286,16 @@
       Adres       : Tubize
       Hulpdienst  : Brandweer
       Roepnummer  : P51
+      Kenteken    : 
+
+  >> 'P61'  (2x)
+      Adres       : Lokeren
+      Hulpdienst  : Brandweer
+      Roepnummer  : P61
+      Kenteken    : 1-JLC-619
+      Adres       : Wavre
+      Hulpdienst  : Brandweer
+      Roepnummer  : P61
       Kenteken    : 
 
   >> 'P62'  (2x)
@@ -5672,11 +5664,21 @@
       Roepnummer  : R9
       Kenteken    : 
 
+  >> 'S01'  (2x)
+      Adres       : Lommel
+      Hulpdienst  : Brandweer
+      Roepnummer  : S01
+      Kenteken    : 2-ETV-094
+      Adres       : Bilzen-Hoeselt
+      Hulpdienst  : Brandweer
+      Roepnummer  : S01
+      Kenteken    : 1-JXY-913
+
   >> 'S02'  (2x)
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : S02
-      Kenteken    : 
+      Kenteken    : 1-JUU-667
       Adres       : Bilzen-Hoeselt
       Hulpdienst  : Brandweer
       Roepnummer  : S02
@@ -5920,7 +5922,7 @@
       Adres       : Dendermonde
       Hulpdienst  : Brandweer
       Roepnummer  : S31
-      Kenteken    : 1-XMX-771
+      Kenteken    : 1-JLH-194
       Adres       : Dendermonde
       Hulpdienst  : Brandweer
       Roepnummer  : S31
@@ -5938,7 +5940,7 @@
       Adres       : Dendermonde
       Hulpdienst  : Brandweer
       Roepnummer  : S32
-      Kenteken    : 1-JLH-194
+      Kenteken    : 1-JLG-531
 
   >> 'S33'  (2x)
       Adres       : Sint-Truiden
@@ -5948,7 +5950,7 @@
       Adres       : Dendermonde
       Hulpdienst  : Brandweer
       Roepnummer  : S33
-      Kenteken    : 1-JLG-531
+      Kenteken    : 1-JLH-250
 
   >> 'S34'  (2x)
       Adres       : Heusden-Zolder
@@ -5958,7 +5960,7 @@
       Adres       : Dendermonde
       Hulpdienst  : Brandweer
       Roepnummer  : S34
-      Kenteken    : 1-JLH-250
+      Kenteken    : 1-JLC-845
 
   >> 'S35'  (2x)
       Adres       : Hasselt
@@ -5968,7 +5970,7 @@
       Adres       : Dendermonde
       Hulpdienst  : Brandweer
       Roepnummer  : S35
-      Kenteken    : 1-JLC-845
+      Kenteken    : 1-NNP-522
 
   >> 'S36'  (2x)
       Adres       : Hasselt
@@ -5978,7 +5980,7 @@
       Adres       : Dendermonde
       Hulpdienst  : Brandweer
       Roepnummer  : S36
-      Kenteken    : 1-NNP-522
+      Kenteken    : 1-JLH-220
 
   >> 'S4'  (3x)
       Adres       : Overijse
@@ -6014,16 +6016,6 @@
       Roepnummer  : S5
       Kenteken    : 1-XJE-785
 
-  >> 'S51'  (2x)
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : S51
-      Kenteken    : 
-      Adres       : Maaseik
-      Hulpdienst  : Brandweer
-      Roepnummer  : S51
-      Kenteken    : 
-
   >> 'S52'  (2x)
       Adres       : Lommel
       Hulpdienst  : Brandweer
@@ -6034,35 +6026,21 @@
       Roepnummer  : S52
       Kenteken    : 
 
-  >> 'S53'  (2x)
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : S53
-      Kenteken    : 
-      Adres       : Maaseik
-      Hulpdienst  : Brandweer
-      Roepnummer  : S53
-      Kenteken    : 
-
   >> 'S54'  (2x)
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : S54
-      Kenteken    : 
+      Kenteken    : 1-TJW-569
       Adres       : Tubize
       Hulpdienst  : Brandweer
       Roepnummer  : S54
       Kenteken    : 
 
-  >> 'S55'  (3x)
+  >> 'S55'  (2x)
       Adres       : Bree
       Hulpdienst  : Brandweer
       Roepnummer  : S55
       Kenteken    : 1-VTY-901
-      Adres       : Lommel
-      Hulpdienst  : Brandweer
-      Roepnummer  : S55
-      Kenteken    : 
       Adres       : Tubize
       Hulpdienst  : Brandweer
       Roepnummer  : S55
@@ -6100,7 +6078,7 @@
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : S60
-      Kenteken    : 
+      Kenteken    : 1-WSG-187
 
   >> 'S61'  (6x)
       Adres       : Bree
@@ -6138,7 +6116,11 @@
       Roepnummer  : S620
       Kenteken    : 1-UVS-811
 
-  >> 'S63'  (2x)
+  >> 'S63'  (3x)
+      Adres       : Lommel
+      Hulpdienst  : Brandweer
+      Roepnummer  : S63
+      Kenteken    : 2-FER-745
       Adres       : Maasmechelen
       Hulpdienst  : Brandweer
       Roepnummer  : S63
@@ -6798,7 +6780,7 @@
       Adres       : Lokeren
       Hulpdienst  : Brandweer
       Roepnummer  : T61
-      Kenteken    : 
+      Kenteken    : 1-JLC-663
       Adres       : Wavre
       Hulpdienst  : Brandweer
       Roepnummer  : T61
