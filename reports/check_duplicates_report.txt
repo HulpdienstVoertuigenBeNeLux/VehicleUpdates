@@ -126,10 +126,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,807  (of 10,203 total)
+  Records checked : 6,808  (of 10,204 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  555 value(s) affected
+  Duplicate Roepnummer  --  557 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -3684,7 +3684,7 @@
       Roepnummer  : L02
       Kenteken    : 1-JSA-951
 
-  >> 'L09'  (2x)
+  >> 'L09'  (3x)
       Adres       : Bilzen-Hoeselt
       Hulpdienst  : Brandweer
       Roepnummer  : L09
@@ -3693,12 +3693,20 @@
       Hulpdienst  : Brandweer
       Roepnummer  : L09
       Kenteken    : 1-JSA-611
+      Adres       : Londerzeel
+      Hulpdienst  : Brandweer
+      Roepnummer  : L09
+      Kenteken    : 1-JRN-610
 
-  >> 'L10'  (2x)
+  >> 'L10'  (3x)
       Adres       : Tessenderlo
       Hulpdienst  : Brandweer
       Roepnummer  : L10
       Kenteken    : 
+      Adres       : Londerzeel
+      Hulpdienst  : Brandweer
+      Roepnummer  : L10
+      Kenteken    : 1-JRF-437
       Adres       : Vilvoorde
       Hulpdienst  : Brandweer
       Roepnummer  : L10
@@ -3942,7 +3950,7 @@
       Roepnummer  : L20
       Kenteken    : 
 
-  >> 'L21'  (5x)
+  >> 'L21'  (4x)
       Adres       : Leopoldsburg
       Hulpdienst  : Brandweer
       Roepnummer  : L21
@@ -3955,10 +3963,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : L21
       Kenteken    : 1-SUR-239
-      Adres       : Londerzeel
-      Hulpdienst  : Brandweer
-      Roepnummer  : L21
-      Kenteken    : 
       Adres       : Buggenhout
       Hulpdienst  : Brandweer
       Roepnummer  : L21
@@ -4366,16 +4370,6 @@
       Roepnummer  : M13
       Kenteken    : 1-LTE-925
 
-  >> 'M15'  (2x)
-      Adres       : Sint-Truiden
-      Hulpdienst  : Brandweer
-      Roepnummer  : M15
-      Kenteken    : 
-      Adres       : Londerzeel
-      Hulpdienst  : Brandweer
-      Roepnummer  : M15
-      Kenteken    : 
-
   >> 'M151'  (2x)
       Adres       : Hasselt
       Hulpdienst  : Brandweer
@@ -4457,6 +4451,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : M22
       Kenteken    : 1-XWR-676
+
+  >> 'M24'  (2x)
+      Adres       : Londerzeel
+      Hulpdienst  : Brandweer
+      Roepnummer  : M24
+      Kenteken    : 1-XSK-186
+      Adres       : Zaventem
+      Hulpdienst  : Brandweer
+      Roepnummer  : M24
+      Kenteken    : 
 
   >> 'M28'  (2x)
       Adres       : Scherpenheuvel-Zichem
@@ -4586,7 +4590,7 @@
       Adres       : Londerzeel
       Hulpdienst  : Brandweer
       Roepnummer  : M62
-      Kenteken    : 
+      Kenteken    : 1-JSD-053
 
   >> 'M65'  (2x)
       Adres       : Hasselt
@@ -4697,6 +4701,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P02
       Kenteken    : 1-NXC-113
+
+  >> 'P09'  (2x)
+      Adres       : Londerzeel
+      Hulpdienst  : Brandweer
+      Roepnummer  : P09
+      Kenteken    : 1-JSD-167
+      Adres       : Florennes
+      Hulpdienst  : Brandweer
+      Roepnummer  : P09
+      Kenteken    : 
 
   >> 'P1'  (5x)
       Adres       : Duffel
@@ -5352,11 +5366,7 @@
       Roepnummer  : P83
       Kenteken    : 
 
-  >> 'P9'  (3x)
-      Adres       : Londerzeel
-      Hulpdienst  : Brandweer
-      Roepnummer  : P9
-      Kenteken    : 
+  >> 'P9'  (2x)
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : P9
@@ -6006,16 +6016,6 @@
       Roepnummer  : S41
       Kenteken    : 1-SKS-462
 
-  >> 'S5'  (2x)
-      Adres       : Londerzeel
-      Hulpdienst  : Brandweer
-      Roepnummer  : S5
-      Kenteken    : 
-      Adres       : Anderlecht
-      Hulpdienst  : Brandweer
-      Roepnummer  : S5
-      Kenteken    : 1-XJE-785
-
   >> 'S52'  (2x)
       Adres       : Lommel
       Hulpdienst  : Brandweer
@@ -6226,6 +6226,16 @@
       Roepnummer  : T03
       Kenteken    : 1-WUP-950
 
+  >> 'T04'  (2x)
+      Adres       : Hasselt
+      Hulpdienst  : Brandweer
+      Roepnummer  : T04
+      Kenteken    : 1-JPR-046
+      Adres       : Londerzeel
+      Hulpdienst  : Brandweer
+      Roepnummer  : T04
+      Kenteken    : 1-JRF-523
+
   >> 'T06'  (2x)
       Adres       : Herk-de-Stad
       Hulpdienst  : Brandweer
@@ -6235,6 +6245,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T06
       Kenteken    : 
+
+  >> 'T07'  (2x)
+      Adres       : Borgloon
+      Hulpdienst  : Brandweer
+      Roepnummer  : T07
+      Kenteken    : 1-JSB-202
+      Adres       : Londerzeel
+      Hulpdienst  : Brandweer
+      Roepnummer  : T07
+      Kenteken    : 1-SLU-466
 
   >> 'T09'  (2x)
       Adres       : Bilzen-Hoeselt
@@ -6310,7 +6330,7 @@
       Roepnummer  : T11
       Kenteken    : 
 
-  >> 'T12'  (7x)
+  >> 'T12'  (6x)
       Adres       : Bree
       Hulpdienst  : Brandweer
       Roepnummer  : T12
@@ -6323,10 +6343,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T12
       Kenteken    : 1-JPP-761
-      Adres       : Londerzeel
-      Hulpdienst  : Brandweer
-      Roepnummer  : T12
-      Kenteken    : 
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : T12
@@ -6610,15 +6626,11 @@
       Roepnummer  : T31
       Kenteken    : 1-PCB-222
 
-  >> 'T4'  (4x)
+  >> 'T4'  (3x)
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : T4
       Kenteken    : 1-JHJ-796
-      Adres       : Londerzeel
-      Hulpdienst  : Brandweer
-      Roepnummer  : T4
-      Kenteken    : 
       Adres       : Soignies
       Hulpdienst  : Brandweer
       Roepnummer  : T4
@@ -7468,11 +7480,15 @@
       Roepnummer  : Z11
       Kenteken    : 2-DAW-513
 
-  >> 'Z12'  (2x)
+  >> 'Z12'  (3x)
       Adres       : Genk
       Hulpdienst  : Ambulance
       Roepnummer  : Z12
       Kenteken    : 1-TDM-484
+      Adres       : Londerzeel
+      Hulpdienst  : Ambulance
+      Roepnummer  : Z12
+      Kenteken    : 1-THA-868
       Adres       : Zaventem
       Hulpdienst  : Ambulance
       Roepnummer  : Z12
