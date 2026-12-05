@@ -5,9 +5,9 @@
 ----------------------------------------------------------------------------------------
   Brandweer
 ----------------------------------------------------------------------------------------
-  HulpdienstvoertuigenBenelux : 5757
+  HulpdienstvoertuigenBenelux : 5768
   RDW inrichting dataset      : 2617
-  Missing in RDW              : 3580
+  Missing in RDW              : 3591
   Extra in RDW                : 440
 
   Kentekens in HulpdienstvoertuigenBenelux maar niet in RDW:
@@ -1541,6 +1541,9 @@
   - HTR66Z
   - HTR67Z
   - HV551K
+  - HV553K
+  - HV554K
+  - HV555K
   - HV986D
   - HVB19D
   - HVB20D
@@ -1594,6 +1597,8 @@
   - J012HP
   - J013HP
   - J139RX
+  - J141RX
+  - J142RX
   - J143RX
   - J144RX
   - J152ZR
@@ -1617,6 +1622,7 @@
   - J351DK
   - J352DK
   - J353DK
+  - J382SB
   - J384SB
   - J397SK
   - J398SK
@@ -2192,6 +2198,7 @@
   - KVS11B
   - KXK14N
   - KXX04X
+  - KZ858Z
   - KZ865K
   - L070FL
   - L071FL
@@ -2764,6 +2771,7 @@
   - TP414R
   - TP742V
   - TP746V
+  - TP747V
   - TP749V
   - TP750V
   - TP751V
@@ -2772,14 +2780,17 @@
   - TP754V
   - TP755V
   - TP756V
+  - TP757V
   - TP758V
   - TP989J
   - TP990J
   - TP991J
   - TPL78L
+  - TR675N
   - TR676N
   - TR677N
   - TR678N
+  - TR680N
   - TR681N
   - TR683N
   - TR684N
