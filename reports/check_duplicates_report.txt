@@ -126,10 +126,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,830  (of 10,226 total)
+  Records checked : 6,823  (of 10,219 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  552 value(s) affected
+  Duplicate Roepnummer  --  554 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -684,7 +684,7 @@
       Adres       : Linkeroever
       Hulpdienst  : Brandweer
       Roepnummer  : A116
-      Kenteken    : 
+      Kenteken    : 1-JHF-452
       Adres       : Torhout
       Hulpdienst  : Brandweer
       Roepnummer  : A116
@@ -832,7 +832,7 @@
       Adres       : Linkeroever
       Hulpdienst  : Brandweer
       Roepnummer  : A15
-      Kenteken    : 
+      Kenteken    : 1-JHF-352
       Adres       : Genk
       Hulpdienst  : Brandweer
       Roepnummer  : A15
@@ -846,7 +846,7 @@
       Adres       : Lillo
       Hulpdienst  : Brandweer
       Roepnummer  : A18
-      Kenteken    : 
+      Kenteken    : 1-JHG-554
       Adres       : Tongeren
       Hulpdienst  : Brandweer
       Roepnummer  : A18
@@ -1322,7 +1322,7 @@
       Adres       : Linkeroever
       Hulpdienst  : Brandweer
       Roepnummer  : A62
-      Kenteken    : 
+      Kenteken    : 1-JHF-408
       Adres       : Maasmechelen
       Hulpdienst  : Brandweer
       Roepnummer  : A62
@@ -2020,7 +2020,7 @@
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C1
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Tienen
       Hulpdienst  : Brandweer
       Roepnummer  : C1
@@ -2302,7 +2302,7 @@
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C2
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : C2
@@ -2432,7 +2432,7 @@
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C3
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Tienen
       Hulpdienst  : Brandweer
       Roepnummer  : C3
@@ -2564,7 +2564,7 @@
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C4
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Asse
       Hulpdienst  : Brandweer
       Roepnummer  : C4
@@ -2638,7 +2638,7 @@
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C5
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : C5
@@ -3417,6 +3417,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : E402
       Kenteken    : 
+
+  >> 'E404'  (2x)
+      Adres       : Nieuwpoort
+      Hulpdienst  : Brandweer
+      Roepnummer  : E404
+      Kenteken    : 1-NPR-869
+      Adres       : Limbourg
+      Hulpdienst  : Brandweer
+      Roepnummer  : E404
+      Kenteken    : 1-LSN-886
 
   >> 'E405'  (2x)
       Adres       : Theux
@@ -5276,7 +5286,7 @@
       Adres       : Lierneux
       Hulpdienst  : Brandweer
       Roepnummer  : P504
-      Kenteken    : 
+      Kenteken    : 1-LRS-260
       Adres       : Bertrix
       Hulpdienst  : Brandweer
       Roepnummer  : P504
@@ -5438,7 +5448,11 @@
       Roepnummer  : R09
       Kenteken    : 
 
-  >> 'R1'  (2x)
+  >> 'R1'  (3x)
+      Adres       : Lier
+      Hulpdienst  : Brandweer
+      Roepnummer  : R1
+      Kenteken    : GEEN
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : R1
@@ -5494,7 +5508,7 @@
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : R2
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Soignies
       Hulpdienst  : Brandweer
       Roepnummer  : R2
@@ -5542,7 +5556,7 @@
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : R3
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Soignies
       Hulpdienst  : Brandweer
       Roepnummer  : R3
@@ -5570,7 +5584,7 @@
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : R4
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Namur
       Hulpdienst  : Brandweer
       Roepnummer  : R4
@@ -5594,7 +5608,7 @@
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : R5
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Soignies
       Hulpdienst  : Brandweer
       Roepnummer  : R5
@@ -5633,6 +5647,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : R521
       Kenteken    : 1-LST-543
+
+  >> 'R6'  (2x)
+      Adres       : Lier
+      Hulpdienst  : Brandweer
+      Roepnummer  : R6
+      Kenteken    : EPA-258
+      Adres       : Namur
+      Hulpdienst  : Brandweer
+      Roepnummer  : R6
+      Kenteken    : 
 
   >> 'R9'  (2x)
       Adres       : Héliport

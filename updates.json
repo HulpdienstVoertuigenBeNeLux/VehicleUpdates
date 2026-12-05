@@ -148,6 +148,118 @@
         "Regio": "Luik Zone - IILE-SRI",
         "Description": "1777 VER-PCB toegevoegd aan Crisnée",
         "Time": "05-12-2026 00:02:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " ZA toegevoegd aan Lier",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " IZA toegevoegd aan Lier",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " SH toegevoegd aan Lier",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " HV toegevoegd aan Lier",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " PM toegevoegd aan Lier",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " PM toegevoegd aan Lier",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " SIG toegevoegd aan Lier",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " DW toegevoegd aan Lier",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " CO toegevoegd aan Lier",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " CO toegevoegd aan Lier",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " PM toegevoegd aan Lint",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": "SGW-CW-1 CO toegevoegd aan Sint-Gillis-Waas",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "P404 HZA toegevoegd aan Limbourg",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": " SH toegevoegd aan Limbourg",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": " PM toegevoegd aan Limbourg",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "PF401 CCFM toegevoegd aan Limbourg",
+        "Time": "05-12-2026 12:03:10"
       }
     ],
     "removed": [
@@ -199,6 +311,20 @@
         "Regio": "Luik Zone - IILE-SRI",
         "Description": "R20 DMA verwijderd van Liège",
         "Time": "05-12-2026 00:02:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " DMA verwijderd van Lint",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": "G7 CO verwijderd van Sint-Gillis-Waas",
+        "Time": "05-12-2026 12:03:10"
       }
     ],
     "changed": [
@@ -362,6 +488,41 @@
         "Regio": "Luik Zone - IILE-SRI",
         "Description": "'' omgenummerd naar 'VS260'",
         "Time": "05-12-2026 00:02:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": "E404: Adres van 'Nieuwpoort' naar 'Limbourg' aangepast",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": "E404: Kenteken van '1-NPR-869' naar '1-LSN-886' aangepast",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "CL401: Kenteken van '' naar '1-LSL-794' aangepast",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "D506: Kenteken van '' naar '1-LNG-837' aangepast",
+        "Time": "05-12-2026 12:03:10"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "D503: Kenteken van '' naar '1-LHZ-493' aangepast",
+        "Time": "05-12-2026 12:03:10"
       }
     ]
   },
