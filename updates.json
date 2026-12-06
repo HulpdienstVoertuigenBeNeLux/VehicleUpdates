@@ -71,6 +71,34 @@
         "Regio": "ZB-POL",
         "Description": "P96  toegevoegd aan Willemstad",
         "Time": "06-12-2026 17:03:19"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "23 - Limburg-Noord (VRLN)",
+        "Description": "23-9-53 RK toegevoegd aan Roermond",
+        "Time": "06-12-2026 18:02:54"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "MS-AP2 HZA toegevoegd aan Moorsel",
+        "Time": "06-12-2026 18:02:59"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "MS-LOG PM toegevoegd aan Moorsel",
+        "Time": "06-12-2026 18:02:59"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "MS-SIGNW SIG toegevoegd aan Moorsel",
+        "Time": "06-12-2026 18:02:59"
       }
     ],
     "removed": [
@@ -108,6 +136,13 @@
         "Regio": "Vlaams-Brabant Zone - West",
         "Description": "LONDERZEEL 2 ZW verwijderd van Londerzeel",
         "Time": "06-12-2026 00:02:53"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": " PM verwijderd van Moorsel",
+        "Time": "06-12-2026 18:02:59"
       }
     ],
     "changed": [
@@ -390,6 +425,48 @@
         "Regio": "23 - Limburg-Noord (VRLN)",
         "Description": "23-1311: Kenteken van '5-YG-573' naar '95-87-YN' aangepast",
         "Time": "06-12-2026 15:04:26"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "468601: Kenteken van '' naar '1-KJJ-196' aangepast",
+        "Time": "06-12-2026 18:02:59"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": ": Adres van 'Aalst' naar 'Moorsel' aangepast",
+        "Time": "06-12-2026 18:02:59"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "'' omgenummerd naar 'MS-AP1'",
+        "Time": "06-12-2026 18:02:59"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "466402: Adres van 'Aalst' naar 'Moorsel' aangepast",
+        "Time": "06-12-2026 18:02:59"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "'466402' omgenummerd naar 'MS-TW'",
+        "Time": "06-12-2026 18:02:59"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "'460008' omgenummerd naar 'MS-PERS'",
+        "Time": "06-12-2026 18:02:59"
       }
     ]
   },
