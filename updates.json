@@ -99,6 +99,41 @@
         "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
         "Description": "MS-SIGNW SIG toegevoegd aan Moorsel",
         "Time": "06-12-2026 18:02:59"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "28 - Defensie",
+        "Description": "GEEN TST-DF toegevoegd aan Vlieland",
+        "Time": "06-12-2026 19:02:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "28 - Defensie",
+        "Description": "GEEN TST-DF toegevoegd aan Vlieland",
+        "Time": "06-12-2026 19:02:42"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "D504 SH toegevoegd aan Malmedy",
+        "Time": "06-12-2026 19:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": " PM toegevoegd aan Malmedy",
+        "Time": "06-12-2026 19:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "PF501 CCFM toegevoegd aan Malmedy",
+        "Time": "06-12-2026 19:02:50"
       }
     ],
     "removed": [
@@ -143,6 +178,13 @@
         "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
         "Description": " PM verwijderd van Moorsel",
         "Time": "06-12-2026 18:02:59"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "VX511 CO verwijderd van Malmedy",
+        "Time": "06-12-2026 19:02:50"
       }
     ],
     "changed": [
@@ -467,6 +509,69 @@
         "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
         "Description": "'460008' omgenummerd naar 'MS-PERS'",
         "Time": "06-12-2026 18:02:59"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "B504: Afkorting van 'PM' naar 'SIG' aangepast",
+        "Time": "06-12-2026 19:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "B504: TypeVoertuig van 'Personeel / Materiaal Voertuig' naar 'Signalisatievoertuig' aangepast",
+        "Time": "06-12-2026 19:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "B504: Kenteken van '' naar '1-LSN-480' aangepast",
+        "Time": "06-12-2026 19:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "VR501: Kenteken van '' naar '1-LRB-096' aangepast",
+        "Time": "06-12-2026 19:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "VR501: Bijzonderheden van '' naar 'Rehab' aangepast",
+        "Time": "06-12-2026 19:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "CX501: Afkorting van 'LAT' naar 'CCFM' aangepast",
+        "Time": "06-12-2026 19:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "CX501: TypeVoertuig van 'Lichte Autopomp Terreinvaardig' naar 'Bosbrand Autopomp Terreinvaardig' aangepast",
+        "Time": "06-12-2026 19:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "CX501: Kenteken van '' naar '1-LNK-005' aangepast",
+        "Time": "06-12-2026 19:02:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Warche-Amblève-Lienne",
+        "Description": "VC503: Kenteken van '' naar '1-LRB-125' aangepast",
+        "Time": "06-12-2026 19:02:50"
       }
     ]
   },
