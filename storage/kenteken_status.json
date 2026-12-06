@@ -66043,19 +66043,6 @@
     "last_tenaamstelling_check_date": "2026-12-01",
     "aantal_zitplaatsen": "4"
   },
-  "G-200-SP": {
-    "expiry": "2026-11-27",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "02-129"
-    ],
-    "last_check_date": "2026-12-06",
-    "last_expired_notification_date": "2026-12-04",
-    "datum_tenaamstelling_dt": "2026-01-12",
-    "last_tenaamstelling_check_date": "2026-12-06",
-    "aantal_zitplaatsen": "4"
-  },
   "Z-411-KH": {
     "expiry": "2027-04-26",
     "checked": true,
@@ -109216,5 +109203,18 @@
     "datum_tenaamstelling_dt": "2022-01-17",
     "last_tenaamstelling_check_date": "2026-12-05",
     "aantal_zitplaatsen": "3"
+  },
+  "JPZ-28-R": {
+    "expiry": "2027-12-12",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "02-129"
+    ],
+    "last_check_date": "2026-12-06",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2025-12-12",
+    "last_tenaamstelling_check_date": "2026-12-06",
+    "aantal_zitplaatsen": "4"
   }
 }
