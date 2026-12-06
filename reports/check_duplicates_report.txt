@@ -126,10 +126,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,801  (of 10,197 total)
+  Records checked : 6,783  (of 10,179 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  557 value(s) affected
+  Duplicate Roepnummer  --  554 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -3252,7 +3252,7 @@
       Adres       : Marche-en-Famenne
       Hulpdienst  : Brandweer
       Roepnummer  : E209
-      Kenteken    : 
+      Kenteken    : 1-KLX-120
 
   >> 'E21'  (7x)
       Adres       : Leopoldsburg
@@ -3646,7 +3646,7 @@
       Adres       : Marche-en-Famenne
       Hulpdienst  : Brandweer
       Roepnummer  : K109
-      Kenteken    : 
+      Kenteken    : 1-KGF-365
 
   >> 'K437'  (2x)
       Adres       : Heule
@@ -3798,7 +3798,7 @@
       Roepnummer  : L114
       Kenteken    : 
 
-  >> 'L116'  (3x)
+  >> 'L116'  (2x)
       Adres       : Oostkamp
       Hulpdienst  : Brandweer
       Roepnummer  : L116
@@ -3807,10 +3807,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : L116
       Kenteken    : 2-CHA-032
-      Adres       : Marche-en-Famenne
-      Hulpdienst  : Brandweer
-      Roepnummer  : L116
-      Kenteken    : 
 
   >> 'L117'  (2x)
       Adres       : Blankenberge
@@ -4734,16 +4730,6 @@
       Roepnummer  : P101
       Kenteken    : 1-KGF-390
 
-  >> 'P102'  (2x)
-      Adres       : Waremme
-      Hulpdienst  : Brandweer
-      Roepnummer  : P102
-      Kenteken    : 
-      Adres       : Marche-en-Famenne
-      Hulpdienst  : Brandweer
-      Roepnummer  : P102
-      Kenteken    : 
-
   >> 'P103'  (2x)
       Adres       : Hannut
       Hulpdienst  : Brandweer
@@ -4892,16 +4878,6 @@
       Roepnummer  : P201
       Kenteken    : 1-KHN-589
 
-  >> 'P202'  (2x)
-      Adres       : Flemalle
-      Hulpdienst  : Brandweer
-      Roepnummer  : P202
-      Kenteken    : 108-CEM
-      Adres       : Marche-en-Famenne
-      Hulpdienst  : Brandweer
-      Roepnummer  : P202
-      Kenteken    : 
-
   >> 'P205'  (2x)
       Adres       : Liège
       Hulpdienst  : Brandweer
@@ -4940,7 +4916,7 @@
       Adres       : Marche-en-Famenne
       Hulpdienst  : Brandweer
       Roepnummer  : P209
-      Kenteken    : 
+      Kenteken    : 1-KGE-977
 
   >> 'P21'  (5x)
       Adres       : Aarschot
@@ -5356,7 +5332,11 @@
       Roepnummer  : P9
       Kenteken    : 1-GYR-180
 
-  >> 'PC1'  (3x)
+  >> 'PC1'  (4x)
+      Adres       : Lede
+      Hulpdienst  : Brandweer
+      Roepnummer  : PC1
+      Kenteken    : 
       Adres       : Mouscron
       Hulpdienst  : Brandweer
       Roepnummer  : PC1
@@ -5788,16 +5768,6 @@
       Adres       : Stekene
       Hulpdienst  : Brandweer
       Roepnummer  : S12
-      Kenteken    : 
-
-  >> 'S120'  (2x)
-      Adres       : Torhout
-      Hulpdienst  : Brandweer
-      Roepnummer  : S120
-      Kenteken    : 
-      Adres       : Marche-en-Famenne
-      Hulpdienst  : Brandweer
-      Roepnummer  : S120
       Kenteken    : 
 
   >> 'S13'  (2x)
@@ -7078,7 +7048,7 @@
       Adres       : Marche-en-Famenne
       Hulpdienst  : Brandweer
       Roepnummer  : V109
-      Kenteken    : 
+      Kenteken    : 1-KGF-423
 
   >> 'V11'  (3x)
       Adres       : Bree
@@ -7210,7 +7180,7 @@
       Roepnummer  : V405
       Kenteken    : 1-LUG-763
 
-  >> 'V406'  (4x)
+  >> 'V406'  (3x)
       Adres       : Poperinge
       Hulpdienst  : Brandweer
       Roepnummer  : V406
@@ -7223,10 +7193,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : V406
       Kenteken    : 1-KNY-785
-      Adres       : Marche-en-Famenne
-      Hulpdienst  : Brandweer
-      Roepnummer  : V406
-      Kenteken    : 
 
   >> 'V407'  (3x)
       Adres       : Diksmuide
@@ -7260,7 +7226,7 @@
       Adres       : Marche-en-Famenne
       Hulpdienst  : Brandweer
       Roepnummer  : V409
-      Kenteken    : 
+      Kenteken    : 1-KGF-400
 
   >> 'V421'  (2x)
       Adres       : Herve
