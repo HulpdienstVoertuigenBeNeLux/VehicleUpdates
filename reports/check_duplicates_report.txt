@@ -126,10 +126,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,783  (of 10,179 total)
+  Records checked : 6,784  (of 10,180 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  554 value(s) affected
+  Duplicate Roepnummer  --  556 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -1040,7 +1040,7 @@
       Roepnummer  : A29
       Kenteken    : 
 
-  >> 'A3'  (2x)
+  >> 'A3'  (3x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A3
@@ -1049,6 +1049,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A3
       Kenteken    : 1-JKY-945
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : A3
+      Kenteken    : 1-JRK-859
 
   >> 'A30'  (3x)
       Adres       : Antwerpen-Zuid
@@ -3568,7 +3572,11 @@
       Roepnummer  : GENT 4
       Kenteken    : 
 
-  >> 'H1'  (2x)
+  >> 'H1'  (3x)
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : H1
+      Kenteken    : 1-JLB-968
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : H1
@@ -3576,6 +3584,16 @@
       Adres       : Zottegem
       Hulpdienst  : Brandweer
       Roepnummer  : H1
+      Kenteken    : 
+
+  >> 'H2'  (2x)
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : H2
+      Kenteken    : 1-JLB-024
+      Adres       : Zottegem
+      Hulpdienst  : Brandweer
+      Roepnummer  : H2
       Kenteken    : 
 
   >> 'HA1'  (2x)
@@ -3681,6 +3699,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : L09
       Kenteken    : 1-JRN-610
+
+  >> 'L1'  (2x)
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : L1
+      Kenteken    : 1-JLA-746
+      Adres       : Asse
+      Hulpdienst  : Brandweer
+      Roepnummer  : L1
+      Kenteken    : 1-YJL-713
 
   >> 'L10'  (3x)
       Adres       : Tessenderlo
@@ -5022,7 +5050,11 @@
       Roepnummer  : P29
       Kenteken    : 1-NXB-949
 
-  >> 'P3'  (4x)
+  >> 'P3'  (5x)
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : P3
+      Kenteken    : 1-JKV-671
       Adres       : Dilbeek
       Hulpdienst  : Brandweer
       Roepnummer  : P3
@@ -6232,11 +6264,15 @@
       Roepnummer  : T09
       Kenteken    : 1-BYZ-941
 
-  >> 'T1'  (7x)
+  >> 'T1'  (8x)
       Adres       : Duffel
       Hulpdienst  : Brandweer
       Roepnummer  : T1
       Kenteken    : 1-JKY-991
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : T1
+      Kenteken    : 1-JLA-896
       Adres       : Dilbeek
       Hulpdienst  : Brandweer
       Roepnummer  : T1
