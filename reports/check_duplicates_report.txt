@@ -129,7 +129,7 @@
   Records checked : 6,778  (of 10,175 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  556 value(s) affected
+  Duplicate Roepnummer  --  554 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -150,16 +150,6 @@
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 10
-      Kenteken    : 
-
-  >> '14'  (2x)
-      Adres       : Schilde
-      Hulpdienst  : Brandweer
-      Roepnummer  : 14
-      Kenteken    : 
-      Adres       : Oudenaarde
-      Hulpdienst  : Brandweer
-      Roepnummer  : 14
       Kenteken    : 
 
   >> '2'  (3x)
@@ -195,16 +185,6 @@
       Hulpdienst  : Ambulance
       Roepnummer  : 205000
       Kenteken    : 2-BQR-790
-
-  >> '21'  (2x)
-      Adres       : Ranst
-      Hulpdienst  : Brandweer
-      Roepnummer  : 21
-      Kenteken    : 
-      Adres       : Oudenaarde
-      Hulpdienst  : Brandweer
-      Roepnummer  : 21
-      Kenteken    : 
 
   >> '3'  (3x)
       Adres       : Wommelgem
@@ -316,16 +296,12 @@
       Roepnummer  : 5
       Kenteken    : 
 
-  >> '6'  (4x)
+  >> '6'  (3x)
       Adres       : Westmalle
       Hulpdienst  : Brandweer
       Roepnummer  : 6
       Kenteken    : 
       Adres       : Zoersel
-      Hulpdienst  : Brandweer
-      Roepnummer  : 6
-      Kenteken    : 
-      Adres       : Oudenaarde
       Hulpdienst  : Brandweer
       Roepnummer  : 6
       Kenteken    : 
@@ -2412,7 +2388,7 @@
       Roepnummer  : C24
       Kenteken    : 
 
-  >> 'C3'  (6x)
+  >> 'C3'  (7x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C3
@@ -2422,6 +2398,10 @@
       Roepnummer  : C3
       Kenteken    : 
       Adres       : Héliport
+      Hulpdienst  : Brandweer
+      Roepnummer  : C3
+      Kenteken    : 
+      Adres       : Oudenaarde
       Hulpdienst  : Brandweer
       Roepnummer  : C3
       Kenteken    : 
@@ -2544,7 +2524,7 @@
       Roepnummer  : C36
       Kenteken    : 1-XLB-063
 
-  >> 'C4'  (5x)
+  >> 'C4'  (6x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C4
@@ -2557,6 +2537,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C4
       Kenteken    : 1-TSC-715
+      Adres       : Oudenaarde
+      Hulpdienst  : Brandweer
+      Roepnummer  : C4
+      Kenteken    : 
       Adres       : Kortrijk
       Hulpdienst  : Brandweer
       Roepnummer  : C4
@@ -2618,7 +2602,7 @@
       Roepnummer  : C46
       Kenteken    : 
 
-  >> 'C5'  (4x)
+  >> 'C5'  (3x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C5
@@ -2627,10 +2611,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C5
       Kenteken    : 1-UBW-656
-      Adres       : Oudenaarde
-      Hulpdienst  : Brandweer
-      Roepnummer  : C5
-      Kenteken    : 
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : C5
