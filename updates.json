@@ -8,9 +8,38 @@
         "Regio": "7 - Gelderland-Midden (VGGM)",
         "Description": "07-7003 DB toegevoegd aan Arnhem Noord",
         "Time": "09-12-2026 11:04:07"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "GEEN DMA toegevoegd aan Rijkevorsel",
+        "Time": "09-12-2026 15:04:11"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Fluvia",
+        "Description": "S302 DA toegevoegd aan Avelgem",
+        "Time": "09-12-2026 15:04:11"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": " ZW toegevoegd aan Turnhout",
+        "Time": "09-12-2026 15:04:11"
       }
     ],
-    "removed": [],
+    "removed": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "2 - Fryslân (VRF)",
+        "Description": "02-63OMA BMA-OTO verwijderd van Grou",
+        "Time": "09-12-2026 15:04:07"
+      }
+    ],
     "changed": [
       {
         "Land": "NL",
@@ -25,6 +54,20 @@
         "Regio": "16 - Hollands Midden (VRHM)",
         "Description": "16-3182: Bijzonderheden van 'Inzet in combinatie met HVH 16-3172.' naar '' aangepast",
         "Time": "09-12-2026 11:04:07"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Fluvia",
+        "Description": "S333: Kenteken van '' naar '1-RPR-772' aangepast",
+        "Time": "09-12-2026 15:04:11"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "ARENDONK: Kenteken van '' naar '1-VHW-699' aangepast",
+        "Time": "09-12-2026 15:04:11"
       }
     ]
   },
