@@ -126,10 +126,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,777  (of 10,174 total)
+  Records checked : 6,774  (of 10,171 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  554 value(s) affected
+  Duplicate Roepnummer  --  552 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -1076,7 +1076,7 @@
       Adres       : Menen
       Hulpdienst  : Brandweer
       Roepnummer  : A304
-      Kenteken    : 
+      Kenteken    : 1-DYZ-516
 
   >> 'A309'  (2x)
       Adres       : Kortrijk
@@ -1972,7 +1972,7 @@
       Roepnummer  : C05
       Kenteken    : 
 
-  >> 'C1'  (13x)
+  >> 'C1'  (14x)
       Adres       : Duffel
       Hulpdienst  : Brandweer
       Roepnummer  : C1
@@ -2001,6 +2001,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C1
       Kenteken    : 
+      Adres       : Melsele
+      Hulpdienst  : Brandweer
+      Roepnummer  : C1
+      Kenteken    : 
       Adres       : Kortrijk
       Hulpdienst  : Brandweer
       Roepnummer  : C1
@@ -2026,8 +2030,12 @@
       Roepnummer  : C1
       Kenteken    : 
 
-  >> 'C10'  (2x)
+  >> 'C10'  (3x)
       Adres       : Tessenderlo
+      Hulpdienst  : Brandweer
+      Roepnummer  : C10
+      Kenteken    : 
+      Adres       : Melsele
       Hulpdienst  : Brandweer
       Roepnummer  : C10
       Kenteken    : 
@@ -2118,7 +2126,7 @@
       Roepnummer  : C11
       Kenteken    : 1-NXC-428
 
-  >> 'C12'  (9x)
+  >> 'C12'  (10x)
       Adres       : Geel
       Hulpdienst  : Brandweer
       Roepnummer  : C12
@@ -2139,6 +2147,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C12
       Kenteken    : JYF-760
+      Adres       : Melsele
+      Hulpdienst  : Brandweer
+      Roepnummer  : C12
+      Kenteken    : 
       Adres       : Belgiek
       Hulpdienst  : Brandweer
       Roepnummer  : C12
@@ -2226,6 +2238,16 @@
       Roepnummer  : C16
       Kenteken    : 
 
+  >> 'C17'  (2x)
+      Adres       : Héliport
+      Hulpdienst  : Brandweer
+      Roepnummer  : C17
+      Kenteken    : 2-GWA-077
+      Adres       : Melsele
+      Hulpdienst  : Brandweer
+      Roepnummer  : C17
+      Kenteken    : 
+
   >> 'C18'  (3x)
       Adres       : Landen
       Hulpdienst  : Brandweer
@@ -2254,7 +2276,7 @@
       Roepnummer  : C19
       Kenteken    : 1-UJN-960
 
-  >> 'C2'  (8x)
+  >> 'C2'  (9x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C2
@@ -2276,6 +2298,10 @@
       Roepnummer  : C2
       Kenteken    : 
       Adres       : Zottegem
+      Hulpdienst  : Brandweer
+      Roepnummer  : C2
+      Kenteken    : 
+      Adres       : Melsele
       Hulpdienst  : Brandweer
       Roepnummer  : C2
       Kenteken    : 
@@ -2537,10 +2563,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C4
       Kenteken    : 
-      Adres       : Sambreville
+      Adres       : Mettet
       Hulpdienst  : Brandweer
       Roepnummer  : C4
-      Kenteken    : 
+      Kenteken    : 1-KXD-670
 
   >> 'C405'  (2x)
       Adres       : Koekelare
@@ -3278,7 +3304,7 @@
       Adres       : Menen
       Hulpdienst  : Brandweer
       Roepnummer  : E302
-      Kenteken    : 
+      Kenteken    : 2-ABB-425
       Adres       : Huy
       Hulpdienst  : Brandweer
       Roepnummer  : E302
@@ -4616,7 +4642,7 @@
       Adres       : Mettet
       Hulpdienst  : Ambulance
       Roepnummer  : METTET
-      Kenteken    : 
+      Kenteken    : 2-BTZ-666
       Adres       : Mettet
       Hulpdienst  : Ambulance
       Roepnummer  : METTET
@@ -4847,16 +4873,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P19
       Kenteken    : 1-FYN-372
-
-  >> 'P2'  (2x)
-      Adres       : Anderlecht
-      Hulpdienst  : Brandweer
-      Roepnummer  : P2
-      Kenteken    : 180-BYB
-      Adres       : Mettet
-      Hulpdienst  : Brandweer
-      Roepnummer  : P2
-      Kenteken    : 
 
   >> 'P20'  (2x)
       Adres       : Overijse
@@ -6704,16 +6720,6 @@
       Roepnummer  : T54
       Kenteken    : 
 
-  >> 'T543'  (2x)
-      Adres       : kasterlee
-      Hulpdienst  : Brandweer
-      Roepnummer  : T543
-      Kenteken    : 1-KRP-666
-      Adres       : Merksplas
-      Hulpdienst  : Brandweer
-      Roepnummer  : T543
-      Kenteken    : 
-
   >> 'T551'  (2x)
       Adres       : Ravels
       Hulpdienst  : Brandweer
@@ -6756,7 +6762,7 @@
       Adres       : Merksplas
       Hulpdienst  : Brandweer
       Roepnummer  : T657
-      Kenteken    : 
+      Kenteken    : 1-GYS-191
 
   >> 'T676'  (2x)
       Adres       : kasterlee
@@ -6786,7 +6792,7 @@
       Adres       : Merksplas
       Hulpdienst  : Brandweer
       Roepnummer  : T731
-      Kenteken    : 
+      Kenteken    : 1-KRS-450
 
   >> 'T8'  (2x)
       Adres       : Asse
@@ -6836,16 +6842,6 @@
       Adres       : Turnhout
       Hulpdienst  : Brandweer
       Roepnummer  : T851
-      Kenteken    : 
-
-  >> 'T859'  (2x)
-      Adres       : Merksplas
-      Hulpdienst  : Brandweer
-      Roepnummer  : T859
-      Kenteken    : 
-      Adres       : Merksplas
-      Hulpdienst  : Brandweer
-      Roepnummer  : T859
       Kenteken    : 
 
   >> 'T876'  (2x)
