@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-11",
+    "added": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "KENBRI SB-630 SB toegevoegd aan Kenbri Verhuur",
+        "Time": "11-12-2026 00:03:26"
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "3 - Drenthe (VRD)",
+        "Description": "'GEEN' omgenummerd naar '03-PM'",
+        "Time": "11-12-2026 00:03:26"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "3 - Drenthe (VRD)",
+        "Description": "GEEN: Afkorting van 'PR' naar 'GM' aangepast",
+        "Time": "11-12-2026 00:03:26"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "3 - Drenthe (VRD)",
+        "Description": "GEEN: TypeVoertuig van 'Preventie' naar 'Gereedschap/materieelvoertuig' aangepast",
+        "Time": "11-12-2026 00:03:26"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "3 - Drenthe (VRD)",
+        "Description": "GEEN: Kenteken van 'JJ-123-H' naar 'V-715-LN' aangepast",
+        "Time": "11-12-2026 00:03:26"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "3 - Drenthe (VRD)",
+        "Description": "GEEN: Bijzonderheden van 'Bezetting: 4 personen.' naar 'Bezetting: 3 personen.' aangepast",
+        "Time": "11-12-2026 00:03:26"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "added": [
       {
@@ -17590,288 +17640,6 @@
         "Regio": "17 - Rotterdam-Rijnmond (VRR)",
         "Description": "'17-0182' omgenummerd naar '17-0116'",
         "Time": "10-11-2026 23:03:40"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-09",
-    "added": [
-      {
-        "Land": "BE",
-        "Hulpdienst": "Brandweer",
-        "Regio": "Oost-Vlaanderen Zone - Centrum",
-        "Description": "418 106 ZA toegevoegd aan Zelzate",
-        "Time": "09-11-2026 19:03:43"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Brandweer",
-        "Regio": "Oost-Vlaanderen Zone - Centrum",
-        "Description": "418 508 SIG toegevoegd aan Zelzate",
-        "Time": "09-11-2026 19:03:43"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Brandweer",
-        "Regio": "Oost-Vlaanderen Zone - Centrum",
-        "Description": "418 714 HA toegevoegd aan Zelzate",
-        "Time": "09-11-2026 19:03:43"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "1 - Groningen (VRG)",
-        "Description": "01-2102 DA toegevoegd aan Hoogezand-Sappemeer",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "1 - Groningen (VRG)",
-        "Description": "01-3000 DA toegevoegd aan Delfzijl",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "",
-        "Regio": "",
-        "Description": "02-4102 DA toegevoegd aan Schiermonnikoog",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "3 - Drenthe (VRD)",
-        "Description": "03-9805 DA toegevoegd aan Emmen",
-        "Time": "09-11-2026 20:03:26"
-      }
-    ],
-    "removed": [
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "3 - Drenthe (VRD)",
-        "Description": "GEEN PR verwijderd van Assen Hoofdpost",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "3 - Drenthe (VRD)",
-        "Description": "03-0397 DA verwijderd van Emmen",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "3 - Drenthe (VRD)",
-        "Description": "03-9203 DA verwijderd van Meppel",
-        "Time": "09-11-2026 20:03:26"
-      }
-    ],
-    "changed": [
-      {
-        "Land": "NL",
-        "Hulpdienst": "Rode Kruis",
-        "Regio": "5 - Twente (VRT)",
-        "Description": "05-9-30: Kenteken van 'ONBEKEND' naar 'VX-645-H' aangepast",
-        "Time": "09-11-2026 10:03:24"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9423: Afkorting van 'C-VE' naar 'HON-B' aangepast",
-        "Time": "09-11-2026 18:02:25"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9423: Bijzonderheden van '' naar 'Bij een grootschalig incident of andere grote opschaling kan er een vrije HON-B/C-VE opkomen in de sectie brandweer en worden de taken verdeeld.' aangepast",
-        "Time": "09-11-2026 18:02:25"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9423: Extra Afkortingen van 'HON-B' naar 'C-VE' aangepast",
-        "Time": "09-11-2026 18:02:25"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-7082: Bijzonderheden van 'T.b.v jeugdbrandweer' naar 'T.b.v. Jeugdbrandweer.' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9421: Extra Afkortingen van '' naar 'AGS-ROT' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9488: Extra Afkortingen van '' naar 'AB' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9489: Extra Afkortingen van '' naar 'AB' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9491: Extra Afkortingen van '' naar 'PC-B' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9492: Extra Afkortingen van '' naar 'PC-B, PC-GW' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9493: Extra Afkortingen van '' naar 'PC-B, PC-GW' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9494: Extra Afkortingen van '' naar 'PC-B, PC-GW' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9581: Extra Afkortingen van '' naar 'AB' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9582: Extra Afkortingen van '' naar 'AB' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9583: Extra Afkortingen van '' naar 'AB' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9794: Bijzonderheden van 'Bezetting: 5 personen.' naar 'Onbekend welke functie dit voertuig heeft.' aangepast",
-        "Time": "09-11-2026 19:03:00"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Brandweer",
-        "Regio": "Oost-Vlaanderen Zone - Centrum",
-        "Description": "419 403: Adres van 'Gent' naar 'Zelzate' aangepast",
-        "Time": "09-11-2026 19:03:43"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Brandweer",
-        "Regio": "Oost-Vlaanderen Zone - Centrum",
-        "Description": "419 403: Kenteken van '2-JCD-724' naar '1-JYB-442' aangepast",
-        "Time": "09-11-2026 19:03:43"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "1 - Groningen (VRG)",
-        "Description": "01-0003: Kenteken van 'V-49-PXL' naar 'V-18-BRB' aangepast",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "1 - Groningen (VRG)",
-        "Description": "01-0005: Kenteken van 'V-18-BRB' naar 'V-49-PXL' aangepast",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "2 - Fryslân (VRF)",
-        "Description": "02-7203: Bijzonderheden van '' naar 'Bezetting: 5 personen.' aangepast",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "2 - Fryslân (VRF)",
-        "Description": "02-5704: Kenteken van 'JZF-79-S' naar 'JXL-76-P' aangepast",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "3 - Drenthe (VRD)",
-        "Description": "03-0309: Adres van 'Assen Hoofdpost' naar 'Hoogeveen' aangepast",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9423: TypeVoertuig van 'Coördinator verkenningseenheden' naar 'Hoofd ondersteuning Brandweer' aangepast",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9491: Extra Afkortingen van 'PC-B' naar 'PC-B, PC-GW' aangepast",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
-        "Description": "18-9793: Bijzonderheden van 'Bezetting: 5 personen.' naar 'Onbekend welke functie dit voertuig heeft.' aangepast",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "19 - Zeeland (VRZ)",
-        "Description": "19-6632: Kenteken van 'BP-SJ-70' naar 'BD-559-Z' aangepast",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Ambulance",
-        "Regio": "6 - Noord- en Oost-Gelderland (VNOG)",
-        "Description": "06-145: Kenteken van 'ONBEKEND' naar 'NDF-12-D' aangepast",
-        "Time": "09-11-2026 20:03:26"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "19 - Zeeland (VRZ)",
-        "Description": "'19-4713' omgenummerd naar '19-4301'",
-        "Time": "09-11-2026 20:03:26"
       }
     ]
   }
