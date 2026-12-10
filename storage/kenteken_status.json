@@ -43398,19 +43398,6 @@
     "last_tenaamstelling_check_date": "2026-12-07",
     "aantal_zitplaatsen": "5"
   },
-  "BZ-BX-60": {
-    "expiry": "2027-03-17",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "17-9201"
-    ],
-    "last_check_date": "2026-05-24",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2011-03-21",
-    "last_tenaamstelling_check_date": "2026-12-07",
-    "aantal_zitplaatsen": "3"
-  },
   "JJG-80-D": {
     "expiry": "2029-11-14",
     "checked": true,
@@ -109771,5 +109758,18 @@
     "datum_tenaamstelling_dt": "2023-04-18",
     "last_tenaamstelling_check_date": "2026-12-10",
     "aantal_zitplaatsen": "8"
+  },
+  "BD-733-V": {
+    "expiry": "2027-12-02",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "17-9201"
+    ],
+    "last_check_date": "2026-12-10",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-12-02",
+    "last_tenaamstelling_check_date": "2026-12-10",
+    "aantal_zitplaatsen": "2"
   }
 }

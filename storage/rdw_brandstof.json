@@ -32407,6 +32407,18 @@
     "uitlaatemissieniveau": "EURO 1"
   },
   {
+    "kenteken": "BD733V",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Elektriciteit",
+    "geluidsniveau_rijdend": "66",
+    "emissiecode_omschrijving": "Z",
+    "milieuklasse_eg_goedkeuring_zwaar": "595/2009*2022/2383E",
+    "nominaal_continu_maximumvermogen": "90.00",
+    "netto_max_vermogen_elektrisch": "140.00",
+    "uitlaatemissieniveau": "EURO VI E",
+    "co2_emissieklasse": "5"
+  },
+  {
     "kenteken": "BD004T",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Diesel",
@@ -38721,15 +38733,6 @@
     "emissiecode_omschrijving": "5",
     "nettomaximumvermogen": "184.00",
     "uitlaatemissieniveau": "EURO 5"
-  },
-  {
-    "kenteken": "BZBX60",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Diesel",
-    "emissiecode_omschrijving": "5",
-    "nettomaximumvermogen": "102.00",
-    "uitlaatemissieniveau": "EEV",
-    "co2_emissieklasse": "1"
   },
   {
     "kenteken": "BZDD14",
@@ -74829,21 +74832,6 @@
     "uitlaatemissieniveau": "EURO 6 W"
   },
   {
-    "kenteken": "R312TD",
-    "brandstof_volgnummer": "1",
-    "brandstof_omschrijving": "Elektriciteit",
-    "geluidsniveau_rijdend": "68",
-    "emissiecode_omschrijving": "Z",
-    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AX",
-    "nominaal_continu_maximumvermogen": "70.00",
-    "elektrisch_verbruik_enkel_elektrisch_wltp": "282.60",
-    "actie_radius_enkel_elektrisch_wltp": "354",
-    "netto_max_vermogen_elektrisch": "150.00",
-    "uitlaatemissieniveau": "AX",
-    "actieradius": "421",
-    "elektriciteitsverbruik_volledig_elektrisch": "262"
-  },
-  {
     "kenteken": "R018VZ",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Elektriciteit",
@@ -75303,6 +75291,21 @@
     "nominaal_continu_maximumvermogen": "70.00",
     "elektrisch_verbruik_enkel_elektrisch_wltp": "283.70",
     "actie_radius_enkel_elektrisch_wltp": "352",
+    "netto_max_vermogen_elektrisch": "150.00",
+    "uitlaatemissieniveau": "AX",
+    "actieradius": "421",
+    "elektriciteitsverbruik_volledig_elektrisch": "262"
+  },
+  {
+    "kenteken": "R312TD",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Elektriciteit",
+    "geluidsniveau_rijdend": "68",
+    "emissiecode_omschrijving": "Z",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AX",
+    "nominaal_continu_maximumvermogen": "70.00",
+    "elektrisch_verbruik_enkel_elektrisch_wltp": "282.60",
+    "actie_radius_enkel_elektrisch_wltp": "354",
     "netto_max_vermogen_elektrisch": "150.00",
     "uitlaatemissieniveau": "AX",
     "actieradius": "421",
