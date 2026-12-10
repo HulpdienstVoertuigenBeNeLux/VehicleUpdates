@@ -463,6 +463,20 @@
         "Regio": "19 - Zeeland (VRZ)",
         "Description": "GEEN IM Berger toegevoegd aan Ritthem",
         "Time": "10-12-2026 16:03:25"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "12-1599 DA toegevoegd aan Haarlem West",
+        "Time": "10-12-2026 17:04:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN DA toegevoegd aan Regionaal/Wilhelminakade",
+        "Time": "10-12-2026 17:04:08"
       }
     ],
     "removed": [
@@ -647,6 +661,13 @@
         "Regio": "17 - Rotterdam-Rijnmond (VRR)",
         "Description": "TS 701 TS verwijderd van SFS international",
         "Time": "10-12-2026 11:04:11"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "DA67 DA verwijderd van Hoofddorp",
+        "Time": "10-12-2026 17:04:08"
       }
     ],
     "changed": [
@@ -1195,6 +1216,20 @@
         "Regio": "12 - Kennemerland (VRK)",
         "Description": "'GEEN' omgenummerd naar '12-525'",
         "Time": "10-12-2026 16:03:25"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "DA52: Kenteken van 'ONBEKEND' naar 'VZD-95-G' aangepast",
+        "Time": "10-12-2026 17:04:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "'GEEN' omgenummerd naar '12-1686'",
+        "Time": "10-12-2026 17:04:08"
       }
     ]
   },

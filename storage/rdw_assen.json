@@ -39553,22 +39553,6 @@
     "technisch_toegestane_maximum_aslast": "1350"
   },
   {
-    "kenteken": "75RHX1",
-    "as_nummer": "1",
-    "aantal_assen": "2",
-    "spoorbreedte": "154",
-    "wettelijk_toegestane_maximum_aslast": "1050",
-    "technisch_toegestane_maximum_aslast": "1050"
-  },
-  {
-    "kenteken": "75RHX1",
-    "as_nummer": "2",
-    "aantal_assen": "2",
-    "spoorbreedte": "152",
-    "wettelijk_toegestane_maximum_aslast": "970",
-    "technisch_toegestane_maximum_aslast": "970"
-  },
-  {
     "kenteken": "75BBZ9",
     "as_nummer": "1",
     "aantal_assen": "3",
@@ -40136,6 +40120,22 @@
     "spoorbreedte": "149",
     "wettelijk_toegestane_maximum_aslast": "1750",
     "technisch_toegestane_maximum_aslast": "1750"
+  },
+  {
+    "kenteken": "75RHX1",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "spoorbreedte": "154",
+    "wettelijk_toegestane_maximum_aslast": "1050",
+    "technisch_toegestane_maximum_aslast": "1050"
+  },
+  {
+    "kenteken": "75RHX1",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "spoorbreedte": "152",
+    "wettelijk_toegestane_maximum_aslast": "970",
+    "technisch_toegestane_maximum_aslast": "970"
   },
   {
     "kenteken": "75XDZH",
@@ -54679,71 +54679,6 @@
     "technisch_toegestane_maximum_aslast": "2250"
   },
   {
-    "kenteken": "BB151B",
-    "as_nummer": "1",
-    "aantal_assen": "2",
-    "aangedreven_as": "N",
-    "hefas": "N",
-    "plaatscode_as": "V",
-    "wettelijk_toegestane_maximum_aslast": "2000",
-    "technisch_toegestane_maximum_aslast": "2000",
-    "afstand_tot_volgende_as_voertuig": "433"
-  },
-  {
-    "kenteken": "BB151B",
-    "as_nummer": "2",
-    "aantal_assen": "2",
-    "aangedreven_as": "J",
-    "hefas": "N",
-    "plaatscode_as": "A",
-    "weggedrag_code": "A",
-    "wettelijk_toegestane_maximum_aslast": "3500",
-    "technisch_toegestane_maximum_aslast": "3500"
-  },
-  {
-    "kenteken": "BB763J",
-    "as_nummer": "1",
-    "aantal_assen": "2",
-    "aangedreven_as": "N",
-    "hefas": "N",
-    "plaatscode_as": "V",
-    "wettelijk_toegestane_maximum_aslast": "4700",
-    "technisch_toegestane_maximum_aslast": "4700",
-    "afstand_tot_volgende_as_voertuig": "485"
-  },
-  {
-    "kenteken": "BB763J",
-    "as_nummer": "2",
-    "aantal_assen": "2",
-    "aangedreven_as": "J",
-    "hefas": "N",
-    "plaatscode_as": "A",
-    "weggedrag_code": "G",
-    "wettelijk_toegestane_maximum_aslast": "8400",
-    "technisch_toegestane_maximum_aslast": "8480"
-  },
-  {
-    "kenteken": "BB860G",
-    "as_nummer": "1",
-    "aantal_assen": "2",
-    "aangedreven_as": "N",
-    "hefas": "N",
-    "plaatscode_as": "V",
-    "wettelijk_toegestane_maximum_aslast": "4400",
-    "technisch_toegestane_maximum_aslast": "4400"
-  },
-  {
-    "kenteken": "BB860G",
-    "as_nummer": "2",
-    "aantal_assen": "2",
-    "aangedreven_as": "J",
-    "hefas": "N",
-    "plaatscode_as": "A",
-    "weggedrag_code": "G",
-    "wettelijk_toegestane_maximum_aslast": "8100",
-    "technisch_toegestane_maximum_aslast": "8100"
-  },
-  {
     "kenteken": "BB002S",
     "as_nummer": "1",
     "aantal_assen": "2",
@@ -55268,6 +55203,28 @@
   },
   {
     "kenteken": "BB146B",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "aangedreven_as": "J",
+    "hefas": "N",
+    "plaatscode_as": "A",
+    "weggedrag_code": "A",
+    "wettelijk_toegestane_maximum_aslast": "3500",
+    "technisch_toegestane_maximum_aslast": "3500"
+  },
+  {
+    "kenteken": "BB151B",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "aangedreven_as": "N",
+    "hefas": "N",
+    "plaatscode_as": "V",
+    "wettelijk_toegestane_maximum_aslast": "2000",
+    "technisch_toegestane_maximum_aslast": "2000",
+    "afstand_tot_volgende_as_voertuig": "433"
+  },
+  {
+    "kenteken": "BB151B",
     "as_nummer": "2",
     "aantal_assen": "2",
     "aangedreven_as": "J",
@@ -57917,6 +57874,28 @@
     "technisch_toegestane_maximum_aslast": "13000"
   },
   {
+    "kenteken": "BB763J",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "aangedreven_as": "N",
+    "hefas": "N",
+    "plaatscode_as": "V",
+    "wettelijk_toegestane_maximum_aslast": "4700",
+    "technisch_toegestane_maximum_aslast": "4700",
+    "afstand_tot_volgende_as_voertuig": "485"
+  },
+  {
+    "kenteken": "BB763J",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "aangedreven_as": "J",
+    "hefas": "N",
+    "plaatscode_as": "A",
+    "weggedrag_code": "G",
+    "wettelijk_toegestane_maximum_aslast": "8400",
+    "technisch_toegestane_maximum_aslast": "8480"
+  },
+  {
     "kenteken": "BB767R",
     "as_nummer": "1",
     "aantal_assen": "3",
@@ -58433,6 +58412,27 @@
     "weggedrag_code": "G",
     "wettelijk_toegestane_maximum_aslast": "8400",
     "technisch_toegestane_maximum_aslast": "8480"
+  },
+  {
+    "kenteken": "BB860G",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "aangedreven_as": "N",
+    "hefas": "N",
+    "plaatscode_as": "V",
+    "wettelijk_toegestane_maximum_aslast": "4400",
+    "technisch_toegestane_maximum_aslast": "4400"
+  },
+  {
+    "kenteken": "BB860G",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "aangedreven_as": "J",
+    "hefas": "N",
+    "plaatscode_as": "A",
+    "weggedrag_code": "G",
+    "wettelijk_toegestane_maximum_aslast": "8100",
+    "technisch_toegestane_maximum_aslast": "8100"
   },
   {
     "kenteken": "BB865K",
@@ -107122,24 +107122,6 @@
     "technisch_toegestane_maximum_aslast": "1420"
   },
   {
-    "kenteken": "KF825X",
-    "as_nummer": "1",
-    "aantal_assen": "2",
-    "plaatscode_as": "V",
-    "spoorbreedte": "156",
-    "wettelijk_toegestane_maximum_aslast": "1140",
-    "technisch_toegestane_maximum_aslast": "1140"
-  },
-  {
-    "kenteken": "KF825X",
-    "as_nummer": "2",
-    "aantal_assen": "2",
-    "plaatscode_as": "A",
-    "spoorbreedte": "153",
-    "wettelijk_toegestane_maximum_aslast": "1070",
-    "technisch_toegestane_maximum_aslast": "1070"
-  },
-  {
     "kenteken": "KF125J",
     "as_nummer": "1",
     "aantal_assen": "2",
@@ -107546,6 +107528,24 @@
   },
   {
     "kenteken": "KF824X",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "plaatscode_as": "A",
+    "spoorbreedte": "153",
+    "wettelijk_toegestane_maximum_aslast": "1070",
+    "technisch_toegestane_maximum_aslast": "1070"
+  },
+  {
+    "kenteken": "KF825X",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "plaatscode_as": "V",
+    "spoorbreedte": "156",
+    "wettelijk_toegestane_maximum_aslast": "1140",
+    "technisch_toegestane_maximum_aslast": "1140"
+  },
+  {
+    "kenteken": "KF825X",
     "as_nummer": "2",
     "aantal_assen": "2",
     "plaatscode_as": "A",
@@ -129616,6 +129616,27 @@
     "spoorbreedte": "152",
     "wettelijk_toegestane_maximum_aslast": "1100",
     "technisch_toegestane_maximum_aslast": "1100"
+  },
+  {
+    "kenteken": "T057XG",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "aangedreven_as": "J",
+    "plaatscode_as": "V",
+    "spoorbreedte": "150",
+    "wettelijk_toegestane_maximum_aslast": "965",
+    "technisch_toegestane_maximum_aslast": "965",
+    "afstand_tot_volgende_as_voertuig": "254"
+  },
+  {
+    "kenteken": "T057XG",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "aangedreven_as": "N",
+    "plaatscode_as": "A",
+    "spoorbreedte": "150",
+    "wettelijk_toegestane_maximum_aslast": "1000",
+    "technisch_toegestane_maximum_aslast": "1000"
   },
   {
     "kenteken": "T016TB",
@@ -151879,6 +151900,27 @@
     "technisch_toegestane_maximum_aslast": "2250"
   },
   {
+    "kenteken": "VZD95G",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "aangedreven_as": "J",
+    "plaatscode_as": "V",
+    "spoorbreedte": "156",
+    "wettelijk_toegestane_maximum_aslast": "1200",
+    "technisch_toegestane_maximum_aslast": "1200",
+    "afstand_tot_volgende_as_voertuig": "298"
+  },
+  {
+    "kenteken": "VZD95G",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "aangedreven_as": "N",
+    "plaatscode_as": "A",
+    "spoorbreedte": "158",
+    "wettelijk_toegestane_maximum_aslast": "1400",
+    "technisch_toegestane_maximum_aslast": "1400"
+  },
+  {
     "kenteken": "VZD13X",
     "as_nummer": "1",
     "aantal_assen": "2",
@@ -153240,15 +153282,6 @@
     "technisch_toegestane_maximum_aslast": "1500"
   },
   {
-    "kenteken": "WVBS11",
-    "as_nummer": "1",
-    "aantal_assen": "1",
-    "hefas": "N",
-    "plaatscode_as": "A",
-    "wettelijk_toegestane_maximum_aslast": "1350",
-    "technisch_toegestane_maximum_aslast": "1350"
-  },
-  {
     "kenteken": "WV38RR",
     "as_nummer": "1",
     "aantal_assen": "1",
@@ -153256,6 +153289,15 @@
     "plaatscode_as": "a",
     "wettelijk_toegestane_maximum_aslast": "1600",
     "technisch_toegestane_maximum_aslast": "1600"
+  },
+  {
+    "kenteken": "WVBS11",
+    "as_nummer": "1",
+    "aantal_assen": "1",
+    "hefas": "N",
+    "plaatscode_as": "A",
+    "wettelijk_toegestane_maximum_aslast": "1350",
+    "technisch_toegestane_maximum_aslast": "1350"
   },
   {
     "kenteken": "WVFV73",
@@ -153609,6 +153651,27 @@
     "technisch_toegestane_maximum_aslast": "1500"
   },
   {
+    "kenteken": "X335PN",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "aangedreven_as": "J",
+    "plaatscode_as": "V",
+    "spoorbreedte": "153",
+    "wettelijk_toegestane_maximum_aslast": "1050",
+    "technisch_toegestane_maximum_aslast": "1050",
+    "afstand_tot_volgende_as_voertuig": "264"
+  },
+  {
+    "kenteken": "X335PN",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "aangedreven_as": "N",
+    "plaatscode_as": "A",
+    "spoorbreedte": "153",
+    "wettelijk_toegestane_maximum_aslast": "970",
+    "technisch_toegestane_maximum_aslast": "970"
+  },
+  {
     "kenteken": "X036HR",
     "as_nummer": "1",
     "aantal_assen": "2",
@@ -153712,27 +153775,6 @@
     "spoorbreedte": "163",
     "wettelijk_toegestane_maximum_aslast": "1200",
     "technisch_toegestane_maximum_aslast": "1200"
-  },
-  {
-    "kenteken": "X044NR",
-    "as_nummer": "1",
-    "aantal_assen": "2",
-    "aangedreven_as": "J",
-    "plaatscode_as": "V",
-    "spoorbreedte": "152",
-    "wettelijk_toegestane_maximum_aslast": "740",
-    "technisch_toegestane_maximum_aslast": "740",
-    "afstand_tot_volgende_as_voertuig": "245"
-  },
-  {
-    "kenteken": "X044NR",
-    "as_nummer": "2",
-    "aantal_assen": "2",
-    "aangedreven_as": "N",
-    "plaatscode_as": "A",
-    "spoorbreedte": "153",
-    "wettelijk_toegestane_maximum_aslast": "760",
-    "technisch_toegestane_maximum_aslast": "760"
   },
   {
     "kenteken": "X066SX",
