@@ -1,5 +1,658 @@
 [
   {
+    "date": "2026-12-12",
+    "added": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "10 - Noord-Holland-Noord (VRNHN)",
+        "Description": "GEEN TS toegevoegd aan Den Helder",
+        "Time": "12-12-2026 00:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "PL11 DW toegevoegd aan Namur",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": " CO toegevoegd aan Namur",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": " CO toegevoegd aan Namur",
+        "Time": "12-12-2026 00:03:14"
+      }
+    ],
+    "removed": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VL26 DB verwijderd van Mouscron",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VS6 DA verwijderd van Mouscron",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VS3 DA verwijderd van Mouscron",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "PL1 DW verwijderd van Namur",
+        "Time": "12-12-2026 00:03:14"
+      }
+    ],
+    "changed": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "20 - Midden en West-Brabant (VRMWB)",
+        "Description": "20-189: Kenteken van 'G-161-ND' naar 'JXX-21-G' aangepast",
+        "Time": "12-12-2026 00:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M1: Adres van 'Zaventem' naar 'Moorslede' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M1: Afkorting van 'SWV-KR' naar 'SIG' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M1: TypeVoertuig van 'NMBS interventievoertuig + trailer (met kraan )' naar 'Signalisatievoertuig' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M1: Kenteken van '' naar '1-JXE-420' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M1: Bijzonderheden van 'T.b.v Spoor' naar '' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "B7: Kenteken van '' naar '1-KJR-560' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "B11: Adres van 'Namur' naar 'Ath' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "B11: Kenteken van '' naar '1-TFT-465' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "C12: Adres van 'Namur' naar 'Mouscron' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "C12: Kenteken van '' naar '1-JUH-730' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "D11: Kenteken van '' naar '1-YET-921' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "E01: Adres van 'Bilzen-Hoeselt' naar 'Namur' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "E01: Afkorting van 'ELV' naar 'LW' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "E01: TypeVoertuig van 'Elevator' naar 'Ladderwagen' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "E01: Kenteken van '2-CAB-622' naar '1-TAJ-882' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "E01: Bijzonderheden van 'Lengte: 27 meter.' naar 'Lengte: 32 meter.' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "B01: Adres van 'Bilzen-Hoeselt' naar 'Namur' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "B01: Afkorting van 'CCFM' naar 'SIG' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "B01: TypeVoertuig van 'Bosbrand Autopomp Terreinvaardig' naar 'Signalisatievoertuig' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "B01: Kenteken van '1-CYB-029' naar '1-PCB-203' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "D01: Adres van 'Lommel' naar 'Namur' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "D01: Afkorting van 'DW' naar 'SH' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "D01: TypeVoertuig van 'Duikerswagen' naar 'Snelle Hulpwagen' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Noord",
+        "Description": "D01: Kenteken van '2-EME-223' naar '1-NXB-721' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "C41: Adres van 'Eghezée' naar 'Namur' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "C41: Kenteken van '1-NXB-425' naar '1-NXC-499' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "E19: Adres van 'Genk' naar 'Namur' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "E19: Kenteken van '1-JXA-863' naar '1-NXC-297' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "E19: Bijzonderheden van 'Lengte: 30 meter.' naar 'Lengte: 33 meter.' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "R11: Kenteken van '' naar '2-DKQ-216' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "E13: Adres van 'Namur' naar 'Héliport' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "E13: Afkorting van 'LW 20' naar 'LW' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "E13: Kenteken van '' naar '1-YUV-795' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "E13: Bijzonderheden van '' naar 'Lengte: 30 meter.' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "C13: Adres van 'Namur' naar 'Tournai' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "E14: Adres van 'Namur' naar 'Delta' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "E14: Afkorting van 'HW 32' naar 'LW' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "E14: TypeVoertuig van 'Hoogwerker' naar 'Ladderwagen' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "E14: Kenteken van '' naar '1-YUV-785' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "E14: Bijzonderheden van '' naar 'Lengte: 30 meter.' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "R01: Adres van 'Tongeren' naar 'Namur' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "R01: Afkorting van 'SH' naar 'CO' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "R01: TypeVoertuig van 'Snelle Hulpwagen' naar 'Commandowagen' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "R01: Kenteken van '' naar '1-PBV-779' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "P17: Kenteken van '' naar '1-NXC-045' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "P16: Adres van 'Namur' naar 'Héliport' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "P16: Afkorting van 'CCFM' naar 'HZA' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "P16: TypeVoertuig van 'Bosbrand Autopomp Terreinvaardig' naar 'Halfzware Autopomp' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "P16: Kenteken van '' naar '1-FYE-888' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "P19: Adres van 'Héliport' naar 'Namur' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "P19: Afkorting van 'HZA' naar 'CCFM' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "P19: TypeVoertuig van 'Halfzware Autopomp' naar 'Bosbrand Autopomp Terreinvaardig' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "P19: Kenteken van '1-FYN-372' naar '1-XUN-829' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "P11: Kenteken van '' naar '1-DYB-878' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "J11: Kenteken van '' naar '1-CYQ-183' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "S11: Kenteken van '' naar '1-YBK-994' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "S11: Bijzonderheden van '' naar 'Rehab' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "P02: Adres van 'Eghezée' naar 'Namur' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "P12: Afkorting van 'LA' naar 'HZA' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "P12: TypeVoertuig van 'Lichte Autopomp' naar 'Halfzware Autopomp' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "P12: Kenteken van '' naar '1-DYF-465' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "V19: Kenteken van '' naar '1-PCD-395' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "R9: Kenteken van '' naar 'QAI-795' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "R12: Kenteken van '' naar '2-DKQ-220' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "TC11: Kenteken van '' naar '1-NXB-581' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "C16: Adres van 'Mouscron' naar 'Estaimpuis' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "C16: Kenteken van '' naar '1-JUJ-316' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VC10: Adres van 'Mouscron' naar 'Estaimpuis' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VC10: Afkorting van 'PM' naar 'CO' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VC10: TypeVoertuig van 'Personeel / Materiaal Voertuig' naar 'Commandowagen' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VC10: Kenteken van '' naar '1-KJR-605' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "MB3: Kenteken van '' naar '1-ULP-641' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VS2: Kenteken van '' naar '1-SJR-245' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VL22: Adres van 'Estaimpuis' naar 'Mouscron' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VS4: Kenteken van '' naar '1-TFL-137' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VC19: Afkorting van 'DB' naar 'CO' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VC19: TypeVoertuig van 'Dienstbus' naar 'Commandowagen' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "VC19: Kenteken van '' naar '1-KJR-681' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "J12: Afkorting van 'DAT' naar 'HR' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "J12: TypeVoertuig van 'Dienstauto Terreinvaardig' naar 'RISC / GRIMP ( Hoogteredding )' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Nage",
+        "Description": "J12: Kenteken van '' naar '1-CYQ-184' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "MOUSCRON 3: Kenteken van '' naar '2-DRL-426' aangepast",
+        "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "'' omgenummerd naar 'VS4'",
+        "Time": "12-12-2026 00:03:14"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "added": [
       {
@@ -17639,197 +18292,6 @@
         "Regio": "5 - Twente (VRT)",
         "Description": "05-9064: TypeVoertuig van 'Natuurbrandbestrijdingshaakarmbak' naar 'Multifunctioneel voertuig terreinvaardig' aangepast",
         "Time": "11-11-2026 20:04:07"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "added": [
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "PH-5RR BUL-BUD toegevoegd aan Moezelweg",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "PH-7RR BUL-BUD toegevoegd aan Moezelweg",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "BRUTUS I BU-VRB toegevoegd aan Moezelweg",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "14 - Gooi en Vechtstreek (VRGV)",
-        "Description": "PBA Vliegveld Hilversum PBA toegevoegd aan Vliegveld Hilversum",
-        "Time": "10-11-2026 17:02:56"
-      }
-    ],
-    "removed": [
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "PH-7QE VKL-DRG verwijderd van Moezelweg",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "PH-7QD VKL-DRG verwijderd van Moezelweg",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "14 - Gooi en Vechtstreek (VRGV)",
-        "Description": "PBA Vleigveld Hilversum PBA verwijderd van Vliegveld Hilversum",
-        "Time": "10-11-2026 17:02:56"
-      }
-    ],
-    "changed": [
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-1605: Afkorting van 'DB' naar 'VK-TDV' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-1605: Bijzonderheden van 'Bezetting: 9 personen.' naar 'Tijdelijk vervangend voertuig VK-TDV tot de 17-9088 vervangen is.' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-1605: Extra Afkortingen van '' naar 'BUL-BUD' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "PH-1ZK: Afkorting van 'VKL-DRG' naar 'BUL-BUD' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "PH-1ZK: Bijzonderheden van 'TDV drone.' naar 'Kleine buitendrone t.b.v. TDV. Bevind zich in de TL-TDV.' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-9088: Kenteken van '7-VZJ-86' naar 'ONBEKEND' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-9088: Bijzonderheden van '' naar 'Wordt december 2026 vervangen, tijdelijk rijdt de 17-1605 als VK-TDV.' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-9088: Extra Afkortingen van '' naar 'BUL-BUD' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-9099: Kenteken van 'VHG-76-X' naar 'ONBEKEND' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-9099: Bijzonderheden van 'Piketvoertuig.' naar 'Piketvoertuig. Wordt maart 2027 vervangen, tijdelijk rijdt de 17-9906 als TL-TDV.' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-9099: Extra Afkortingen van 'BUL-DRK, BUV-SN, BU-BRB' naar 'BUL-BUD, BUL-BID, BUV-OWD, BUV-SN, BU-BRB, BU-VRB' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-9906: Afkorting van 'DA' naar 'TL-TDV' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-9906: Bijzonderheden van 'Reserve piketvoertuig.' naar 'Reserve piketvoertuig. Tijdelijk vervangend voertuig TL-TDV tot de 17-9099 vervangen is.' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-9906: Extra Afkortingen van '' naar 'BUL-BUD, BUL-BID, BUV-OWD, BUV-SN, BU-BRB, BU-VRB' aangepast",
-        "Time": "10-11-2026 00:02:16"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-0251: Kenteken van 'BV-FG-03' naar 'BD-566-V' aangepast",
-        "Time": "10-11-2026 23:03:40"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-4523: Bijzonderheden van 'T.b.v. CBRN.' naar 'Haakarmbak met zeilen t.b.v. CBRN.' aangepast",
-        "Time": "10-11-2026 23:03:40"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "17-5067: Kenteken van 'ONBEKEND' naar 'BF-914-B' aangepast",
-        "Time": "10-11-2026 23:03:40"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Reddingsbrigade",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "'17-0181' omgenummerd naar '17-0115'",
-        "Time": "10-11-2026 23:03:40"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Reddingsbrigade",
-        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
-        "Description": "'17-0182' omgenummerd naar '17-0116'",
-        "Time": "10-11-2026 23:03:40"
       }
     ]
   }
