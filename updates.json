@@ -15,9 +15,24 @@
         "Regio": "1 - Groningen (VRG)",
         "Description": "GEEN BMA-OTO toegevoegd aan Winschoten",
         "Time": "11-12-2026 13:02:38"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "4 - IJsselland (VRIJ)",
+        "Description": "04-1861 DPH-GW toegevoegd aan Genemuiden",
+        "Time": "11-12-2026 14:03:10"
       }
     ],
-    "removed": [],
+    "removed": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "4 - IJsselland (VRIJ)",
+        "Description": "04-1865 DPH-GW verwijderd van Genemuiden",
+        "Time": "11-12-2026 14:03:10"
+      }
+    ],
     "changed": [
       {
         "Land": "NL",
@@ -53,6 +68,34 @@
         "Regio": "3 - Drenthe (VRD)",
         "Description": "GEEN: Bijzonderheden van 'Bezetting: 4 personen.' naar 'Bezetting: 3 personen.' aangepast",
         "Time": "11-12-2026 00:03:26"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "19 - Zeeland (VRZ)",
+        "Description": "19-8508: Kenteken van 'ONBEKEND' naar 'KJ-072-L' aangepast",
+        "Time": "11-12-2026 14:03:10"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "19 - Zeeland (VRZ)",
+        "Description": "19-8508: Bijzonderheden van '' naar 'Bezetting: 5 personen.' aangepast",
+        "Time": "11-12-2026 14:03:10"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "4 - IJsselland (VRIJ)",
+        "Description": "'05-1885' omgenummerd naar '04-1885'",
+        "Time": "11-12-2026 14:03:10"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "19 - Zeeland (VRZ)",
+        "Description": "'19-4508' omgenummerd naar '19-8508'",
+        "Time": "11-12-2026 14:03:10"
       }
     ]
   },
