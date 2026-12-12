@@ -50,6 +50,27 @@
         "Regio": "21 - Brabant-Noord (VRBN)",
         "Description": "21-3581 DB toegevoegd aan Schijndel",
         "Time": "12-12-2026 14:03:21"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-0036 TS toegevoegd aan Den Bosch",
+        "Time": "12-12-2026 17:03:21"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-3382 BSA toegevoegd aan Zeeland",
+        "Time": "12-12-2026 17:03:21"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-4011 OR toegevoegd aan Vierlingsbeek",
+        "Time": "12-12-2026 17:03:21"
       }
     ],
     "removed": [
@@ -157,6 +178,20 @@
         "Regio": "21 - Brabant-Noord (VRBN)",
         "Description": "21-0099 COH-MU verwijderd van Veghel",
         "Time": "12-12-2026 15:04:11"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-Dienstauto DA verwijderd van Den Bosch",
+        "Time": "12-12-2026 17:03:21"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "GEEN DA verwijderd van Den Bosch",
+        "Time": "12-12-2026 17:03:21"
       }
     ],
     "changed": [
@@ -1636,6 +1671,48 @@
         "Regio": "21 - Brabant-Noord (VRBN)",
         "Description": "VW-LO: Bijzonderheden van '' naar 'T.b.v TD' aangepast",
         "Time": "12-12-2026 15:04:11"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-2381: Afkorting van 'PM' naar 'DB' aangepast",
+        "Time": "12-12-2026 17:03:21"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-2381: TypeVoertuig van 'Personeel/materieelvoertuig' naar 'Dienstbus' aangepast",
+        "Time": "12-12-2026 17:03:21"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-2381: Kenteken van '8-VFT-58' naar '11-TNF-7' aangepast",
+        "Time": "12-12-2026 17:03:21"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-2381: Bijzonderheden van 'Bezetting: 7 personen.' naar 'Bezetting: 9 personen.' aangepast",
+        "Time": "12-12-2026 17:03:21"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-0041: Adres van 'Den Bosch' naar 'Uden' aangepast",
+        "Time": "12-12-2026 17:03:21"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-2381'",
+        "Time": "12-12-2026 17:03:21"
       }
     ]
   },
