@@ -76623,19 +76623,6 @@
     "last_tenaamstelling_check_date": "2026-12-08",
     "aantal_zitplaatsen": "4"
   },
-  "J-369-HR": {
-    "expiry": "2027-08-04",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "17-215"
-    ],
-    "last_check_date": "2026-08-05",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2020-12-29",
-    "last_tenaamstelling_check_date": "2026-12-09",
-    "aantal_zitplaatsen": "4"
-  },
   "JGF-70-P": {
     "expiry": "2027-09-19",
     "checked": true,
@@ -109809,5 +109796,18 @@
     "last_expired_notification_date": null,
     "datum_tenaamstelling_dt": null,
     "last_tenaamstelling_check_date": "2026-12-12"
+  },
+  "NDB-51-Z": {
+    "expiry": "2029-04-30",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "17-215"
+    ],
+    "last_check_date": "2026-12-12",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-10-20",
+    "last_tenaamstelling_check_date": "2026-12-12",
+    "aantal_zitplaatsen": "5"
   }
 }

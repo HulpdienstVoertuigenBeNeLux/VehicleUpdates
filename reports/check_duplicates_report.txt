@@ -146,10 +146,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,744  (of 10,141 total)
+  Records checked : 6,746  (of 10,143 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  547 value(s) affected
+  Duplicate Roepnummer  --  548 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -2444,6 +2444,20 @@
       Roepnummer  : C301
       Kenteken    : 2-FEZ-745
 
+  >> 'C302'  (3x)
+      Adres       : Huy
+      Hulpdienst  : Brandweer
+      Roepnummer  : C302
+      Kenteken    : 1-NNB-311
+      Adres       : Aubange
+      Hulpdienst  : Brandweer
+      Roepnummer  : C302
+      Kenteken    : 1-KKR-672
+      Adres       : Aubange
+      Hulpdienst  : Brandweer
+      Roepnummer  : C302
+      Kenteken    : 1-KKR-672
+
   >> 'C303'  (2x)
       Adres       : Huy
       Hulpdienst  : Brandweer
@@ -3132,16 +3146,6 @@
       Roepnummer  : E11
       Kenteken    : 2-EWH-336
 
-  >> 'E110'  (2x)
-      Adres       : Middelkerke
-      Hulpdienst  : Brandweer
-      Roepnummer  : E110
-      Kenteken    : 1-JNC-275
-      Adres       : Neufchâteau
-      Hulpdienst  : Brandweer
-      Roepnummer  : E110
-      Kenteken    : 
-
   >> 'E112'  (2x)
       Adres       : Brugge
       Hulpdienst  : Brandweer
@@ -3331,6 +3335,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : E31
       Kenteken    : 1-NAU-437
+
+  >> 'E310'  (2x)
+      Adres       : Belgiek
+      Hulpdienst  : Brandweer
+      Roepnummer  : E310
+      Kenteken    : 1-VCL-601
+      Adres       : Neufchâteau
+      Hulpdienst  : Brandweer
+      Roepnummer  : E310
+      Kenteken    : 1-KGK-172
 
   >> 'E314'  (2x)
       Adres       : Ledegem
@@ -3718,7 +3732,7 @@
       Adres       : Aubange
       Hulpdienst  : Brandweer
       Roepnummer  : L102
-      Kenteken    : 1-YNW-759
+      Kenteken    : 1-KKR-860
 
   >> 'L106'  (2x)
       Adres       : Oostende
@@ -5460,7 +5474,7 @@
       Roepnummer  : R19
       Kenteken    : 2-JDP-228
 
-  >> 'R2'  (4x)
+  >> 'R2'  (3x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : R2
@@ -5470,10 +5484,6 @@
       Roepnummer  : R2
       Kenteken    : 
       Adres       : Namur
-      Hulpdienst  : Brandweer
-      Roepnummer  : R2
-      Kenteken    : 
-      Adres       : Neufchâteau
       Hulpdienst  : Brandweer
       Roepnummer  : R2
       Kenteken    : 
@@ -7395,8 +7405,18 @@
       Kenteken    : 2-JUP-244
 
 --------------------------------------------------------------------------------
-  Duplicate Kenteken  --  1 value(s) affected
+  Duplicate Kenteken  --  2 value(s) affected
 --------------------------------------------------------------------------------
+
+  >> '1-KKR-672'  (2x)
+      Adres       : Aubange
+      Hulpdienst  : Brandweer
+      Roepnummer  : C302
+      Kenteken    : 1-KKR-672
+      Adres       : Aubange
+      Hulpdienst  : Brandweer
+      Roepnummer  : C302
+      Kenteken    : 1-KKR-672
 
   >> 'RIB'  (91x)
       Adres       : R1 Leopold
