@@ -8307,13 +8307,6 @@
     "carrosserie_voertuig_nummer_europese_omschrijving": "Open laadvloer"
   },
   {
-    "kenteken": "51BXS2",
-    "carrosserie_volgnummer": "1",
-    "carrosserie_voertuig_nummer_code_volgnummer": "1",
-    "carrosseriecode": "03",
-    "carrosserie_voertuig_nummer_europese_omschrijving": "Gesloten opbouw"
-  },
-  {
     "kenteken": "51BGN7",
     "carrosserie_volgnummer": "1",
     "carrosserie_voertuig_nummer_code_volgnummer": "1",
@@ -8459,6 +8452,13 @@
     "carrosserie_voertuig_nummer_code_volgnummer": "2",
     "carrosseriecode": "09",
     "carrosserie_voertuig_nummer_europese_omschrijving": "Voertuig met haakarm"
+  },
+  {
+    "kenteken": "51BXS2",
+    "carrosserie_volgnummer": "1",
+    "carrosserie_voertuig_nummer_code_volgnummer": "1",
+    "carrosseriecode": "03",
+    "carrosserie_voertuig_nummer_europese_omschrijving": "Gesloten opbouw"
   },
   {
     "kenteken": "51BXZ9",
@@ -31554,6 +31554,10 @@
     "no_data": true
   },
   {
+    "kenteken": "NBD51Z",
+    "no_data": true
+  },
+  {
     "kenteken": "NBD52Z",
     "no_data": true
   },
@@ -31563,10 +31567,6 @@
   },
   {
     "kenteken": "NBD58Z",
-    "no_data": true
-  },
-  {
-    "kenteken": "NDB51Z",
     "no_data": true
   },
   {
