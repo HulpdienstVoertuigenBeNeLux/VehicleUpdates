@@ -2375,13 +2375,13 @@
       "001",
       "AFO",
       "Airport fire officer",
-      "",
+      "2-EFY-161",
       "",
       "",
       "Brandweer",
       "Antwerpen Zone - Antwerpen",
       "",
-      "",
+      "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/001-2-EFY-161-1797073453253.webp",
       "",
       "VEH-001-POST-2004"
     ],
@@ -2390,13 +2390,13 @@
       "002",
       "CT",
       "Crashtender",
-      "",
+      "1-VKZ-634",
       "",
       "",
       "Brandweer",
       "Antwerpen Zone - Antwerpen",
       "",
-      "",
+      "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/002-1-VKZ-634-1797073664425.webp",
       "",
       "VEH-002-POST-2004"
     ],
@@ -2405,28 +2405,28 @@
       "003",
       "CT",
       "Crashtender",
-      "",
+      "1-LAN-310",
       "",
       "",
       "Brandweer",
       "Antwerpen Zone - Antwerpen",
       "",
-      "",
+      "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/003-1-LAN-310-1797073546512.webp",
       "",
       "VEH-003-POST-2004"
     ],
     [
       "Antwerpen",
       "004",
-      "(DA) CO",
-      "Dienstauto Commando",
-      "",
+      "CO",
+      "Commandowagen",
+      "1-LEG-722",
       "",
       "",
       "Brandweer",
       "Antwerpen Zone - Antwerpen",
       "",
-      "",
+      "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/unknown-1-LEG-722-1795690876168.webp",
       "",
       "VEH-004-POST-2004"
     ],
@@ -2435,7 +2435,7 @@
       "005",
       "HZA",
       "Halfzware Autopomp",
-      "",
+      "1-RLF-774",
       "",
       "",
       "Brandweer",
@@ -2450,7 +2450,7 @@
       "006",
       "HA",
       "Haakarmvoertuig",
-      "",
+      "1-LTD-775",
       "",
       "",
       "Brandweer",
@@ -2463,9 +2463,9 @@
     [
       "Antwerpen",
       "007",
-      "(DB) PM",
-      "Dienstbus Personeel / Materiaal",
-      "",
+      "PM",
+      "Personeel / Materiaal Voertuig",
+      "1-NBN-045",
       "",
       "",
       "Brandweer",
@@ -2479,7 +2479,7 @@
       "Antwerpen",
       "008",
       "DA",
-      "Dienstauto",
+      "Crashtender",
       "",
       "",
       "",
@@ -2494,7 +2494,7 @@
       "Antwerpen",
       "009",
       "CT",
-      "Crashtender",
+      "",
       "",
       "",
       "",
@@ -2510,7 +2510,7 @@
       "010",
       "HA",
       "Haakarmvoertuig",
-      "",
+      "1-RBT-127",
       "",
       "",
       "Brandweer",
@@ -2523,8 +2523,8 @@
     [
       "Antwerpen",
       "",
-      "(DB) CP-OPS",
-      "Dienstbus CP-OPS",
+      "CP-OPS",
+      "Commandowagen",
       "",
       "",
       "",
@@ -2534,21 +2534,6 @@
       "",
       "",
       "VEH-011-POST-2004"
-    ],
-    [
-      "Antwerpen",
-      "",
-      "DA",
-      "Dienstauto",
-      "1-LEG-722",
-      "",
-      "",
-      "Brandweer",
-      "Antwerpen Zone - Antwerpen",
-      "",
-      "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/unknown-1-LEG-722-1795690876168.webp",
-      "",
-      "VEH-012-POST-2004"
     ],
     [
       "Antwerpen",
@@ -2563,13 +2548,28 @@
       "",
       "",
       "",
-      "VEH-013-POST-2004"
+      "VEH-012-POST-2004"
     ],
     [
       "Antwerpen",
       "C036",
       "BMC",
       "Bijzondere Materialen Container",
+      "",
+      "",
+      "",
+      "Brandweer",
+      "Antwerpen Zone - Antwerpen",
+      "",
+      "",
+      "",
+      "VEH-013-POST-2004"
+    ],
+    [
+      "Antwerpen",
+      "",
+      "WTC",
+      "Watertank Container",
       "",
       "",
       "",
@@ -2594,21 +2594,6 @@
       "",
       "",
       "VEH-015-POST-2004"
-    ],
-    [
-      "Antwerpen",
-      "",
-      "WTC",
-      "Watertank Container",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Antwerpen Zone - Antwerpen",
-      "",
-      "",
-      "",
-      "VEH-016-POST-2004"
     ],
     [
       "Antwerpen Zone 2 ( Rivierenland )",
@@ -70603,7 +70588,7 @@
       "",
       "",
       "",
-      "VEH-024-POST-2019"
+      "VEH-022-POST-2019"
     ],
     [
       "Namur",
@@ -70618,7 +70603,7 @@
       "",
       "",
       "",
-      "VEH-025-POST-2019"
+      "VEH-023-POST-2019"
     ],
     [
       "Namur",
@@ -70633,7 +70618,7 @@
       "",
       "",
       "",
-      "VEH-026-POST-2019"
+      "VEH-024-POST-2019"
     ],
     [
       "Namur",
@@ -70648,7 +70633,7 @@
       "",
       "",
       "",
-      "VEH-027-POST-2019"
+      "VEH-025-POST-2019"
     ],
     [
       "Namur",
@@ -70663,7 +70648,7 @@
       "",
       "",
       "",
-      "VEH-028-POST-2019"
+      "VEH-026-POST-2019"
     ],
     [
       "Namur",
@@ -70678,7 +70663,7 @@
       "",
       "",
       "",
-      "VEH-029-POST-2019"
+      "VEH-027-POST-2019"
     ],
     [
       "Namur",
@@ -70693,7 +70678,7 @@
       "",
       "",
       "",
-      "VEH-030-POST-2019"
+      "VEH-028-POST-2019"
     ],
     [
       "Namur",
@@ -70708,7 +70693,7 @@
       "",
       "",
       "",
-      "VEH-031-POST-2019"
+      "VEH-029-POST-2019"
     ],
     [
       "Namur",
@@ -70723,7 +70708,7 @@
       "",
       "",
       "",
-      "VEH-032-POST-2019"
+      "VEH-030-POST-2019"
     ],
     [
       "Namur",
@@ -70738,7 +70723,7 @@
       "",
       "",
       "",
-      "VEH-033-POST-2019"
+      "VEH-031-POST-2019"
     ],
     [
       "Namur",
@@ -70753,7 +70738,7 @@
       "",
       "",
       "",
-      "VEH-034-POST-2019"
+      "VEH-032-POST-2019"
     ],
     [
       "Namur",
@@ -70768,7 +70753,7 @@
       "",
       "",
       "",
-      "VEH-035-POST-2019"
+      "VEH-033-POST-2019"
     ],
     [
       "Namur",
@@ -70783,7 +70768,7 @@
       "",
       "",
       "",
-      "VEH-036-POST-2019"
+      "VEH-034-POST-2019"
     ],
     [
       "Namur",
@@ -70798,7 +70783,7 @@
       "",
       "",
       "",
-      "VEH-037-POST-2019"
+      "VEH-035-POST-2019"
     ],
     [
       "Namur",
@@ -70813,7 +70798,7 @@
       "",
       "",
       "",
-      "VEH-038-POST-2019"
+      "VEH-036-POST-2019"
     ],
     [
       "Namur",
@@ -70828,7 +70813,7 @@
       "",
       "",
       "",
-      "VEH-039-POST-2019"
+      "VEH-037-POST-2019"
     ],
     [
       "Namur",
@@ -70843,7 +70828,7 @@
       "",
       "",
       "",
-      "VEH-040-POST-2019"
+      "VEH-038-POST-2019"
     ],
     [
       "Namur",
@@ -70858,7 +70843,7 @@
       "",
       "",
       "",
-      "VEH-041-POST-2019"
+      "VEH-039-POST-2019"
     ],
     [
       "Namur",
@@ -70873,7 +70858,7 @@
       "",
       "",
       "",
-      "VEH-042-POST-2019"
+      "VEH-040-POST-2019"
     ],
     [
       "Namen Zone 3 ( Val de Sambre )",

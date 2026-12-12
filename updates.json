@@ -29,6 +29,20 @@
         "Regio": "Namen Zone - Nage",
         "Description": " CO toegevoegd aan Namur",
         "Time": "12-12-2026 00:03:14"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-4481 DA toegevoegd aan Heusden",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "GEEN BMA-OTO toegevoegd aan Heusden",
+        "Time": "12-12-2026 13:03:08"
       }
     ],
     "removed": [
@@ -87,6 +101,34 @@
         "Regio": "Namen Zone - Nage",
         "Description": "CD4 CO verwijderd van Namur",
         "Time": "12-12-2026 01:03:14"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "GEEN LOA verwijderd van Boxmeer",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-791 DA verwijderd van Oss",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "GEEN DB verwijderd van Schaijk",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "GEEN BMA-OTO verwijderd van Heusden",
+        "Time": "12-12-2026 13:03:08"
       }
     ],
     "changed": [
@@ -1041,6 +1083,286 @@
         "Regio": "10 - Noord-Holland-Noord (VRNHN)",
         "Description": "10-212: Kenteken van 'G-809-TP' naar 'ONBEKEND' aangepast",
         "Time": "12-12-2026 11:02:58"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "GEEN: Bijzonderheden van 'Bezetting: 9 personen.' naar 'T.b.v. brandveilig leven. Bezetting: 9 personen.' aangepast",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-Oefentank: Afkorting van 'LOH' naar 'BMA-OTO' aangepast",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "21-Oefentank: TypeVoertuig van 'Logistiek haakarmbak' naar 'Bijzonder materieel aanhanger t.b.v. opleiding, training en oefenen' aangepast",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-0381'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-0581'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-0781'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'21-DB' omgenummerd naar '21-1281'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-1581'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-1781'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-1881'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-1981'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-2082'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-2281'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-2581'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-2981'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-3281'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'21-3301' omgenummerd naar '21-3381'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'21-3701' omgenummerd naar '21-3781'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'21-38**' omgenummerd naar 'GEEN'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-4381'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "'GEEN' omgenummerd naar '21-4581'",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "GEEN: Afkorting van 'DB' naar 'DA' aangepast",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "21 - Brabant-Noord (VRBN)",
+        "Description": "GEEN: TypeVoertuig van 'Dienstbus' naar 'Dienstauto' aangepast",
+        "Time": "12-12-2026 13:03:08"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "001: Kenteken van '' naar '2-EFY-161' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "002: Kenteken van '' naar '1-VKZ-634' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "003: Kenteken van '' naar '1-LAN-310' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "004: Afkorting van '(DA) CO' naar 'CO' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "004: TypeVoertuig van 'Dienstauto Commando' naar 'Commandowagen' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "004: Kenteken van '' naar '1-LEG-722' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "005: Kenteken van '' naar '1-RLF-774' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "006: Kenteken van '' naar '1-LTD-775' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "007: Afkorting van '(DB) PM' naar 'PM' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "007: TypeVoertuig van 'Dienstbus Personeel / Materiaal' naar 'Personeel / Materiaal Voertuig' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "007: Kenteken van '' naar '1-NBN-045' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "008: TypeVoertuig van 'Dienstauto' naar 'Crashtender' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "009: TypeVoertuig van 'Crashtender' naar '' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "010: Kenteken van '' naar '1-RBT-127' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "'' omgenummerd naar '004'",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": ": Afkorting van 'DA' naar 'CO' aangepast",
+        "Time": "12-12-2026 13:04:38"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": ": TypeVoertuig van 'Dienstauto' naar 'Commandowagen' aangepast",
+        "Time": "12-12-2026 13:04:38"
       }
     ]
   },
