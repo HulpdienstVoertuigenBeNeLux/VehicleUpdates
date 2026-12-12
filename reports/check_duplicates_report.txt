@@ -126,10 +126,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,753  (of 10,150 total)
+  Records checked : 6,745  (of 10,142 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  551 value(s) affected
+  Duplicate Roepnummer  --  547 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -1570,7 +1570,7 @@
       Roepnummer  : AW15
       Kenteken    : 
 
-  >> 'B01'  (3x)
+  >> 'B01'  (2x)
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : B01
@@ -1579,10 +1579,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : B01
       Kenteken    : 1-CYB-029
-      Adres       : Namur
-      Hulpdienst  : Brandweer
-      Roepnummer  : B01
-      Kenteken    : 1-PCB-203
 
   >> 'B03'  (2x)
       Adres       : Lommel
@@ -1628,7 +1624,7 @@
       Roepnummer  : B102
       Kenteken    : 1-PSX-396
 
-  >> 'B11'  (4x)
+  >> 'B11'  (5x)
       Adres       : Sint-Job-in-'t-Goor
       Hulpdienst  : Brandweer
       Roepnummer  : B11
@@ -1645,6 +1641,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : B11
       Kenteken    : 1-TFT-465
+      Adres       : Namur
+      Hulpdienst  : Brandweer
+      Roepnummer  : B11
+      Kenteken    : 1-PCB-203
 
   >> 'B12'  (3x)
       Adres       : Bree
@@ -1658,7 +1658,7 @@
       Adres       : Namur
       Hulpdienst  : Brandweer
       Roepnummer  : B12
-      Kenteken    : 
+      Kenteken    : 1-PCB-356
 
   >> 'B13'  (3x)
       Adres       : Bree
@@ -2116,7 +2116,7 @@
       Roepnummer  : C11
       Kenteken    : 1-NXC-428
 
-  >> 'C12'  (8x)
+  >> 'C12'  (9x)
       Adres       : Geel
       Hulpdienst  : Brandweer
       Roepnummer  : C12
@@ -2149,6 +2149,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C12
       Kenteken    : 1-JUH-730
+      Adres       : Namur
+      Hulpdienst  : Brandweer
+      Roepnummer  : C12
+      Kenteken    : 1-NXC-452
 
   >> 'C13'  (4x)
       Adres       : Hasselt
@@ -3176,16 +3180,6 @@
       Roepnummer  : E14
       Kenteken    : 1-YUV-785
 
-  >> 'E15'  (2x)
-      Adres       : Héliport
-      Hulpdienst  : Brandweer
-      Roepnummer  : E15
-      Kenteken    : 2-DEL-235
-      Adres       : Namur
-      Hulpdienst  : Brandweer
-      Roepnummer  : E15
-      Kenteken    : 
-
   >> 'E19'  (2x)
       Adres       : Genk
       Hulpdienst  : Brandweer
@@ -3508,16 +3502,6 @@
       Adres       : Tielt
       Hulpdienst  : Brandweer
       Roepnummer  : EL1
-      Kenteken    : 
-
-  >> 'G11'  (2x)
-      Adres       : Sint-Gillis-Waas
-      Hulpdienst  : Brandweer
-      Roepnummer  : G11
-      Kenteken    : 
-      Adres       : Namur
-      Hulpdienst  : Brandweer
-      Roepnummer  : G11
       Kenteken    : 
 
   >> 'GEEL 1'  (2x)
@@ -4658,7 +4642,7 @@
       Adres       : Namur
       Hulpdienst  : Ambulance
       Roepnummer  : NAMUR 1
-      Kenteken    : 
+      Kenteken    : 2-CTE-010
       Adres       : Namur
       Hulpdienst  : Ambulance
       Roepnummer  : NAMUR 1
@@ -4776,7 +4760,7 @@
       Roepnummer  : P12
       Kenteken    : 1-DYF-465
 
-  >> 'P13'  (3x)
+  >> 'P13'  (2x)
       Adres       : Zaventem
       Hulpdienst  : Brandweer
       Roepnummer  : P13
@@ -4785,10 +4769,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P13
       Kenteken    : 1-TVL-848
-      Adres       : Namur
-      Hulpdienst  : Brandweer
-      Roepnummer  : P13
-      Kenteken    : 
 
   >> 'P14'  (2x)
       Adres       : Zaventem
@@ -5325,20 +5305,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P9
       Kenteken    : 1-GYR-180
-
-  >> 'PC1'  (3x)
-      Adres       : Lede
-      Hulpdienst  : Brandweer
-      Roepnummer  : PC1
-      Kenteken    : 
-      Adres       : Namur
-      Hulpdienst  : Brandweer
-      Roepnummer  : PC1
-      Kenteken    : 
-      Adres       : Namur
-      Hulpdienst  : Brandweer
-      Roepnummer  : PC1
-      Kenteken    : 
 
   >> 'PV1'  (14x)
       Adres       : Aarsele
@@ -6270,7 +6236,7 @@
       Roepnummer  : T1
       Kenteken    : 
 
-  >> 'T11'  (8x)
+  >> 'T11'  (9x)
       Adres       : Bree
       Hulpdienst  : Brandweer
       Roepnummer  : T11
@@ -6303,8 +6269,12 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T11
       Kenteken    : 
+      Adres       : Namur
+      Hulpdienst  : Brandweer
+      Roepnummer  : T11
+      Kenteken    : 1-TTE-466
 
-  >> 'T12'  (6x)
+  >> 'T12'  (7x)
       Adres       : Bree
       Hulpdienst  : Brandweer
       Roepnummer  : T12
@@ -6329,8 +6299,12 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T12
       Kenteken    : 1-JUH-619
+      Adres       : Namur
+      Hulpdienst  : Brandweer
+      Roepnummer  : T12
+      Kenteken    : 1-TTE-391
 
-  >> 'T13'  (4x)
+  >> 'T13'  (3x)
       Adres       : Hasselt
       Hulpdienst  : Brandweer
       Roepnummer  : T13
@@ -6343,12 +6317,8 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T13
       Kenteken    : 1-CYD-241
-      Adres       : Namur
-      Hulpdienst  : Brandweer
-      Roepnummer  : T13
-      Kenteken    : 
 
-  >> 'T14'  (4x)
+  >> 'T14'  (3x)
       Adres       : Sint-Truiden
       Hulpdienst  : Brandweer
       Roepnummer  : T14
@@ -6358,10 +6328,6 @@
       Roepnummer  : T14
       Kenteken    : 1-LGG-876
       Adres       : Héliport
-      Hulpdienst  : Brandweer
-      Roepnummer  : T14
-      Kenteken    : 
-      Adres       : Namur
       Hulpdienst  : Brandweer
       Roepnummer  : T14
       Kenteken    : 
@@ -6400,17 +6366,7 @@
       Roepnummer  : T17
       Kenteken    : 1-KLH-928
 
-  >> 'T18'  (2x)
-      Adres       : Tournai
-      Hulpdienst  : Brandweer
-      Roepnummer  : T18
-      Kenteken    : 
-      Adres       : Namur
-      Hulpdienst  : Brandweer
-      Roepnummer  : T18
-      Kenteken    : 
-
-  >> 'T19'  (3x)
+  >> 'T19'  (4x)
       Adres       : Genk
       Hulpdienst  : Brandweer
       Roepnummer  : T19
@@ -6423,6 +6379,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T19
       Kenteken    : 1-KJR-398
+      Adres       : Namur
+      Hulpdienst  : Brandweer
+      Roepnummer  : T19
+      Kenteken    : 1-YVW-723
 
   >> 'T2'  (7x)
       Adres       : Vilvoorde
@@ -7038,7 +6998,7 @@
       Roepnummer  : V109
       Kenteken    : 1-KGF-423
 
-  >> 'V11'  (3x)
+  >> 'V11'  (4x)
       Adres       : Bree
       Hulpdienst  : Brandweer
       Roepnummer  : V11
@@ -7051,6 +7011,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : V11
       Kenteken    : 
+      Adres       : Namur
+      Hulpdienst  : Brandweer
+      Roepnummer  : V11
+      Kenteken    : 2-GHL-570
 
   >> 'V112'  (2x)
       Adres       : Saint-Hubert
@@ -7074,7 +7038,7 @@
       Adres       : Namur
       Hulpdienst  : Brandweer
       Roepnummer  : V12
-      Kenteken    : 
+      Kenteken    : 1-PCB-229
 
   >> 'V19'  (2x)
       Adres       : Héliport
