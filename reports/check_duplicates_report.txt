@@ -146,10 +146,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,755  (of 10,152 total)
+  Records checked : 6,752  (of 10,149 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  550 value(s) affected
+  Duplicate Roepnummer  --  551 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -1644,7 +1644,7 @@
       Roepnummer  : B102
       Kenteken    : 1-PSX-396
 
-  >> 'B11'  (5x)
+  >> 'B11'  (6x)
       Adres       : Sint-Job-in-'t-Goor
       Hulpdienst  : Brandweer
       Roepnummer  : B11
@@ -1661,6 +1661,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : B11
       Kenteken    : 1-TFT-465
+      Adres       : Nivelles
+      Hulpdienst  : Brandweer
+      Roepnummer  : B11
+      Kenteken    : 
       Adres       : Namur
       Hulpdienst  : Brandweer
       Roepnummer  : B11
@@ -2592,7 +2596,7 @@
       Adres       : Nivelles
       Hulpdienst  : Brandweer
       Roepnummer  : C41
-      Kenteken    : 
+      Kenteken    : 1-NAU-402
       Adres       : Eghezée
       Hulpdienst  : Brandweer
       Roepnummer  : C41
@@ -3392,7 +3396,7 @@
       Roepnummer  : E405
       Kenteken    : 
 
-  >> 'E41'  (5x)
+  >> 'E41'  (4x)
       Adres       : Lanaken
       Hulpdienst  : Brandweer
       Roepnummer  : E41
@@ -3405,10 +3409,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : E41
       Kenteken    : 1-JLV-288
-      Adres       : Nivelles
-      Hulpdienst  : Brandweer
-      Roepnummer  : E41
-      Kenteken    : 
       Adres       : Eghezée
       Hulpdienst  : Brandweer
       Roepnummer  : E41
@@ -3422,7 +3422,7 @@
       Adres       : Nivelles
       Hulpdienst  : Brandweer
       Roepnummer  : E43
-      Kenteken    : 
+      Kenteken    : 1-WSF-031
 
   >> 'E5'  (2x)
       Adres       : Héliport
@@ -5188,7 +5188,7 @@
       Adres       : Nivelles
       Hulpdienst  : Brandweer
       Roepnummer  : P41
-      Kenteken    : 
+      Kenteken    : 1-CYG-178
 
   >> 'P42'  (4x)
       Adres       : Héliport
@@ -5216,7 +5216,7 @@
       Adres       : Nivelles
       Hulpdienst  : Brandweer
       Roepnummer  : P43
-      Kenteken    : 
+      Kenteken    : 1-CYG-177
       Adres       : Eghezée
       Hulpdienst  : Brandweer
       Roepnummer  : P43
@@ -6646,11 +6646,21 @@
       Adres       : Nivelles
       Hulpdienst  : Brandweer
       Roepnummer  : T41
-      Kenteken    : 
+      Kenteken    : 2-EJN-480
       Adres       : Eghezée
       Hulpdienst  : Brandweer
       Roepnummer  : T41
       Kenteken    : 1-PCB-275
+
+  >> 'T42'  (2x)
+      Adres       : Héliport
+      Hulpdienst  : Brandweer
+      Roepnummer  : T42
+      Kenteken    : 
+      Adres       : Nivelles
+      Hulpdienst  : Brandweer
+      Roepnummer  : T42
+      Kenteken    : 1-NAT-179
 
   >> 'T44'  (2x)
       Adres       : Héliport
@@ -6660,7 +6670,7 @@
       Adres       : Nivelles
       Hulpdienst  : Brandweer
       Roepnummer  : T44
-      Kenteken    : 
+      Kenteken    : 1-NAY-205
 
   >> 'T46'  (2x)
       Adres       : Héliport
@@ -6670,7 +6680,7 @@
       Adres       : Nivelles
       Hulpdienst  : Brandweer
       Roepnummer  : T46
-      Kenteken    : 
+      Kenteken    : 1-LEU-296
 
   >> 'T5'  (3x)
       Adres       : Halle
