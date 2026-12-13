@@ -29,33 +29,5 @@
             ],
             "start_row": 4
         }
-    ],
-    "DE": [
-        {
-            "naam": "Megasheet_DE",
-            "id_env": "SPREADSHEET_ID_DE",
-            "tabs": "*",
-            "exclude": [
-                "Abkürzungen",
-                "logSheet"
-            ],
-            "start_row": 3
-        },
-        {
-            "naam": "Brandweer DE",
-            "id_env": "SPREADSHEET_ID_DE_BRANDWEER",
-            "tabs": "*",
-            "exclude": [],
-            "start_row": 2,
-            "rij": "inhoud"
-        },
-        {
-            "naam": "Ambulance DE",
-            "id_env": "SPREADSHEET_ID_DE_AMBULANCE",
-            "tabs": "*",
-            "exclude": [],
-            "start_row": 2,
-            "rij": "inhoud"
-        }
     ]
 }

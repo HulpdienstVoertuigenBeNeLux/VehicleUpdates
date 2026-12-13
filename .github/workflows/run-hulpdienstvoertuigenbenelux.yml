@@ -37,7 +37,6 @@ jobs:
           DISCORD_WEBHOOK_URL_NL: ${{ secrets.DISCORD_WEBHOOK_URL_NL }}
           DISCORD_WEBHOOK_URL_BE: ${{ secrets.DISCORD_WEBHOOK_URL_BE }}
           DISCORD_WEBHOOK_URL_LUX: ${{ secrets.DISCORD_WEBHOOK_URL_LUX }}
-          DISCORD_WEBHOOK_URL_DE: ${{ secrets.DISCORD_WEBHOOK_URL_DE }}
           DISCORD_APK: ${{ secrets.DISCORD_APK }}
           RDW_API_CHANGES_WEBHOOK: ${{ secrets.RDW_API_CHANGES_WEBHOOK }}
           RDW_APP_TOKEN: ${{ secrets.RDW_APP_TOKEN }}
@@ -67,9 +66,6 @@ jobs:
           SPREADSHEET_ID_NL: ${{ secrets.SPREADSHEET_ID_NL }}
           SPREADSHEET_ID_BE: ${{ secrets.SPREADSHEET_ID_BE }}
           SPREADSHEET_ID_LUX: ${{ secrets.SPREADSHEET_ID_LUX }}
-          SPREADSHEET_ID_DE: ${{ secrets.SPREADSHEET_ID_DE }}
-          SPREADSHEET_ID_DE_BRANDWEER: ${{ secrets.SPREADSHEET_ID_DE_BRANDWEER }}
-          SPREADSHEET_ID_DE_AMBULANCE: ${{ secrets.SPREADSHEET_ID_DE_AMBULANCE }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: |
           pip install -q cryptography

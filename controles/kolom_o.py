@@ -1,4 +1,4 @@
-"""Controle kolom O (DataType) van alle sheets uit config/sheets.json (NL, BE, LUX, DE).
+"""Controle kolom O (DataType) van alle sheets uit config/sheets.json (NL, BE, LUX; Duitsland: repo VehicleUpdatesDE).
 
 Regels, per tabblad, voor elke rij met een ID in kolom L (POST-... of VEH-...):
 - kolom O moet een waarde hebben: "Locatie", "Voertuig" of "-" (kopregels zoals "Veiligheidsregio X" krijgen "-");
