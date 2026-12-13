@@ -146,10 +146,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,746  (of 10,143 total)
+  Records checked : 6,766  (of 10,163 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  548 value(s) affected
+  Duplicate Roepnummer  --  550 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (2x)
@@ -2444,15 +2444,11 @@
       Roepnummer  : C301
       Kenteken    : 2-FEZ-745
 
-  >> 'C302'  (3x)
+  >> 'C302'  (2x)
       Adres       : Huy
       Hulpdienst  : Brandweer
       Roepnummer  : C302
       Kenteken    : 1-NNB-311
-      Adres       : Aubange
-      Hulpdienst  : Brandweer
-      Roepnummer  : C302
-      Kenteken    : 1-KKR-672
       Adres       : Aubange
       Hulpdienst  : Brandweer
       Roepnummer  : C302
@@ -5634,6 +5630,16 @@
       Roepnummer  : R6
       Kenteken    : 
 
+  >> 'R624'  (2x)
+      Adres       : Aubange
+      Hulpdienst  : Brandweer
+      Roepnummer  : R624
+      Kenteken    : 1-TNE-969
+      Adres       : Libramont
+      Hulpdienst  : Brandweer
+      Roepnummer  : R624
+      Kenteken    : 1-KKR-560
+
   >> 'R9'  (2x)
       Adres       : Héliport
       Hulpdienst  : Brandweer
@@ -5769,6 +5775,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : S12
       Kenteken    : 
+
+  >> 'S121'  (2x)
+      Adres       : Torhout
+      Hulpdienst  : Brandweer
+      Roepnummer  : S121
+      Kenteken    : 
+      Adres       : Libramont
+      Hulpdienst  : Brandweer
+      Roepnummer  : S121
+      Kenteken    : 1-LAC-358
 
   >> 'S13'  (2x)
       Adres       : Hasselt
@@ -7405,18 +7421,8 @@
       Kenteken    : 2-JUP-244
 
 --------------------------------------------------------------------------------
-  Duplicate Kenteken  --  2 value(s) affected
+  Duplicate Kenteken  --  1 value(s) affected
 --------------------------------------------------------------------------------
-
-  >> '1-KKR-672'  (2x)
-      Adres       : Aubange
-      Hulpdienst  : Brandweer
-      Roepnummer  : C302
-      Kenteken    : 1-KKR-672
-      Adres       : Aubange
-      Hulpdienst  : Brandweer
-      Roepnummer  : C302
-      Kenteken    : 1-KKR-672
 
   >> 'RIB'  (91x)
       Adres       : R1 Leopold
