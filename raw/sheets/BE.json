@@ -3572,21 +3572,6 @@
     ],
     [
       "Duffel",
-      "",
-      "LW",
-      "Ladderwagen",
-      "1-JKX-193",
-      "Lengte: 32 meter.",
-      "",
-      "Brandweer",
-      "Antwerpen Zone - Rivierenland",
-      "",
-      "",
-      "",
-      "VEH-005-POST-015"
-    ],
-    [
-      "Duffel",
       "I1",
       "SH",
       "Snelle Hulpwagen",
@@ -3598,7 +3583,7 @@
       "",
       "",
       "",
-      "VEH-006-POST-015"
+      "VEH-005-POST-015"
     ],
     [
       "Duffel",
@@ -3613,7 +3598,7 @@
       "",
       "",
       "",
-      "VEH-007-POST-015"
+      "VEH-006-POST-015"
     ],
     [
       "Duffel",
@@ -3628,7 +3613,7 @@
       "",
       "",
       "",
-      "VEH-008-POST-015"
+      "VEH-007-POST-015"
     ],
     [
       "Duffel",
@@ -3643,7 +3628,7 @@
       "",
       "",
       "",
-      "VEH-009-POST-015"
+      "VEH-008-POST-015"
     ],
     [
       "Duffel",
@@ -3658,7 +3643,7 @@
       "",
       "",
       "",
-      "VEH-010-POST-015"
+      "VEH-009-POST-015"
     ],
     [
       "Duffel",
@@ -3673,7 +3658,7 @@
       "",
       "",
       "",
-      "VEH-011-POST-015"
+      "VEH-010-POST-015"
     ],
     [
       "Duffel",
@@ -3688,7 +3673,7 @@
       "",
       "",
       "",
-      "VEH-012-POST-015"
+      "VEH-011-POST-015"
     ],
     [
       "Duffel",
@@ -3703,7 +3688,7 @@
       "",
       "",
       "",
-      "VEH-013-POST-015"
+      "VEH-012-POST-015"
     ],
     [
       "Duffel",
@@ -3718,7 +3703,7 @@
       "",
       "",
       "",
-      "VEH-014-POST-015"
+      "VEH-013-POST-015"
     ],
     [
       "Duffel",
@@ -3733,7 +3718,7 @@
       "",
       "",
       "",
-      "VEH-015-POST-015"
+      "VEH-014-POST-015"
     ],
     [
       "Heist-op-den-Berg, Broekstraat 46a",
@@ -5360,7 +5345,7 @@
       "",
       "LA",
       "Lichte Autopomp",
-      "",
+      "1-JKX-562",
       "",
       "",
       "Brandweer",
@@ -5388,10 +5373,10 @@
     [
       "Niel",
       "",
-      "LW 30",
+      "LW",
       "Ladderwagen",
-      "",
-      "",
+      "1-JKX-193",
+      "Lengte: 32 meter.",
       "",
       "Brandweer",
       "Antwerpen Zone - Rivierenland",
@@ -5433,8 +5418,8 @@
     [
       "Niel",
       "",
-      "(VW) IGS",
-      "Vrachtwagen IGS / milieu ( Incident Gevaarlijke Stoffen )",
+      "PM",
+      "Personeel / Materiaal Voertuig",
       "",
       "",
       "",
@@ -5448,9 +5433,9 @@
     [
       "Niel",
       "",
-      "DW",
-      "Duikerswagen",
-      "",
+      "(VW) IGS",
+      "Vrachtwagen IGS / milieu ( Incident Gevaarlijke Stoffen )",
+      "1-JKX-855",
       "",
       "",
       "Brandweer",
@@ -5465,7 +5450,7 @@
       "",
       "CO",
       "Commandowagen",
-      "",
+      "1-JKX-224",
       "",
       "",
       "Brandweer",
@@ -5480,7 +5465,7 @@
       "",
       "CO",
       "Commandowagen",
-      "",
+      "1-JKX-204",
       "",
       "",
       "Brandweer",
@@ -5495,7 +5480,7 @@
       "",
       "HA",
       "Haakarmvoertuig",
-      "",
+      "1-JKX-512",
       "",
       "",
       "Brandweer",
@@ -5553,8 +5538,8 @@
     [
       "Niel",
       "",
-      "IGS-C",
-      "IGS Container",
+      "IGS-CMIC",
+      "IGS -CMIC / Milieu Container",
       "",
       "",
       "",
@@ -5585,7 +5570,7 @@
       "",
       "RBA",
       "Reddings Boot Aanhanger",
-      "",
+      "ELZ-290",
       "",
       "",
       "Brandweer",
@@ -5600,7 +5585,7 @@
       "",
       "RBA",
       "Reddings Boot Aanhanger",
-      "",
+      "QCZ-379",
       "",
       "",
       "Brandweer",
@@ -5615,7 +5600,7 @@
       "",
       "SLA",
       "Slangen Aanhanger",
-      "",
+      "QCK-523",
       "",
       "",
       "Brandweer",
@@ -5628,8 +5613,23 @@
     [
       "Niel",
       "",
-      "BM",
-      "Bijzonder Materiaal",
+      "BMA",
+      "Bijzondere Materialen Aanhanger",
+      "",
+      "Voor vullen zandzakken",
+      "",
+      "Brandweer",
+      "Antwerpen Zone - Rivierenland",
+      "",
+      "",
+      "",
+      "VEH-019-POST-020"
+    ],
+    [
+      "Niel",
+      "",
+      "DMA",
+      "Draagbare Motorpomp Aanhanger",
       "",
       "",
       "",
@@ -5638,7 +5638,7 @@
       "",
       "",
       "",
-      "VEH-019-POST-020"
+      "VEH-020-POST-020"
     ],
     [
       "Nijlen, Kerkstraat 4",
@@ -5703,10 +5703,10 @@
     [
       "Nijlen",
       "",
-      "LW 24",
+      "LW",
       "Ladderwagen",
-      "",
-      "",
+      "1-JKX-180",
+      "Lengte: 24 meter.",
       "",
       "Brandweer",
       "Antwerpen Zone - Rivierenland",
@@ -5720,21 +5720,6 @@
       "",
       "SH",
       "Snelle Hulpwagen",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Antwerpen Zone - Rivierenland",
-      "",
-      "",
-      "",
-      "VEH-005-POST-021"
-    ],
-    [
-      "Nijlen",
-      "",
-      "HV",
-      "Hulpverleningsvoertuig",
       "1-JKV-078",
       "",
       "",
@@ -5742,6 +5727,21 @@
       "Antwerpen Zone - Rivierenland",
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/unknown-1-JKV-078-1795702710664.webp",
+      "",
+      "VEH-005-POST-021"
+    ],
+    [
+      "Nijlen",
+      "",
+      "PM",
+      "Personeel / Materiaal Voertuig",
+      "1-JKV-054",
+      "",
+      "",
+      "Brandweer",
+      "Antwerpen Zone - Rivierenland",
+      "",
+      "",
       "",
       "VEH-006-POST-021"
     ],
@@ -5778,9 +5778,9 @@
     [
       "Nijlen",
       "",
-      "DW",
-      "Duikerswagen",
-      "",
+      "DA",
+      "Dienstauto",
+      "1-VUA-405",
       "",
       "",
       "Brandweer",
@@ -5795,7 +5795,7 @@
       "",
       "CO",
       "Commandowagen",
-      "",
+      "1-JKV-025",
       "",
       "",
       "Brandweer",
@@ -32867,21 +32867,6 @@
     ],
     [
       "Gent",
-      "419 332",
-      "LW",
-      "Ladderwagen",
-      "1-KAZ-194",
-      "Reserve. Lengte: 30 meter.",
-      "",
-      "Brandweer",
-      "Oost-Vlaanderen Zone - Centrum",
-      "",
-      "",
-      "",
-      "VEH-014-POST-127"
-    ],
-    [
-      "Gent",
       "419 334",
       "LW",
       "Ladderwagen",
@@ -32893,7 +32878,7 @@
       "",
       "",
       "",
-      "VEH-015-POST-127"
+      "VEH-014-POST-127"
     ],
     [
       "Gent",
@@ -32908,7 +32893,7 @@
       "",
       "",
       "",
-      "VEH-016-POST-127"
+      "VEH-015-POST-127"
     ],
     [
       "Gent",
@@ -32923,7 +32908,7 @@
       "",
       "",
       "",
-      "VEH-017-POST-127"
+      "VEH-016-POST-127"
     ],
     [
       "Gent",
@@ -32938,7 +32923,7 @@
       "",
       "",
       "",
-      "VEH-018-POST-127"
+      "VEH-017-POST-127"
     ],
     [
       "Gent",
@@ -32953,7 +32938,7 @@
       "",
       "",
       "",
-      "VEH-019-POST-127"
+      "VEH-018-POST-127"
     ],
     [
       "Gent",
@@ -32968,7 +32953,7 @@
       "",
       "",
       "",
-      "VEH-020-POST-127"
+      "VEH-019-POST-127"
     ],
     [
       "Gent",
@@ -32983,7 +32968,7 @@
       "",
       "",
       "",
-      "VEH-021-POST-127"
+      "VEH-020-POST-127"
     ],
     [
       "Gent",
@@ -32998,7 +32983,7 @@
       "",
       "",
       "",
-      "VEH-022-POST-127"
+      "VEH-021-POST-127"
     ],
     [
       "Gent",
@@ -33013,7 +32998,7 @@
       "",
       "",
       "",
-      "VEH-023-POST-127"
+      "VEH-022-POST-127"
     ],
     [
       "Gent",
@@ -33028,7 +33013,7 @@
       "",
       "",
       "",
-      "VEH-024-POST-127"
+      "VEH-023-POST-127"
     ],
     [
       "Gent",
@@ -33043,7 +33028,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/419-613-1-WNG-625-1796984206614.webp",
       "",
-      "VEH-025-POST-127"
+      "VEH-024-POST-127"
     ],
     [
       "Gent",
@@ -33058,7 +33043,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/419-664-1-SDL-169-1794699964454.webp",
       "",
-      "VEH-026-POST-127"
+      "VEH-025-POST-127"
     ],
     [
       "Gent",
@@ -33073,7 +33058,7 @@
       "",
       "",
       "",
-      "VEH-027-POST-127"
+      "VEH-026-POST-127"
     ],
     [
       "Gent",
@@ -33088,7 +33073,7 @@
       "",
       "",
       "",
-      "VEH-028-POST-127"
+      "VEH-027-POST-127"
     ],
     [
       "Gent",
@@ -33103,7 +33088,7 @@
       "",
       "",
       "",
-      "VEH-029-POST-127"
+      "VEH-028-POST-127"
     ],
     [
       "Gent",
@@ -33118,7 +33103,7 @@
       "",
       "",
       "",
-      "VEH-030-POST-127"
+      "VEH-029-POST-127"
     ],
     [
       "Gent",
@@ -33133,7 +33118,7 @@
       "",
       "",
       "",
-      "VEH-031-POST-127"
+      "VEH-030-POST-127"
     ],
     [
       "Gent",
@@ -33148,7 +33133,7 @@
       "",
       "",
       "",
-      "VEH-032-POST-127"
+      "VEH-031-POST-127"
     ],
     [
       "Gent",
@@ -33163,7 +33148,7 @@
       "",
       "",
       "",
-      "VEH-033-POST-127"
+      "VEH-032-POST-127"
     ],
     [
       "Gent",
@@ -33178,7 +33163,7 @@
       "",
       "",
       "",
-      "VEH-034-POST-127"
+      "VEH-033-POST-127"
     ],
     [
       "Gent",
@@ -33193,7 +33178,7 @@
       "",
       "",
       "",
-      "VEH-035-POST-127"
+      "VEH-034-POST-127"
     ],
     [
       "Gent",
@@ -33208,7 +33193,7 @@
       "",
       "",
       "",
-      "VEH-036-POST-127"
+      "VEH-035-POST-127"
     ],
     [
       "Gent",
@@ -33223,7 +33208,7 @@
       "",
       "",
       "",
-      "VEH-037-POST-127"
+      "VEH-036-POST-127"
     ],
     [
       "Gent",
@@ -33238,7 +33223,7 @@
       "",
       "",
       "",
-      "VEH-038-POST-127"
+      "VEH-037-POST-127"
     ],
     [
       "Gent",
@@ -33253,7 +33238,7 @@
       "",
       "",
       "",
-      "VEH-039-POST-127"
+      "VEH-038-POST-127"
     ],
     [
       "Gent",
@@ -33268,7 +33253,7 @@
       "",
       "",
       "",
-      "VEH-040-POST-127"
+      "VEH-039-POST-127"
     ],
     [
       "Gent",
@@ -33283,7 +33268,7 @@
       "",
       "",
       "",
-      "VEH-041-POST-127"
+      "VEH-040-POST-127"
     ],
     [
       "Gent",
@@ -33298,7 +33283,7 @@
       "",
       "",
       "",
-      "VEH-042-POST-127"
+      "VEH-041-POST-127"
     ],
     [
       "Gent",
@@ -33313,7 +33298,7 @@
       "",
       "",
       "",
-      "VEH-043-POST-127"
+      "VEH-042-POST-127"
     ],
     [
       "Gent",
@@ -33328,7 +33313,7 @@
       "",
       "",
       "",
-      "VEH-044-POST-127"
+      "VEH-043-POST-127"
     ],
     [
       "Gent",
@@ -33343,7 +33328,7 @@
       "",
       "",
       "",
-      "VEH-045-POST-127"
+      "VEH-044-POST-127"
     ],
     [
       "Gent",
@@ -33358,7 +33343,7 @@
       "",
       "",
       "",
-      "VEH-046-POST-127"
+      "VEH-045-POST-127"
     ],
     [
       "Gent",
@@ -33373,7 +33358,7 @@
       "",
       "",
       "",
-      "VEH-047-POST-127"
+      "VEH-046-POST-127"
     ],
     [
       "Gent",
@@ -33388,7 +33373,7 @@
       "",
       "",
       "",
-      "VEH-048-POST-127"
+      "VEH-047-POST-127"
     ],
     [
       "Gent",
@@ -33403,7 +33388,7 @@
       "",
       "",
       "",
-      "VEH-049-POST-127"
+      "VEH-048-POST-127"
     ],
     [
       "Gent",
@@ -33418,7 +33403,7 @@
       "",
       "",
       "",
-      "VEH-050-POST-127"
+      "VEH-049-POST-127"
     ],
     [
       "Gent",
@@ -33433,7 +33418,7 @@
       "",
       "",
       "",
-      "VEH-051-POST-127"
+      "VEH-050-POST-127"
     ],
     [
       "Gent",
@@ -33448,7 +33433,7 @@
       "",
       "",
       "",
-      "VEH-052-POST-127"
+      "VEH-051-POST-127"
     ],
     [
       "Gent",
@@ -33463,7 +33448,7 @@
       "",
       "",
       "",
-      "VEH-053-POST-127"
+      "VEH-052-POST-127"
     ],
     [
       "Gent",
@@ -33478,7 +33463,7 @@
       "",
       "",
       "",
-      "VEH-054-POST-127"
+      "VEH-053-POST-127"
     ],
     [
       "Gent",
@@ -33493,7 +33478,7 @@
       "",
       "",
       "",
-      "VEH-055-POST-127"
+      "VEH-054-POST-127"
     ],
     [
       "Gent",
@@ -33508,7 +33493,7 @@
       "",
       "",
       "",
-      "VEH-056-POST-127"
+      "VEH-055-POST-127"
     ],
     [
       "Gent",
@@ -33523,7 +33508,7 @@
       "",
       "",
       "",
-      "VEH-057-POST-127"
+      "VEH-056-POST-127"
     ],
     [
       "Gent",
@@ -33538,7 +33523,7 @@
       "",
       "",
       "",
-      "VEH-058-POST-127"
+      "VEH-057-POST-127"
     ],
     [
       "Gent",
@@ -33553,7 +33538,7 @@
       "",
       "",
       "",
-      "VEH-059-POST-127"
+      "VEH-058-POST-127"
     ],
     [
       "Gent",
@@ -33568,7 +33553,7 @@
       "",
       "",
       "",
-      "VEH-060-POST-127"
+      "VEH-059-POST-127"
     ],
     [
       "Gent",
@@ -33583,7 +33568,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/419-047-unknown-1795697079718.webp",
       "",
-      "VEH-061-POST-127"
+      "VEH-060-POST-127"
     ],
     [
       "Gent",
@@ -33598,7 +33583,7 @@
       "",
       "",
       "",
-      "VEH-062-POST-127"
+      "VEH-061-POST-127"
     ],
     [
       "Gent",
@@ -33613,7 +33598,7 @@
       "",
       "",
       "",
-      "VEH-063-POST-127"
+      "VEH-062-POST-127"
     ],
     [
       "Gent",
@@ -33628,7 +33613,7 @@
       "",
       "",
       "",
-      "VEH-064-POST-127"
+      "VEH-063-POST-127"
     ],
     [
       "Gent",
@@ -33643,7 +33628,7 @@
       "",
       "",
       "",
-      "VEH-065-POST-127"
+      "VEH-064-POST-127"
     ],
     [
       "Gent",
@@ -33658,7 +33643,7 @@
       "",
       "",
       "",
-      "VEH-066-POST-127"
+      "VEH-065-POST-127"
     ],
     [
       "Gent",
@@ -33673,7 +33658,7 @@
       "",
       "",
       "",
-      "VEH-067-POST-127"
+      "VEH-066-POST-127"
     ],
     [
       "Gent",
@@ -33688,7 +33673,7 @@
       "",
       "",
       "",
-      "VEH-068-POST-127"
+      "VEH-067-POST-127"
     ],
     [
       "Gent",
@@ -33703,7 +33688,7 @@
       "",
       "",
       "",
-      "VEH-069-POST-127"
+      "VEH-068-POST-127"
     ],
     [
       "Gent",
@@ -33718,7 +33703,7 @@
       "",
       "",
       "",
-      "VEH-070-POST-127"
+      "VEH-069-POST-127"
     ],
     [
       "Gent",
@@ -33727,6 +33712,21 @@
       "Bijzondere Materialen Container",
       "",
       "T.b.v Dierredding",
+      "",
+      "Brandweer",
+      "Oost-Vlaanderen Zone - Centrum",
+      "",
+      "",
+      "",
+      "VEH-070-POST-127"
+    ],
+    [
+      "Gent",
+      "",
+      "STC",
+      "Schuimtank Container",
+      "",
+      "",
       "",
       "Brandweer",
       "Oost-Vlaanderen Zone - Centrum",
@@ -33768,8 +33768,8 @@
     [
       "Gent",
       "",
-      "STC",
-      "Schuimtank Container",
+      "PBC",
+      "Poederblus Container",
       "",
       "",
       "",
@@ -33783,8 +33783,8 @@
     [
       "Gent",
       "",
-      "PBC",
-      "Poederblus Container",
+      "LOC",
+      "Logistieke Container",
       "",
       "",
       "",
@@ -33813,8 +33813,8 @@
     [
       "Gent",
       "",
-      "LOC",
-      "Logistieke Container",
+      "LBC",
+      "Laadbak Container",
       "",
       "",
       "",
@@ -33858,21 +33858,6 @@
     [
       "Gent",
       "",
-      "LBC",
-      "Laadbak Container",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Oost-Vlaanderen Zone - Centrum",
-      "",
-      "",
-      "",
-      "VEH-080-POST-127"
-    ],
-    [
-      "Gent",
-      "",
       "DCC",
       "Decontaminatie Container",
       "",
@@ -33883,7 +33868,7 @@
       "",
       "",
       "",
-      "VEH-081-POST-127"
+      "VEH-080-POST-127"
     ],
     [
       "Gent",
@@ -33898,13 +33883,28 @@
       "",
       "",
       "",
-      "VEH-082-POST-127"
+      "VEH-081-POST-127"
     ],
     [
       "Gent",
       "",
       "EGA",
       "Elektrogeengroep Aanhanger",
+      "",
+      "",
+      "",
+      "Brandweer",
+      "Oost-Vlaanderen Zone - Centrum",
+      "",
+      "",
+      "",
+      "VEH-082-POST-127"
+    ],
+    [
+      "Gent",
+      "",
+      "RBA",
+      "Reddings Boot Aanhanger",
       "",
       "",
       "",
@@ -33932,21 +33932,6 @@
     ],
     [
       "Gent",
-      "",
-      "RBA",
-      "Reddings Boot Aanhanger",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Oost-Vlaanderen Zone - Centrum",
-      "",
-      "",
-      "",
-      "VEH-085-POST-127"
-    ],
-    [
-      "Gent",
       "419 060",
       "MTA",
       "Monitor Aanhanger",
@@ -33958,7 +33943,7 @@
       "",
       "",
       "",
-      "VEH-086-POST-127"
+      "VEH-085-POST-127"
     ],
     [
       "Gent",
@@ -33973,7 +33958,7 @@
       "",
       "",
       "",
-      "VEH-087-POST-127"
+      "VEH-086-POST-127"
     ],
     [
       "Gent",
@@ -33988,7 +33973,7 @@
       "",
       "",
       "",
-      "VEH-088-POST-127"
+      "VEH-087-POST-127"
     ],
     [
       "",
@@ -34003,7 +33988,7 @@
       "",
       "",
       "",
-      "VEH-089-POST-127"
+      "VEH-088-POST-127"
     ],
     [
       "Lochristi - Koning-Boudewijnlaan 7",
@@ -34547,10 +34532,10 @@
     ],
     [
       "Nevele",
-      "",
+      "419 103",
       "ZA",
       "Zware Autopomp",
-      "",
+      "1-FYB-424",
       "",
       "",
       "Brandweer",
@@ -34562,10 +34547,10 @@
     ],
     [
       "Nevele",
-      "",
+      "425 401",
       "TW",
       "Tankwagen",
-      "",
+      "1-DYR-288",
       "",
       "",
       "Brandweer",
@@ -34577,11 +34562,11 @@
     ],
     [
       "Nevele",
-      "",
-      "LW 30",
+      "414 332",
+      "LW",
       "Ladderwagen",
-      "",
-      "",
+      "1-KAZ-194",
+      "Lengte: 30 meter.",
       "",
       "Brandweer",
       "Oost-Vlaanderen Zone - Centrum",
@@ -34592,10 +34577,10 @@
     ],
     [
       "Nevele",
-      "",
+      "419 824",
       "PM",
       "Personeel / Materiaal Voertuig",
-      "",
+      "2-FJX-678",
       "",
       "",
       "Brandweer",
@@ -34607,10 +34592,10 @@
     ],
     [
       "Nevele",
-      "",
-      "SIG",
-      "Signalisatievoertuig",
-      "",
+      "419 517",
+      "PM",
+      "Personeel / Materiaal Voertuig",
+      "2-HMJ-839",
       "",
       "",
       "Brandweer",
@@ -34622,10 +34607,10 @@
     ],
     [
       "Nevele",
-      "",
-      "DW",
-      "Duikerswagen",
-      "",
+      "419 505",
+      "SIG",
+      "Signalisatievoertuig",
+      "1-WEU-588",
       "",
       "",
       "Brandweer",
@@ -34637,10 +34622,10 @@
     ],
     [
       "Nevele",
-      "",
+      "418 201",
       "CO",
       "Commandowagen",
-      "",
+      "1-KBJ-989",
       "",
       "",
       "Brandweer",
@@ -34653,8 +34638,8 @@
     [
       "Nevele",
       "",
-      "HA-KR",
-      "Haakarmvoertuig (Met kraan)",
+      "SLA",
+      "Slangen Aanhanger",
       "",
       "",
       "",
@@ -34668,8 +34653,8 @@
     [
       "Nevele",
       "",
-      "LBA",
-      "Laadbak Aanhanger",
+      "DMA",
+      "Draagbare Motorpomp Aanhanger",
       "",
       "",
       "",
@@ -44915,7 +44900,7 @@
       "468101",
       "HZA",
       "Halfzware Autopomp",
-      "",
+      "1-JUS-267",
       "",
       "",
       "Brandweer",
@@ -44930,7 +44915,7 @@
       "468102",
       "HZA",
       "Halfzware Autopomp",
-      "",
+      "1-CYA-784",
       "",
       "",
       "Brandweer",
@@ -44942,10 +44927,10 @@
     ],
     [
       "Ninove",
-      "468103",
-      "HZA",
-      "Halfzware Autopomp",
-      "",
+      "468401",
+      "TW",
+      "Tankwagen",
+      "1-JUS-239",
       "",
       "",
       "Brandweer",
@@ -44957,11 +44942,11 @@
     ],
     [
       "Ninove",
-      "468401",
-      "TW",
-      "Tankwagen",
-      "",
-      "",
+      "468301",
+      "LW",
+      "Ladderwagen",
+      "1-CYA-783",
+      "Lengte: 30 meter.",
       "",
       "Brandweer",
       "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
@@ -44972,10 +44957,10 @@
     ],
     [
       "Ninove",
-      "468301",
-      "LW 30",
-      "Ladderwagen",
-      "",
+      "468602",
+      "PM",
+      "Personeel / Materiaal Voertuig",
+      "1-RLU-529",
       "",
       "",
       "Brandweer",
@@ -44987,10 +44972,10 @@
     ],
     [
       "Ninove",
-      "460501",
-      "HV",
-      "Hulpverleningsvoertuig",
-      "",
+      "468604",
+      "PM",
+      "Personeel / Materiaal Voertuig",
+      "1-KGD-465",
       "",
       "",
       "Brandweer",
@@ -45002,10 +44987,10 @@
     ],
     [
       "Ninove",
-      "468501",
-      "HV",
-      "Hulpverleningsvoertuig",
-      "",
+      "468001",
+      "PM",
+      "Personeel / Materiaal Voertuig",
+      "1-SJT-754",
       "",
       "",
       "Brandweer",
@@ -45014,51 +44999,6 @@
       "",
       "",
       "VEH-007-POST-175"
-    ],
-    [
-      "Ninove",
-      "468602",
-      "PM",
-      "Personeel / Materiaal Voertuig",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
-      "",
-      "",
-      "",
-      "VEH-008-POST-175"
-    ],
-    [
-      "Ninove",
-      "",
-      "PM",
-      "Personeel / Materiaal Voertuig",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
-      "",
-      "",
-      "",
-      "VEH-009-POST-175"
-    ],
-    [
-      "Ninove",
-      "468001",
-      "PM",
-      "Personeel / Materiaal Voertuig",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
-      "",
-      "",
-      "",
-      "VEH-010-POST-175"
     ],
     [
       "Ninove",
@@ -45073,14 +45013,14 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/468002-1-SJT-733-1795707342607.webp",
       "",
-      "VEH-011-POST-175"
+      "VEH-008-POST-175"
     ],
     [
       "Ninove",
       "468605",
       "SIG",
       "Signalisatievoertuig",
-      "",
+      "1-JUK-429",
       "",
       "",
       "Brandweer",
@@ -45088,7 +45028,7 @@
       "",
       "",
       "",
-      "VEH-012-POST-175"
+      "VEH-009-POST-175"
     ],
     [
       "Ninove",
@@ -45103,22 +45043,7 @@
       "",
       "",
       "",
-      "VEH-013-POST-175"
-    ],
-    [
-      "Ninove",
-      "",
-      "DB",
-      "Dienstbus",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
-      "",
-      "",
-      "",
-      "VEH-014-POST-175"
+      "VEH-010-POST-175"
     ],
     [
       "Ninove",
@@ -45133,37 +45058,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/468801-1-KJJ-275-1795460656580.webp",
       "",
-      "VEH-015-POST-175"
-    ],
-    [
-      "Ninove",
-      "",
-      "CO",
-      "Commandowagen",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
-      "",
-      "",
-      "",
-      "VEH-016-POST-175"
-    ],
-    [
-      "Ninove",
-      "",
-      "BMA",
-      "Bijzondere Materialen Aanhanger",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
-      "",
-      "",
-      "",
-      "VEH-017-POST-175"
+      "VEH-011-POST-175"
     ],
     [
       "Ninove",
@@ -45178,7 +45073,7 @@
       "",
       "",
       "",
-      "VEH-018-POST-175"
+      "VEH-012-POST-175"
     ],
     [
       "Wetteren - Zuiderdijk 1",
@@ -45193,7 +45088,7 @@
       "",
       "",
       "51.00779619855398, 3.879997698369648",
-      "POST-176"
+      "POST-2020"
     ],
     [
       "Wetteren",
@@ -45208,7 +45103,7 @@
       "",
       "",
       "",
-      "VEH-001-POST-176"
+      "VEH-001-POST-2020"
     ],
     [
       "Wetteren",
@@ -45223,7 +45118,7 @@
       "",
       "",
       "",
-      "VEH-002-POST-176"
+      "VEH-002-POST-2020"
     ],
     [
       "Wetteren",
@@ -45238,7 +45133,7 @@
       "",
       "",
       "",
-      "VEH-003-POST-176"
+      "VEH-003-POST-2020"
     ],
     [
       "Wetteren",
@@ -45253,7 +45148,7 @@
       "",
       "",
       "",
-      "VEH-004-POST-176"
+      "VEH-004-POST-2020"
     ],
     [
       "Wetteren",
@@ -45268,7 +45163,7 @@
       "",
       "",
       "",
-      "VEH-005-POST-176"
+      "VEH-005-POST-2020"
     ],
     [
       "Wetteren",
@@ -45283,7 +45178,7 @@
       "",
       "",
       "",
-      "VEH-006-POST-176"
+      "VEH-006-POST-2020"
     ],
     [
       "Wetteren",
@@ -45298,7 +45193,7 @@
       "",
       "",
       "",
-      "VEH-007-POST-176"
+      "VEH-007-POST-2020"
     ],
     [
       "Wetteren",
@@ -45313,7 +45208,7 @@
       "",
       "",
       "",
-      "VEH-008-POST-176"
+      "VEH-008-POST-2020"
     ],
     [
       "Wetteren",
@@ -45328,7 +45223,7 @@
       "",
       "",
       "",
-      "VEH-009-POST-176"
+      "VEH-009-POST-2020"
     ],
     [
       "Wetteren",
@@ -45343,7 +45238,7 @@
       "",
       "",
       "",
-      "VEH-010-POST-176"
+      "VEH-010-POST-2020"
     ],
     [
       "Wetteren",
@@ -45358,7 +45253,7 @@
       "",
       "",
       "",
-      "VEH-011-POST-176"
+      "VEH-011-POST-2020"
     ],
     [
       "Wetteren",
@@ -45373,7 +45268,7 @@
       "",
       "",
       "",
-      "VEH-012-POST-176"
+      "VEH-012-POST-2020"
     ],
     [
       "Wetteren",
@@ -45388,7 +45283,7 @@
       "",
       "",
       "",
-      "VEH-013-POST-176"
+      "VEH-013-POST-2020"
     ],
     [
       "Wetteren",
@@ -45403,7 +45298,7 @@
       "",
       "",
       "",
-      "VEH-014-POST-176"
+      "VEH-014-POST-2020"
     ],
     [
       "Wetteren",
@@ -45418,7 +45313,7 @@
       "",
       "",
       "",
-      "VEH-015-POST-176"
+      "VEH-015-POST-2020"
     ],
     [
       "Wetteren",
@@ -45433,7 +45328,7 @@
       "",
       "",
       "",
-      "VEH-016-POST-176"
+      "VEH-016-POST-2020"
     ],
     [
       "Wetteren",
@@ -45448,7 +45343,7 @@
       "",
       "",
       "",
-      "VEH-017-POST-176"
+      "VEH-017-POST-2020"
     ],
     [
       "Wetteren",
@@ -45463,7 +45358,7 @@
       "",
       "",
       "",
-      "VEH-018-POST-176"
+      "VEH-018-POST-2020"
     ],
     [
       "Wetteren",
@@ -45478,7 +45373,7 @@
       "",
       "",
       "",
-      "VEH-019-POST-176"
+      "VEH-019-POST-2020"
     ],
     [
       "Wetteren",
@@ -45493,7 +45388,7 @@
       "",
       "",
       "",
-      "VEH-020-POST-176"
+      "VEH-020-POST-2020"
     ],
     [
       "Wetteren",
@@ -45508,7 +45403,7 @@
       "",
       "",
       "",
-      "VEH-021-POST-176"
+      "VEH-021-POST-2020"
     ],
     [
       "Wetteren",
@@ -45523,7 +45418,7 @@
       "",
       "",
       "",
-      "VEH-022-POST-176"
+      "VEH-022-POST-2020"
     ],
     [
       "Wichelen - Margote 116",
@@ -57155,7 +57050,7 @@
       "L494",
       "DB",
       "Dienstbus",
-      "",
+      "2-JUR-600",
       "",
       "",
       "Brandweer",
@@ -57230,7 +57125,7 @@
       "T403",
       "TW",
       "Tankwagen",
-      "",
+      "1-NPR-912",
       "",
       "",
       "Brandweer",
@@ -57260,7 +57155,7 @@
       "L449",
       "PM",
       "Personeel / Materiaal Voertuig",
-      "",
+      "1-RJD-495",
       "",
       "",
       "Brandweer",
@@ -57320,7 +57215,7 @@
       "S422",
       "OF",
       "Officierswagen",
-      "",
+      "2-CCZ-967",
       "",
       "",
       "Brandweer",
@@ -82337,21 +82232,6 @@
     ],
     [
       "Neufchâteau",
-      "P110",
-      "LA",
-      "Lichte Autopomp",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Luxemburg Zone - Luxemburg",
-      "",
-      "",
-      "",
-      "VEH-001-POST-2011"
-    ],
-    [
-      "Neufchâteau",
       "P210",
       "HZA",
       "Halfzware Autopomp",
@@ -82363,14 +82243,29 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/P210-1-KGE-626-1795708240175.webp",
       "",
+      "VEH-001-POST-2011"
+    ],
+    [
+      "Neufchâteau",
+      "P510",
+      "HZA",
+      "Halfzware Autopomp",
+      "1-KHN-669",
+      "",
+      "",
+      "Brandweer",
+      "Luxemburg Zone - Luxemburg",
+      "",
+      "",
+      "",
       "VEH-002-POST-2011"
     ],
     [
       "Neufchâteau",
-      "",
-      "HZA",
-      "Halfzware Autopomp",
-      "",
+      "C110",
+      "TW",
+      "Tankwagen",
+      "1-KGJ-059",
       "",
       "",
       "Brandweer",
@@ -82379,21 +82274,6 @@
       "",
       "",
       "VEH-003-POST-2011"
-    ],
-    [
-      "Neufchâteau",
-      "P510",
-      "HZA",
-      "Halfzware Autopomp",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Luxemburg Zone - Luxemburg",
-      "",
-      "",
-      "",
-      "VEH-004-POST-2011"
     ],
     [
       "Neufchâteau",
@@ -82408,37 +82288,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/C310-1-RHL-415-1795707384194.webp",
       "",
-      "VEH-005-POST-2011"
-    ],
-    [
-      "Neufchâteau",
-      "C510",
-      "TW",
-      "Tankwagen",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Luxemburg Zone - Luxemburg",
-      "",
-      "",
-      "",
-      "VEH-006-POST-2011"
-    ],
-    [
-      "Neufchâteau",
-      "C110",
-      "TW",
-      "Tankwagen",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Luxemburg Zone - Luxemburg",
-      "",
-      "",
-      "",
-      "VEH-007-POST-2011"
+      "VEH-004-POST-2011"
     ],
     [
       "Neufchâteau",
@@ -82453,22 +82303,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/E310-1-KGK-172-1797099641268.webp",
       "",
-      "VEH-008-POST-2011"
-    ],
-    [
-      "Neufchâteau",
-      "D110",
-      "SH",
-      "Snelle Hulpwagen",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Luxemburg Zone - Luxemburg",
-      "",
-      "",
-      "",
-      "VEH-009-POST-2011"
+      "VEH-005-POST-2011"
     ],
     [
       "Neufchâteau",
@@ -82483,14 +82318,14 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/L110-1-YNX-912-1795708210349.webp",
       "",
-      "VEH-010-POST-2011"
+      "VEH-006-POST-2011"
     ],
     [
       "Neufchâteau",
-      "VL310",
+      "L210",
       "PM",
       "Personeel / Materiaal Voertuig",
-      "",
+      "1-KHN-369",
       "",
       "",
       "Brandweer",
@@ -82498,14 +82333,14 @@
       "",
       "",
       "",
-      "VEH-011-POST-2011"
+      "VEH-007-POST-2011"
     ],
     [
       "Neufchâteau",
-      "V510",
+      "V110",
       "PM",
       "Personeel / Materiaal Voertuig",
-      "",
+      "1-VBY-218",
       "",
       "",
       "Brandweer",
@@ -82513,7 +82348,7 @@
       "",
       "",
       "",
-      "VEH-012-POST-2011"
+      "VEH-008-POST-2011"
     ],
     [
       "Neufchâteau",
@@ -82528,14 +82363,14 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/PF810-1-KGK-021-1797099612973.webp",
       "",
-      "VEH-013-POST-2011"
+      "VEH-009-POST-2011"
     ],
     [
       "Neufchâteau",
-      "B110",
+      "B210",
       "SIG",
       "Signalisatievoertuig",
-      "",
+      "1-PSX-408",
       "",
       "",
       "Brandweer",
@@ -82543,7 +82378,7 @@
       "",
       "",
       "",
-      "VEH-014-POST-2011"
+      "VEH-010-POST-2011"
     ],
     [
       "Neufchâteau",
@@ -82558,14 +82393,14 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/L810-1-KKR-785-1795706074893.webp",
       "",
-      "VEH-015-POST-2011"
+      "VEH-011-POST-2011"
     ],
     [
       "Neufchâteau",
-      "V210",
+      "R622",
       "CO",
       "Commandowagen",
-      "",
+      "1-XEQ-854",
       "",
       "",
       "Brandweer",
@@ -82573,7 +82408,7 @@
       "",
       "",
       "",
-      "VEH-016-POST-2011"
+      "VEH-012-POST-2011"
     ],
     [
       "Neufchâteau",
@@ -82588,7 +82423,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/unknown-GEEN-1797099597315.webp",
       "",
-      "VEH-017-POST-2011"
+      "VEH-013-POST-2011"
     ],
     [
       "Neufchâteau",
@@ -82603,7 +82438,7 @@
       "",
       "",
       "",
-      "VEH-018-POST-2011"
+      "VEH-014-POST-2011"
     ],
     [
       "Neufchâteau",
@@ -82618,7 +82453,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/RPL110-unknown-1797099609766.webp",
       "",
-      "VEH-019-POST-2011"
+      "VEH-015-POST-2011"
     ],
     [
       "Neufchâteau",
@@ -82633,7 +82468,7 @@
       "",
       "",
       "",
-      "VEH-020-POST-2011"
+      "VEH-016-POST-2011"
     ],
     [
       "Neufchâteau",
@@ -82648,7 +82483,7 @@
       "",
       "",
       "",
-      "VEH-021-POST-2011"
+      "VEH-017-POST-2011"
     ],
     [
       "Paliseul - Rue de la Station 52",
@@ -89450,7 +89285,7 @@
       "NINOVE 1",
       "ZW",
       "Ziekenwagen",
-      "",
+      "1-JXA-376",
       "(Team: AONINO01A)",
       "",
       "Ambulance",
@@ -89465,7 +89300,7 @@
       "NINOVE 2",
       "ZW",
       "Ziekenwagen",
-      "",
+      "1-KHG-812",
       "(Team: AONINO02A)",
       "",
       "Ambulance",
