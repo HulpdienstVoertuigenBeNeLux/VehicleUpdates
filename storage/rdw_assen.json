@@ -84198,6 +84198,22 @@
     "no_data": true
   },
   {
+    "kenteken": "GX697K",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "spoorbreedte": "163",
+    "wettelijk_toegestane_maximum_aslast": "1675",
+    "technisch_toegestane_maximum_aslast": "1675"
+  },
+  {
+    "kenteken": "GX697K",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "spoorbreedte": "163",
+    "wettelijk_toegestane_maximum_aslast": "1680",
+    "technisch_toegestane_maximum_aslast": "1680"
+  },
+  {
     "kenteken": "GX683K",
     "as_nummer": "1",
     "aantal_assen": "2",
@@ -84399,22 +84415,6 @@
   },
   {
     "kenteken": "GX695K",
-    "as_nummer": "2",
-    "aantal_assen": "2",
-    "spoorbreedte": "163",
-    "wettelijk_toegestane_maximum_aslast": "1680",
-    "technisch_toegestane_maximum_aslast": "1680"
-  },
-  {
-    "kenteken": "GX697K",
-    "as_nummer": "1",
-    "aantal_assen": "2",
-    "spoorbreedte": "163",
-    "wettelijk_toegestane_maximum_aslast": "1675",
-    "technisch_toegestane_maximum_aslast": "1675"
-  },
-  {
-    "kenteken": "GX697K",
     "as_nummer": "2",
     "aantal_assen": "2",
     "spoorbreedte": "163",
@@ -147181,26 +147181,6 @@
     "technisch_toegestane_maximum_aslast": "1650"
   },
   {
-    "kenteken": "VL198V",
-    "as_nummer": "1",
-    "aantal_assen": "2",
-    "aangedreven_as": "J",
-    "hefas": "N",
-    "plaatscode_as": "V",
-    "spoorbreedte": "162",
-    "wettelijk_toegestane_maximum_aslast": "1650"
-  },
-  {
-    "kenteken": "VL198V",
-    "as_nummer": "2",
-    "aantal_assen": "2",
-    "aangedreven_as": "N",
-    "hefas": "N",
-    "plaatscode_as": "A",
-    "spoorbreedte": "162",
-    "wettelijk_toegestane_maximum_aslast": "1720"
-  },
-  {
     "kenteken": "VL348Z",
     "as_nummer": "1",
     "aantal_assen": "2",
@@ -147215,6 +147195,26 @@
     "as_nummer": "2",
     "aantal_assen": "2",
     "aangedreven_as": "J",
+    "hefas": "N",
+    "plaatscode_as": "A",
+    "spoorbreedte": "162",
+    "wettelijk_toegestane_maximum_aslast": "1720"
+  },
+  {
+    "kenteken": "VL198V",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "aangedreven_as": "J",
+    "hefas": "N",
+    "plaatscode_as": "V",
+    "spoorbreedte": "162",
+    "wettelijk_toegestane_maximum_aslast": "1650"
+  },
+  {
+    "kenteken": "VL198V",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "aangedreven_as": "N",
     "hefas": "N",
     "plaatscode_as": "A",
     "spoorbreedte": "162",
@@ -153852,25 +153852,25 @@
     "technisch_toegestane_maximum_aslast": "1500"
   },
   {
-    "kenteken": "X152HG",
+    "kenteken": "X734KT",
     "as_nummer": "1",
     "aantal_assen": "2",
     "aangedreven_as": "N",
     "plaatscode_as": "V",
-    "spoorbreedte": "167",
-    "wettelijk_toegestane_maximum_aslast": "1550",
-    "technisch_toegestane_maximum_aslast": "1550",
-    "afstand_tot_volgende_as_voertuig": "320"
+    "spoorbreedte": "175",
+    "wettelijk_toegestane_maximum_aslast": "2000",
+    "technisch_toegestane_maximum_aslast": "2000",
+    "afstand_tot_volgende_as_voertuig": "367"
   },
   {
-    "kenteken": "X152HG",
+    "kenteken": "X734KT",
     "as_nummer": "2",
     "aantal_assen": "2",
     "aangedreven_as": "J",
     "plaatscode_as": "A",
-    "spoorbreedte": "165",
-    "wettelijk_toegestane_maximum_aslast": "1750",
-    "technisch_toegestane_maximum_aslast": "1750"
+    "spoorbreedte": "175",
+    "wettelijk_toegestane_maximum_aslast": "2430",
+    "technisch_toegestane_maximum_aslast": "2430"
   },
   {
     "kenteken": "X036HR",
@@ -154302,6 +154302,27 @@
   },
   {
     "kenteken": "X150HG",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "aangedreven_as": "J",
+    "plaatscode_as": "A",
+    "spoorbreedte": "165",
+    "wettelijk_toegestane_maximum_aslast": "1750",
+    "technisch_toegestane_maximum_aslast": "1750"
+  },
+  {
+    "kenteken": "X152HG",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "aangedreven_as": "N",
+    "plaatscode_as": "V",
+    "spoorbreedte": "167",
+    "wettelijk_toegestane_maximum_aslast": "1550",
+    "technisch_toegestane_maximum_aslast": "1550",
+    "afstand_tot_volgende_as_voertuig": "320"
+  },
+  {
+    "kenteken": "X152HG",
     "as_nummer": "2",
     "aantal_assen": "2",
     "aangedreven_as": "J",
@@ -156738,27 +156759,6 @@
     "spoorbreedte": "161",
     "wettelijk_toegestane_maximum_aslast": "1430",
     "technisch_toegestane_maximum_aslast": "1430"
-  },
-  {
-    "kenteken": "X734KT",
-    "as_nummer": "1",
-    "aantal_assen": "2",
-    "aangedreven_as": "N",
-    "plaatscode_as": "V",
-    "spoorbreedte": "175",
-    "wettelijk_toegestane_maximum_aslast": "2000",
-    "technisch_toegestane_maximum_aslast": "2000",
-    "afstand_tot_volgende_as_voertuig": "367"
-  },
-  {
-    "kenteken": "X734KT",
-    "as_nummer": "2",
-    "aantal_assen": "2",
-    "aangedreven_as": "J",
-    "plaatscode_as": "A",
-    "spoorbreedte": "175",
-    "wettelijk_toegestane_maximum_aslast": "2430",
-    "technisch_toegestane_maximum_aslast": "2430"
   },
   {
     "kenteken": "X735BL",
