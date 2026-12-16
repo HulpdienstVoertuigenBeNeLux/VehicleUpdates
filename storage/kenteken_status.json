@@ -46289,45 +46289,6 @@
     "last_tenaamstelling_check_date": "2026-12-14",
     "aantal_zitplaatsen": "5"
   },
-  "GZ-784-G": {
-    "expiry": "2027-12-12",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "18-9492"
-    ],
-    "last_check_date": "2026-12-13",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2015-12-07",
-    "last_tenaamstelling_check_date": "2026-12-13",
-    "aantal_zitplaatsen": "9"
-  },
-  "GZ-785-G": {
-    "expiry": "2027-12-07",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "18-9493"
-    ],
-    "last_check_date": "2026-12-08",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2015-12-07",
-    "last_tenaamstelling_check_date": "2026-12-15",
-    "aantal_zitplaatsen": "9"
-  },
-  "GZ-786-G": {
-    "expiry": "2027-11-04",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "18-9494"
-    ],
-    "last_check_date": "2026-11-05",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2015-12-07",
-    "last_tenaamstelling_check_date": "2026-12-10",
-    "aantal_zitplaatsen": "9"
-  },
   "J-406-SK": {
     "expiry": "2026-12-30",
     "checked": true,
@@ -109915,5 +109876,44 @@
     "datum_tenaamstelling_dt": "2026-12-15",
     "last_tenaamstelling_check_date": "2026-12-16",
     "aantal_zitplaatsen": "2"
+  },
+  "KVS-12-B": {
+    "expiry": "2030-11-10",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "18-9492"
+    ],
+    "last_check_date": "2026-12-16",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-11-10",
+    "last_tenaamstelling_check_date": "2026-12-16",
+    "aantal_zitplaatsen": "8"
+  },
+  "KVS-09-B": {
+    "expiry": "2030-11-10",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "18-9493"
+    ],
+    "last_check_date": "2026-12-16",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-11-10",
+    "last_tenaamstelling_check_date": "2026-12-16",
+    "aantal_zitplaatsen": "8"
+  },
+  "KVS-10-B": {
+    "expiry": "2030-11-10",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "18-9494"
+    ],
+    "last_check_date": "2026-12-16",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-11-10",
+    "last_tenaamstelling_check_date": "2026-12-16",
+    "aantal_zitplaatsen": "8"
   }
 }
