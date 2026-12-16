@@ -8,10 +8,10 @@
   Region: NL
 ================================================================================
 
-  Records checked : 11,227  (of 16,198 total)
+  Records checked : 11,231  (of 16,202 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  10 value(s) affected
+  Duplicate Roepnummer  --  11 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '01-3903'  (2x)
@@ -88,6 +88,16 @@
       Roepnummer  : 13-9386
       Kenteken    : VSL-30-S
 
+  >> '16-3312'  (2x)
+      Adres       : Schoonhoven
+      Hulpdienst  : Brandweer
+      Roepnummer  : 16-3312
+      Kenteken    : 32-88-YM
+      Adres       : Schoonhoven
+      Hulpdienst  : Brandweer
+      Roepnummer  : 16-3312
+      Kenteken    : 32-88-YM
+
   >> '17-9383'  (2x)
       Adres       : Vakbekwaamheid/Breevaartstraat
       Hulpdienst  : Brandweer
@@ -119,8 +129,18 @@
       Kenteken    : VHX-98-N
 
 --------------------------------------------------------------------------------
-  Duplicate Kenteken  --  2 value(s) affected
+  Duplicate Kenteken  --  3 value(s) affected
 --------------------------------------------------------------------------------
+
+  >> '32-88-YM'  (2x)
+      Adres       : Schoonhoven
+      Hulpdienst  : Brandweer
+      Roepnummer  : 16-3312
+      Kenteken    : 32-88-YM
+      Adres       : Schoonhoven
+      Hulpdienst  : Brandweer
+      Roepnummer  : 16-3312
+      Kenteken    : 32-88-YM
 
   >> 'BT-TR-70'  (2x)
       Adres       : Nijmegen Centrum
@@ -764,7 +784,7 @@
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A121
-      Kenteken    : 
+      Kenteken    : 593-BDH
       Adres       : Oostkamp
       Hulpdienst  : Brandweer
       Roepnummer  : A121
@@ -784,7 +804,7 @@
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A123
-      Kenteken    : 
+      Kenteken    : 584-BHD
       Adres       : Middelkerke
       Hulpdienst  : Brandweer
       Roepnummer  : A123
@@ -814,7 +834,7 @@
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A128
-      Kenteken    : 
+      Kenteken    : 1-CMA-023
       Adres       : Torhout
       Hulpdienst  : Brandweer
       Roepnummer  : A128
@@ -1420,7 +1440,7 @@
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A84
-      Kenteken    : 
+      Kenteken    : 1-LUX-902
       Adres       : Brussel
       Hulpdienst  : Ambulance
       Roepnummer  : A84
