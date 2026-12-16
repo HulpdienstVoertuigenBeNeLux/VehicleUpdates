@@ -146,7 +146,7 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,751  (of 10,148 total)
+  Records checked : 6,753  (of 10,150 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  551 value(s) affected
@@ -2426,7 +2426,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : C3
-      Kenteken    : 
+      Kenteken    : 1-XHV-968
 
   >> 'C30'  (2x)
       Adres       : Vilvoorde
@@ -4356,16 +4356,6 @@
       Roepnummer  : M151
       Kenteken    : 1-YUV-802
 
-  >> 'M19'  (2x)
-      Adres       : Genk
-      Hulpdienst  : Brandweer
-      Roepnummer  : M19
-      Kenteken    : 1-KHP-977
-      Adres       : Zaventem
-      Hulpdienst  : Brandweer
-      Roepnummer  : M19
-      Kenteken    : 
-
   >> 'M194'  (2x)
       Adres       : Hasselt
       Hulpdienst  : Brandweer
@@ -4591,6 +4581,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : M65
       Kenteken    : 
+
+  >> 'M71'  (2x)
+      Adres       : Voeren
+      Hulpdienst  : Brandweer
+      Roepnummer  : M71
+      Kenteken    : 
+      Adres       : Vilvoorde
+      Hulpdienst  : Brandweer
+      Roepnummer  : M71
+      Kenteken    : 1-FYU-901
 
   >> 'M81'  (2x)
       Adres       : Maldegem
@@ -5044,11 +5044,15 @@
       Roepnummer  : P3
       Kenteken    : 1-KXF-941
 
-  >> 'P30'  (2x)
+  >> 'P30'  (3x)
       Adres       : Aarschot
       Hulpdienst  : Brandweer
       Roepnummer  : P30
       Kenteken    : 1-DYV-578
+      Adres       : Zaventem
+      Hulpdienst  : Brandweer
+      Roepnummer  : P30
+      Kenteken    : 1-CYB-759
       Adres       : Chênai
       Hulpdienst  : Brandweer
       Roepnummer  : P30
@@ -5786,7 +5790,7 @@
       Roepnummer  : S121
       Kenteken    : 1-LAC-358
 
-  >> 'S13'  (2x)
+  >> 'S13'  (3x)
       Adres       : Hasselt
       Hulpdienst  : Brandweer
       Roepnummer  : S13
@@ -5795,6 +5799,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : S13
       Kenteken    : 1-YNF-539
+      Adres       : Héliport
+      Hulpdienst  : Brandweer
+      Roepnummer  : S13
+      Kenteken    : 1-BYD-542
 
   >> 'S14'  (4x)
       Adres       : Hasselt

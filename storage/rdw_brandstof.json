@@ -62175,6 +62175,21 @@
     "uitlaatemissieniveau": "AX"
   },
   {
+    "kenteken": "KBT41R",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Diesel",
+    "geluidsniveau_rijdend": "68",
+    "geluidsniveau_stationair": "73",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2023/443EA",
+    "nettomaximumvermogen": "151.00",
+    "toerental_geluidsniveau": "2550",
+    "emis_deeltjes_type1_wltp": "0.95",
+    "emissie_co2_gecombineerd_wltp": "279",
+    "brandstof_verbruik_gecombineerd_wltp": "10.600",
+    "uitlaatemissieniveau": "EURO 6 EA"
+  },
+  {
     "kenteken": "KBT61G",
     "brandstof_volgnummer": "1",
     "brandstof_omschrijving": "Elektriciteit",
@@ -98812,6 +98827,33 @@
   {
     "kenteken": "WZRT04",
     "no_data": true
+  },
+  {
+    "kenteken": "X113PF",
+    "brandstof_volgnummer": "1",
+    "brandstof_omschrijving": "Elektriciteit",
+    "emissiecode_omschrijving": "Z",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AP",
+    "nominaal_continu_maximumvermogen": "59.00",
+    "netto_max_vermogen_elektrisch": "128.00",
+    "klasse_hybride_elektrisch_voertuig": "NOVC-HEV",
+    "uitlaatemissieniveau": "EURO 6 AP"
+  },
+  {
+    "kenteken": "X113PF",
+    "brandstof_volgnummer": "2",
+    "brandstof_omschrijving": "Benzine",
+    "geluidsniveau_rijdend": "69",
+    "geluidsniveau_stationair": "69",
+    "emissiecode_omschrijving": "6",
+    "milieuklasse_eg_goedkeuring_licht": "715/2007*2018/1832AP",
+    "nettomaximumvermogen": "131.00",
+    "toerental_geluidsniveau": "2500",
+    "emis_deeltjes_type1_wltp": "0.11",
+    "emissie_co2_gecombineerd_wltp": "131",
+    "brandstof_verbruik_gecombineerd_wltp": "5.800",
+    "klasse_hybride_elektrisch_voertuig": "NOVC-HEV",
+    "uitlaatemissieniveau": "EURO 6 AP"
   },
   {
     "kenteken": "X036HR",
