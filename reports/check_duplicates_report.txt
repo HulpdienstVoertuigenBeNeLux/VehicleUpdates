@@ -8,7 +8,7 @@
   Region: NL
 ================================================================================
 
-  Records checked : 11,220  (of 16,191 total)
+  Records checked : 11,224  (of 16,195 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  10 value(s) affected
@@ -146,13 +146,13 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,753  (of 10,150 total)
+  Records checked : 6,792  (of 10,189 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  551 value(s) affected
+  Duplicate Roepnummer  --  553 value(s) affected
 --------------------------------------------------------------------------------
 
-  >> '1'  (2x)
+  >> '1'  (3x)
       Adres       : Zoersel
       Hulpdienst  : Brandweer
       Roepnummer  : 1
@@ -161,8 +161,12 @@
       Hulpdienst  : Brandweer
       Roepnummer  : 1
       Kenteken    : 
+      Adres       : Luik
+      Hulpdienst  : Brandweer
+      Roepnummer  : 1
+      Kenteken    : GEEN
 
-  >> '10'  (2x)
+  >> '10'  (3x)
       Adres       : Oostmalle
       Hulpdienst  : Brandweer
       Roepnummer  : 10
@@ -171,8 +175,12 @@
       Hulpdienst  : Brandweer
       Roepnummer  : 10
       Kenteken    : 
+      Adres       : Luik
+      Hulpdienst  : Brandweer
+      Roepnummer  : 10
+      Kenteken    : 1-VLM-204
 
-  >> '2'  (3x)
+  >> '2'  (4x)
       Adres       : Oostmalle
       Hulpdienst  : Brandweer
       Roepnummer  : 2
@@ -185,6 +193,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : 2
       Kenteken    : 
+      Adres       : Luik
+      Hulpdienst  : Brandweer
+      Roepnummer  : 2
+      Kenteken    : GEEN
 
   >> '202000'  (2x)
       Adres       : Gent
@@ -206,7 +218,7 @@
       Roepnummer  : 205000
       Kenteken    : 2-BQR-790
 
-  >> '3'  (3x)
+  >> '3'  (4x)
       Adres       : Wommelgem
       Hulpdienst  : Brandweer
       Roepnummer  : 3
@@ -219,6 +231,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : 3
       Kenteken    : 
+      Adres       : Luik
+      Hulpdienst  : Brandweer
+      Roepnummer  : 3
+      Kenteken    : GEEN
 
   >> '308000'  (2x)
       Adres       : Izegem
@@ -230,7 +246,7 @@
       Roepnummer  : 308000
       Kenteken    : 
 
-  >> '4'  (4x)
+  >> '4'  (5x)
       Adres       : Zoersel
       Hulpdienst  : Brandweer
       Roepnummer  : 4
@@ -243,6 +259,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : 4
       Kenteken    : 1-TVE-380
+      Adres       : Luik
+      Hulpdienst  : Brandweer
+      Roepnummer  : 4
+      Kenteken    : GEEN
       Adres       : Virton
       Hulpdienst  : Brandweer
       Roepnummer  : 4
@@ -298,7 +318,7 @@
       Roepnummer  : 469401
       Kenteken    : 1-JUT-741
 
-  >> '5'  (4x)
+  >> '5'  (5x)
       Adres       : Wommelgem
       Hulpdienst  : Brandweer
       Roepnummer  : 5
@@ -311,6 +331,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : 5
       Kenteken    : 
+      Adres       : Luik
+      Hulpdienst  : Brandweer
+      Roepnummer  : 5
+      Kenteken    : 2-JCX-771
       Adres       : Virton
       Hulpdienst  : Brandweer
       Roepnummer  : 5
@@ -416,7 +440,7 @@
       Roepnummer  : 804000
       Kenteken    : 
 
-  >> '9'  (4x)
+  >> '9'  (5x)
       Adres       : Schilde
       Hulpdienst  : Brandweer
       Roepnummer  : 9
@@ -433,6 +457,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : 9
       Kenteken    : 
+      Adres       : Luik
+      Hulpdienst  : Brandweer
+      Roepnummer  : 9
+      Kenteken    : 1-JFH-487
 
   >> 'A01'  (3x)
       Adres       : Lommel
@@ -5418,7 +5446,7 @@
       Roepnummer  : R09
       Kenteken    : 
 
-  >> 'R1'  (3x)
+  >> 'R1'  (4x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : R1
@@ -5427,12 +5455,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : R1
       Kenteken    : 351-ALL
+      Adres       : Charleroi
+      Hulpdienst  : Brandweer
+      Roepnummer  : R1
+      Kenteken    : 
       Adres       : Namur
       Hulpdienst  : Brandweer
       Roepnummer  : R1
       Kenteken    : 
 
-  >> 'R11'  (4x)
+  >> 'R11'  (5x)
       Adres       : Genk
       Hulpdienst  : Brandweer
       Roepnummer  : R11
@@ -5445,12 +5477,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : R11
       Kenteken    : 
+      Adres       : Charleroi
+      Hulpdienst  : Brandweer
+      Roepnummer  : R11
+      Kenteken    : 355-ACW
       Adres       : Namur
       Hulpdienst  : Brandweer
       Roepnummer  : R11
       Kenteken    : 2-DKQ-216
 
-  >> 'R12'  (3x)
+  >> 'R12'  (4x)
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : R12
@@ -5459,10 +5495,24 @@
       Hulpdienst  : Brandweer
       Roepnummer  : R12
       Kenteken    : 
+      Adres       : Charleroi
+      Hulpdienst  : Brandweer
+      Roepnummer  : R12
+      Kenteken    : 276-AUZ
       Adres       : Namur
       Hulpdienst  : Brandweer
       Roepnummer  : R12
       Kenteken    : 2-DKQ-220
+
+  >> 'R15'  (2x)
+      Adres       : Charleroi
+      Hulpdienst  : Brandweer
+      Roepnummer  : R15
+      Kenteken    : 1-FUT-184
+      Adres       : Oupeye
+      Hulpdienst  : Brandweer
+      Roepnummer  : R15
+      Kenteken    : 
 
   >> 'R19'  (2x)
       Adres       : Genk
@@ -5474,11 +5524,15 @@
       Roepnummer  : R19
       Kenteken    : 2-JDP-228
 
-  >> 'R2'  (3x)
+  >> 'R2'  (4x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : R2
       Kenteken    : GEEN
+      Adres       : Charleroi
+      Hulpdienst  : Brandweer
+      Roepnummer  : R2
+      Kenteken    : 
       Adres       : Soignies
       Hulpdienst  : Brandweer
       Roepnummer  : R2
@@ -5518,11 +5572,15 @@
       Roepnummer  : R25
       Kenteken    : YVI-005
 
-  >> 'R3'  (3x)
+  >> 'R3'  (4x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : R3
       Kenteken    : GEEN
+      Adres       : Charleroi
+      Hulpdienst  : Brandweer
+      Roepnummer  : R3
+      Kenteken    : 1-HXX-817
       Adres       : Soignies
       Hulpdienst  : Brandweer
       Roepnummer  : R3
@@ -5546,11 +5604,15 @@
       Roepnummer  : R31
       Kenteken    : 1-PCB-553
 
-  >> 'R4'  (3x)
+  >> 'R4'  (4x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : R4
       Kenteken    : GEEN
+      Adres       : Charleroi
+      Hulpdienst  : Brandweer
+      Roepnummer  : R4
+      Kenteken    : 
       Adres       : Namur
       Hulpdienst  : Brandweer
       Roepnummer  : R4
@@ -5570,11 +5632,15 @@
       Roepnummer  : R41
       Kenteken    : 1-PCB-187
 
-  >> 'R5'  (3x)
+  >> 'R5'  (4x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : R5
       Kenteken    : GEEN
+      Adres       : Charleroi
+      Hulpdienst  : Brandweer
+      Roepnummer  : R5
+      Kenteken    : VXT-066
       Adres       : Soignies
       Hulpdienst  : Brandweer
       Roepnummer  : R5
@@ -5644,11 +5710,25 @@
       Roepnummer  : R624
       Kenteken    : 1-KKR-560
 
-  >> 'R9'  (2x)
+  >> 'R8'  (2x)
+      Adres       : Charleroi
+      Hulpdienst  : Brandweer
+      Roepnummer  : R8
+      Kenteken    : 
+      Adres       : Namur
+      Hulpdienst  : Brandweer
+      Roepnummer  : R8
+      Kenteken    : 
+
+  >> 'R9'  (3x)
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : R9
       Kenteken    : 1-YXT-444
+      Adres       : Charleroi
+      Hulpdienst  : Brandweer
+      Roepnummer  : R9
+      Kenteken    : GIP-192
       Adres       : Namur
       Hulpdienst  : Brandweer
       Roepnummer  : R9

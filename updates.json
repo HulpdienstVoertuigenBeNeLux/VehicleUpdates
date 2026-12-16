@@ -1,8 +1,150 @@
 [
   {
     "date": "2026-12-16",
-    "added": [],
-    "removed": [],
+    "added": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "14 - Gooi en Vechtstreek (VRGV)",
+        "Description": "14-1261 WT toegevoegd aan Bussum",
+        "Time": "16-12-2026 15:03:01"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "14 - Gooi en Vechtstreek (VRGV)",
+        "Description": "14-2661 WT toegevoegd aan s-Graveland",
+        "Time": "16-12-2026 15:03:01"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "25 - Flevoland (VRFL)",
+        "Description": "25-5161 WT toegevoegd aan Lelystad",
+        "Time": "16-12-2026 15:03:01"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "25 - Flevoland (VRFL)",
+        "Description": "25-6161 WT toegevoegd aan Nagele",
+        "Time": "16-12-2026 15:03:01"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "35 HZA toegevoegd aan Antwerpen",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "27 PM toegevoegd aan Antwerpen",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "26 CO toegevoegd aan Antwerpen",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": " CO toegevoegd aan Antwerpen",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "72 ZW toegevoegd aan Antwerpen",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": " ZW toegevoegd aan Zwijndrecht",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": " IZA toegevoegd aan Kallo",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Est",
+        "Description": "R7 (DB) PM toegevoegd aan Charleroi",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Est",
+        "Description": "R10 AFO toegevoegd aan Charleroi",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Est",
+        "Description": "R14 (DA) CO toegevoegd aan Charleroi",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "123 (DB) PM toegevoegd aan Luik",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Bergingsbedrijf",
+        "Regio": "Oost-Vlaanderen Zone - Meetjesland",
+        "Description": " IM Berger toegevoegd aan Kaprijke",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Bergingsbedrijf",
+        "Regio": "Oost-Vlaanderen Zone - Meetjesland",
+        "Description": " IM Berger toegevoegd aan Kaprijke",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Bergingsbedrijf",
+        "Regio": "Oost-Vlaanderen Zone - Meetjesland",
+        "Description": " IM Berger toegevoegd aan Kaprijke",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Meetjesland",
+        "Description": " LBA toegevoegd aan Kaprijke",
+        "Time": "16-12-2026 15:03:16"
+      }
+    ],
+    "removed": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Bergingsbedrijf",
+        "Regio": "Oost-Vlaanderen Zone - Meetjesland",
+        "Description": " IM Berger verwijderd van Kaprijke",
+        "Time": "16-12-2026 15:03:16"
+      }
+    ],
     "changed": [
       {
         "Land": "NL",
@@ -129,6 +271,167 @@
         "Regio": "Vlaams-Brabant Zone - Oost",
         "Description": "S13: Bijzonderheden van '' naar 'T.b.v Spoor' aangepast",
         "Time": "16-12-2026 12:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "10: Adres van 'Wetteren' naar 'Luik' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "10: Afkorting van 'LBA' naar 'ZW' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "10: TypeVoertuig van 'Laadbak Aanhanger' naar 'Ziekenwagen' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "10: Kenteken van '' naar '1-VLM-204' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "2: Adres van 'Wetteren' naar 'Luik' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "2: Afkorting van 'IGS-CMIA' naar 'CT' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "2: TypeVoertuig van 'IGS -CMIC / Milieu Aanhanger' naar 'Crashtender' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "2: Kenteken van '' naar 'GEEN' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "9: Adres van 'Wetteren' naar 'Luik' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "9: Afkorting van 'DPA' naar 'AFO' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "9: TypeVoertuig van 'DompelPomp Aanhanger' naar 'Airport fire officer' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "9: Kenteken van '' naar '1-JFH-487' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "3: Adres van 'Wetteren' naar 'Luik' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "3: Afkorting van 'DMA' naar 'CT' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "3: TypeVoertuig van 'Draagbare Motorpomp Aanhanger' naar 'Crashtender' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "3: Kenteken van '' naar 'GEEN' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "1: Adres van 'Wetteren' naar 'Luik' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "1: Afkorting van 'IGS-CMIA' naar 'CT' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "1: TypeVoertuig van 'IGS -CMIC / Milieu Aanhanger' naar 'Crashtender' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "1: Kenteken van '' naar 'GEEN' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Fluvia",
+        "Description": "CT102: Kenteken van '' naar '1-EIC-814' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Fluvia",
+        "Description": "D107: Kenteken van '' naar '1-VCF-137' aangepast",
+        "Time": "16-12-2026 15:03:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "BXL 1: Kenteken van '' naar '2-DPQ-772' aangepast",
+        "Time": "16-12-2026 15:03:16"
       }
     ]
   },
