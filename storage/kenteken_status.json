@@ -8117,19 +8117,6 @@
     "last_tenaamstelling_check_date": "2026-12-17",
     "aantal_zitplaatsen": "6"
   },
-  "39-BGL-8": {
-    "expiry": "2027-12-08",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "03-9167"
-    ],
-    "last_check_date": "2026-12-10",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2024-11-05",
-    "last_tenaamstelling_check_date": "2026-12-17",
-    "aantal_zitplaatsen": "2"
-  },
   "58-BBJ-8": {
     "expiry": "2027-01-15",
     "checked": true,
@@ -48902,7 +48889,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": [
-      "18-8606"
+      "19-8606"
     ],
     "last_check_date": "2026-08-29",
     "last_expired_notification_date": null,
@@ -109928,5 +109915,31 @@
     "datum_tenaamstelling_dt": "2013-12-23",
     "last_tenaamstelling_check_date": "2026-12-16",
     "aantal_zitplaatsen": null
+  },
+  "31-BGL-8": {
+    "expiry": "2027-10-29",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "03-9068"
+    ],
+    "last_check_date": "2026-12-17",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2015-11-04",
+    "last_tenaamstelling_check_date": "2026-12-17",
+    "aantal_zitplaatsen": "2"
+  },
+  "30-BGL-8": {
+    "expiry": "2027-10-29",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "03-9167"
+    ],
+    "last_check_date": "2026-12-17",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2015-11-04",
+    "last_tenaamstelling_check_date": "2026-12-17",
+    "aantal_zitplaatsen": "2"
   }
 }
