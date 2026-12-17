@@ -8,7 +8,7 @@
   Region: NL
 ================================================================================
 
-  Records checked : 11,235  (of 16,206 total)
+  Records checked : 11,236  (of 16,207 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  10 value(s) affected
@@ -146,14 +146,18 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,805  (of 10,202 total)
+  Records checked : 6,809  (of 10,206 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  554 value(s) affected
 --------------------------------------------------------------------------------
 
-  >> '1'  (3x)
+  >> '1'  (4x)
       Adres       : Zoersel
+      Hulpdienst  : Brandweer
+      Roepnummer  : 1
+      Kenteken    : 
+      Adres       : Balen
       Hulpdienst  : Brandweer
       Roepnummer  : 1
       Kenteken    : 
@@ -6152,7 +6156,7 @@
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : S6
-      Kenteken    : 
+      Kenteken    : 1-SSR-421
       Adres       : Stekene
       Hulpdienst  : Brandweer
       Roepnummer  : S6
