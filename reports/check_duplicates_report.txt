@@ -146,7 +146,7 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,826  (of 10,223 total)
+  Records checked : 6,828  (of 10,225 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  556 value(s) affected
@@ -3649,16 +3649,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : HA2
       Kenteken    : 1-JTA-646
-
-  >> 'HASSELT 2'  (2x)
-      Adres       : Hasselt
-      Hulpdienst  : Ambulance
-      Roepnummer  : HASSELT 2
-      Kenteken    : 
-      Adres       : Hasselt
-      Hulpdienst  : Ambulance
-      Roepnummer  : HASSELT 2
-      Kenteken    : 
 
   >> 'I24'  (2x)
       Adres       : Scherpenheuvel-Zichem
@@ -7550,7 +7540,11 @@
       Roepnummer  : Z11
       Kenteken    : 2-DAW-513
 
-  >> 'Z12'  (3x)
+  >> 'Z12'  (4x)
+      Adres       : Hasselt
+      Hulpdienst  : Ambulance
+      Roepnummer  : Z12
+      Kenteken    : 1-KHU-818
       Adres       : Genk
       Hulpdienst  : Ambulance
       Roepnummer  : Z12
@@ -7563,6 +7557,16 @@
       Hulpdienst  : Ambulance
       Roepnummer  : Z12
       Kenteken    : 2-JUP-244
+
+  >> 'Z13'  (2x)
+      Adres       : Hasselt
+      Hulpdienst  : Ambulance
+      Roepnummer  : Z13
+      Kenteken    : 1-RXV-372
+      Adres       : Londerzeel
+      Hulpdienst  : Ambulance
+      Roepnummer  : Z13
+      Kenteken    : 1-JSD-080
 
 --------------------------------------------------------------------------------
   Duplicate Kenteken  --  1 value(s) affected

@@ -1,7 +1,15 @@
 [
   {
     "date": "2026-12-18",
-    "added": [],
+    "added": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "Z17 ZW toegevoegd aan Hasselt",
+        "Time": "18-12-2026 19:04:50"
+      }
+    ],
     "removed": [
       {
         "Land": "NL",
@@ -46,6 +54,13 @@
         "Regio": "23 - Limburg-Noord (VRLN)",
         "Description": "23-115: Kenteken van 'ZN-610-P' naar 'KXL-58-X' aangepast",
         "Time": "18-12-2026 17:03:51"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "PX622: Kenteken van '1-KEX-582' naar '1-KEX-237' aangepast",
+        "Time": "18-12-2026 19:04:50"
       }
     ]
   },
