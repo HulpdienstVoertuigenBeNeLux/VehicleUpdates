@@ -14890,19 +14890,6 @@
     "last_tenaamstelling_check_date": "2026-12-14",
     "aantal_zitplaatsen": "5"
   },
-  "BJ-SG-28": {
-    "expiry": "2027-07-23",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "06-7135"
-    ],
-    "last_check_date": "2026-07-25",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2013-12-22",
-    "last_tenaamstelling_check_date": "2026-12-14",
-    "aantal_zitplaatsen": null
-  },
   "BX-LZ-90": {
     "expiry": "2027-08-06",
     "checked": true,
@@ -109941,5 +109928,18 @@
     "datum_tenaamstelling_dt": "2026-09-21",
     "last_tenaamstelling_check_date": "2026-12-18",
     "aantal_zitplaatsen": "4"
+  },
+  "BF-259-F": {
+    "expiry": "2027-12-10",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "06-7135"
+    ],
+    "last_check_date": "2026-12-18",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-12-10",
+    "last_tenaamstelling_check_date": "2026-12-18",
+    "aantal_zitplaatsen": "7"
   }
 }
