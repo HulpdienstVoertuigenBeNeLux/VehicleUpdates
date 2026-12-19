@@ -8,6 +8,20 @@
         "Regio": "17 - Rotterdam-Rijnmond (VRR)",
         "Description": "RR 837 RHIB toegevoegd aan Rotterdam",
         "Time": "19-12-2026 11:04:04"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Reddingsbrigade",
+        "Regio": "16 - Hollands Midden (VRHM)",
+        "Description": "36-9419 RBV toegevoegd aan Alphen aan den Rijn",
+        "Time": "19-12-2026 14:03:48"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Reddingsbrigade",
+        "Regio": "16 - Hollands Midden (VRHM)",
+        "Description": "36-9420 MFT-RB toegevoegd aan Alphen aan den Rijn",
+        "Time": "19-12-2026 14:03:48"
       }
     ],
     "removed": [
@@ -19,7 +33,29 @@
         "Time": "19-12-2026 00:03:39"
       }
     ],
-    "changed": []
+    "changed": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "13 - Amsterdam-Amstelland (VRAA)",
+        "Description": "13-708: Adres van 'Spoed HAP Amstelland' naar 'Hoofdkantoor GGD Amsterdam' aangepast",
+        "Time": "19-12-2026 14:03:48"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "13 - Amsterdam-Amstelland (VRAA)",
+        "Description": "'13-708' omgenummerd naar '13-709'",
+        "Time": "19-12-2026 14:03:48"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "13 - Amsterdam-Amstelland (VRAA)",
+        "Description": "13-708: Bijzonderheden van '' naar 'Reserve voertuig' aangepast",
+        "Time": "19-12-2026 14:03:48"
+      }
+    ]
   },
   {
     "date": "2026-12-18",
