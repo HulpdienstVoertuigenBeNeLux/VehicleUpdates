@@ -146,10 +146,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 6,828  (of 10,225 total)
+  Records checked : 7,735  (of 11,132 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  556 value(s) affected
+  Duplicate Roepnummer  --  559 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (4x)
@@ -3680,6 +3680,26 @@
       Roepnummer  : K101
       Kenteken    : 1-KGF-338
 
+  >> 'K106'  (2x)
+      Adres       : Brugge
+      Hulpdienst  : Brandweer
+      Roepnummer  : K106
+      Kenteken    : 
+      Adres       : Mechelen
+      Hulpdienst  : Rode Kruis
+      Roepnummer  : K106
+      Kenteken    : 2-EUE-219
+
+  >> 'K107'  (2x)
+      Adres       : Middelkerke
+      Hulpdienst  : Brandweer
+      Roepnummer  : K107
+      Kenteken    : 
+      Adres       : Mechelen
+      Hulpdienst  : Rode Kruis
+      Roepnummer  : K107
+      Kenteken    : 2-HEN-367
+
   >> 'K109'  (2x)
       Adres       : Brugge
       Hulpdienst  : Brandweer
@@ -4138,7 +4158,17 @@
       Roepnummer  : L41
       Kenteken    : 
 
-  >> 'L43'  (2x)
+  >> 'L42'  (2x)
+      Adres       : Hamme
+      Hulpdienst  : Brandweer
+      Roepnummer  : L42
+      Kenteken    : 1-JLF-988
+      Adres       : Bütgenbach
+      Hulpdienst  : Rode Kruis
+      Roepnummer  : L42
+      Kenteken    : YFU-461
+
+  >> 'L43'  (3x)
       Adres       : Hamme
       Hulpdienst  : Brandweer
       Roepnummer  : L43
@@ -4147,6 +4177,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : L43
       Kenteken    : 
+      Adres       : Bütgenbach
+      Hulpdienst  : Rode Kruis
+      Roepnummer  : L43
+      Kenteken    : YTR-008
 
   >> 'L5'  (2x)
       Adres       : Lommel
@@ -7569,8 +7603,18 @@
       Kenteken    : 1-JSD-080
 
 --------------------------------------------------------------------------------
-  Duplicate Kenteken  --  1 value(s) affected
+  Duplicate Kenteken  --  2 value(s) affected
 --------------------------------------------------------------------------------
+
+  >> '2-CBK-540'  (2x)
+      Adres       : Tielt
+      Hulpdienst  : Ambulance
+      Roepnummer  : TIELT
+      Kenteken    : 2-CBK-540
+      Adres       : Oostkamp
+      Hulpdienst  : Rode Kruis
+      Roepnummer  : 40570
+      Kenteken    : 2-CBK-540
 
   >> 'RIB'  (91x)
       Adres       : R1 Leopold
