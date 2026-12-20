@@ -162,6 +162,83 @@
         "Regio": "Antwerpen Zone - Rivierenland",
         "Description": " DW toegevoegd aan Nijlen",
         "Time": "20-12-2026 17:04:32"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "ONBEKEND DB-RK toegevoegd aan Mechelen",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "ONBEKEND AMBU-RK toegevoegd aan Ravels",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "ONBEKEND DB-RK toegevoegd aan Etterbeek",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " RR-RK toegevoegd aan Brussel",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " GGB toegevoegd aan Brussel",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " LO-RK toegevoegd aan Brussel",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "ONBEKEND AMBU-RK toegevoegd aan Arlon",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "ONBEKEND AMBU-RK toegevoegd aan Libramont",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "ONBEKEND AMBU-RK toegevoegd aan Blégny",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "A51 AMBU-RK toegevoegd aan Brussel",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "  toegevoegd aan Etterbeek",
+        "Time": "20-12-2026 19:04:17"
       }
     ],
     "removed": [
@@ -192,6 +269,27 @@
         "Regio": "15 - Haaglanden (VRH)",
         "Description": "WSN149 RBV-WSC verwijderd van Wassenaar",
         "Time": "20-12-2026 17:04:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": " DMA verwijderd van Ravels",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Meetjesland",
+        "Description": "A51 CO verwijderd van Aalter",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "ONBEKEND DB-RK verwijderd van Etterbeek",
+        "Time": "20-12-2026 19:04:17"
       }
     ],
     "changed": [
@@ -362,6 +460,76 @@
         "Regio": "Antwerpen Zone - Rivierenland",
         "Description": ": TypeVoertuig van 'Halfzware Autopomp' naar 'Industriële Zware Autopomp' aangepast",
         "Time": "20-12-2026 17:04:32"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "COURT 3: Kenteken van '' naar '1-TTE-085' aangepast",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "21173: Kenteken van 'ONBEKEND' naar '2-EXL-142' aangepast",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "'ONBEKEND' omgenummerd naar 'GEEN'",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "ONBEKEND: Afkorting van 'AMBU-RK' naar 'RKA' aangepast",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "ONBEKEND: TypeVoertuig van 'Ambulance Rode Kruis' naar 'Rode Kruis aanhanger' aangepast",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "ONBEKEND: Kenteken van 'YYA-690' naar 'GEEN' aangepast",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "'ONBEKEND' omgenummerd naar 'GEEN'",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "ONBEKEND: Afkorting van 'AMBU-RK' naar 'DA-RK' aangepast",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "ONBEKEND: TypeVoertuig van 'Ambulance Rode Kruis' naar 'Dienstauto Rode Kruis' aangepast",
+        "Time": "20-12-2026 19:04:17"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "ONBEKEND: Kenteken van 'ONBEKEND' naar '1-ESX-649' aangepast",
+        "Time": "20-12-2026 19:04:17"
       }
     ]
   },
