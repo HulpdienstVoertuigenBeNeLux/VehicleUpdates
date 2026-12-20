@@ -31622,33 +31622,6 @@
     "technisch_toegestane_maximum_aslast": "1500"
   },
   {
-    "kenteken": "59WTGS",
-    "as_nummer": "1",
-    "aantal_assen": "3",
-    "hefas": "N",
-    "plaatscode_as": "A",
-    "wettelijk_toegestane_maximum_aslast": "1200",
-    "technisch_toegestane_maximum_aslast": "1200"
-  },
-  {
-    "kenteken": "59WTGS",
-    "as_nummer": "2",
-    "aantal_assen": "3",
-    "hefas": "N",
-    "plaatscode_as": "A",
-    "wettelijk_toegestane_maximum_aslast": "1200",
-    "technisch_toegestane_maximum_aslast": "1200"
-  },
-  {
-    "kenteken": "59WTGS",
-    "as_nummer": "3",
-    "aantal_assen": "3",
-    "hefas": "N",
-    "plaatscode_as": "A",
-    "wettelijk_toegestane_maximum_aslast": "1200",
-    "technisch_toegestane_maximum_aslast": "1200"
-  },
-  {
     "kenteken": "59BDF6",
     "as_nummer": "1",
     "aantal_assen": "2",
@@ -32089,6 +32062,33 @@
     "plaatscode_as": "A",
     "spoorbreedte": "154",
     "wettelijk_toegestane_maximum_aslast": "1230"
+  },
+  {
+    "kenteken": "59WTGS",
+    "as_nummer": "1",
+    "aantal_assen": "3",
+    "hefas": "N",
+    "plaatscode_as": "A",
+    "wettelijk_toegestane_maximum_aslast": "1200",
+    "technisch_toegestane_maximum_aslast": "1200"
+  },
+  {
+    "kenteken": "59WTGS",
+    "as_nummer": "2",
+    "aantal_assen": "3",
+    "hefas": "N",
+    "plaatscode_as": "A",
+    "wettelijk_toegestane_maximum_aslast": "1200",
+    "technisch_toegestane_maximum_aslast": "1200"
+  },
+  {
+    "kenteken": "59WTGS",
+    "as_nummer": "3",
+    "aantal_assen": "3",
+    "hefas": "N",
+    "plaatscode_as": "A",
+    "wettelijk_toegestane_maximum_aslast": "1200",
+    "technisch_toegestane_maximum_aslast": "1200"
   },
   {
     "kenteken": "59XBL3",
@@ -46600,16 +46600,6 @@
     "technisch_toegestane_maximum_aslast": "1500"
   },
   {
-    "kenteken": "86WDV1",
-    "as_nummer": "1",
-    "aantal_assen": "1",
-    "aangedreven_as": "N",
-    "hefas": "N",
-    "plaatscode_as": "A",
-    "wettelijk_toegestane_maximum_aslast": "1800",
-    "technisch_toegestane_maximum_aslast": "1800"
-  },
-  {
     "kenteken": "86BBN1",
     "as_nummer": "1",
     "aantal_assen": "2",
@@ -47218,6 +47208,16 @@
     "plaatscode_as": "A",
     "spoorbreedte": "143",
     "wettelijk_toegestane_maximum_aslast": "920"
+  },
+  {
+    "kenteken": "86WDV1",
+    "as_nummer": "1",
+    "aantal_assen": "1",
+    "aangedreven_as": "N",
+    "hefas": "N",
+    "plaatscode_as": "A",
+    "wettelijk_toegestane_maximum_aslast": "1800",
+    "technisch_toegestane_maximum_aslast": "1800"
   },
   {
     "kenteken": "86WSPK",
@@ -91179,6 +91179,27 @@
     "aangedreven_as": "J",
     "plaatscode_as": "A",
     "spoorbreedte": "174",
+    "wettelijk_toegestane_maximum_aslast": "2430",
+    "technisch_toegestane_maximum_aslast": "2430"
+  },
+  {
+    "kenteken": "HSK50J",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "aangedreven_as": "N",
+    "plaatscode_as": "V",
+    "spoorbreedte": "173",
+    "wettelijk_toegestane_maximum_aslast": "2000",
+    "technisch_toegestane_maximum_aslast": "2000",
+    "afstand_tot_volgende_as_voertuig": "367"
+  },
+  {
+    "kenteken": "HSK50J",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "aangedreven_as": "J",
+    "plaatscode_as": "A",
+    "spoorbreedte": "173",
     "wettelijk_toegestane_maximum_aslast": "2430",
     "technisch_toegestane_maximum_aslast": "2430"
   },
