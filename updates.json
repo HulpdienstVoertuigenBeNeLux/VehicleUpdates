@@ -127,6 +127,41 @@
         "Regio": "15 - Haaglanden (VRH)",
         "Description": "GEEN LOA toegevoegd aan Haaglanden Regionaal",
         "Time": "20-12-2026 16:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "15 - Haaglanden (VRH)",
+        "Description": "15-8117 RBV-WSC toegevoegd aan Wassenaar",
+        "Time": "20-12-2026 17:04:06"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "15 - Haaglanden (VRH)",
+        "Description": "15-8127 RBV-WSC toegevoegd aan Wassenaar",
+        "Time": "20-12-2026 17:04:06"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "15 - Haaglanden (VRH)",
+        "Description": "15-8119 RBV toegevoegd aan Wassenaar",
+        "Time": "20-12-2026 17:04:06"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "15 - Haaglanden (VRH)",
+        "Description": "15-8129  toegevoegd aan Wassenaar",
+        "Time": "20-12-2026 17:04:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " DW toegevoegd aan Nijlen",
+        "Time": "20-12-2026 17:04:32"
       }
     ],
     "removed": [
@@ -143,6 +178,20 @@
         "Regio": "WNZ-RWS",
         "Description": "GEEN (DAT) WIS verwijderd van Dordrecht",
         "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "15 - Haaglanden (VRH)",
+        "Description": "WSN139 RBV-WSC verwijderd van Wassenaar",
+        "Time": "20-12-2026 17:04:06"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "15 - Haaglanden (VRH)",
+        "Description": "WSN149 RBV-WSC verwijderd van Wassenaar",
+        "Time": "20-12-2026 17:04:06"
       }
     ],
     "changed": [
@@ -278,6 +327,41 @@
         "Regio": "15 - Haaglanden (VRH)",
         "Description": "15-9586: Kenteken van 'GEEN' naar '86-WDV-1' aangepast",
         "Time": "20-12-2026 16:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "15 - Haaglanden (VRH)",
+        "Description": "'WSN110' omgenummerd naar '15-8110'",
+        "Time": "20-12-2026 17:04:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": ": Afkorting van 'ZA' naar 'HZA' aangepast",
+        "Time": "20-12-2026 17:04:32"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": ": TypeVoertuig van 'Zware Autopomp' naar 'Halfzware Autopomp' aangepast",
+        "Time": "20-12-2026 17:04:32"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": ": Afkorting van 'HZA' naar 'IZA' aangepast",
+        "Time": "20-12-2026 17:04:32"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": ": TypeVoertuig van 'Halfzware Autopomp' naar 'Industriële Zware Autopomp' aangepast",
+        "Time": "20-12-2026 17:04:32"
       }
     ]
   },
