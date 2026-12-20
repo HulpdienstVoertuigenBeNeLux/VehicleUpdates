@@ -43,6 +43,83 @@
         "Regio": "WNZ-RWS",
         "Description": "GEEN (DAT) WIS toegevoegd aan Dordrecht",
         "Time": "20-12-2026 14:03:51"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "GEEN DB-ICB toegevoegd aan ProRail ICB Utrecht",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN ICB toegevoegd aan Rotterdam",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rijkswaterstaat",
+        "Regio": "WNZ-RWS",
+        "Description": "GEEN (DA) OVD-RWS toegevoegd aan Leiden",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rijkswaterstaat",
+        "Regio": "WNZ-RWS",
+        "Description": "GEEN (DA) OVD-RWS toegevoegd aan Leiden",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rijkswaterstaat",
+        "Regio": "WNZ-RWS",
+        "Description": "GEEN (DA) OVD-RWS toegevoegd aan Rhoon",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rijkswaterstaat",
+        "Regio": "WNZ-RWS",
+        "Description": "GEEN (DAT) WIS toegevoegd aan Dordrecht",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rijkswaterstaat",
+        "Regio": "WNZ-RWS",
+        "Description": "GEEN (DAT) WIS toegevoegd aan Gorinchem",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rijkswaterstaat",
+        "Regio": "WNZ-RWS",
+        "Description": "GEEN (DAT) WIS toegevoegd aan Gorinchem",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rijkswaterstaat",
+        "Regio": "WNZ-RWS",
+        "Description": "GEEN (DA) OVD-RWS toegevoegd aan Ridderkerk",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rijkswaterstaat",
+        "Regio": "ZD-RWS",
+        "Description": "GEEN (DA) OVD-RWS toegevoegd aan Kapelle",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Bergingsbedrijf",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "GEEN CMV Berger toegevoegd aan Dordrecht",
+        "Time": "20-12-2026 15:03:54"
       }
     ],
     "removed": [
@@ -52,6 +129,13 @@
         "Regio": "17 - Rotterdam-Rijnmond (VRR)",
         "Description": "GEEN DB-ICB verwijderd van ProRail ICB Rotterdam",
         "Time": "20-12-2026 13:03:27"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rijkswaterstaat",
+        "Regio": "WNZ-RWS",
+        "Description": "GEEN (DAT) WIS verwijderd van Dordrecht",
+        "Time": "20-12-2026 15:03:54"
       }
     ],
     "changed": [
@@ -61,6 +145,125 @@
         "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
         "Description": "18-7281: Kenteken van 'GEEN' naar '60-WX-GP' aangepast",
         "Time": "20-12-2026 14:03:51"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "4 - IJsselland (VRIJ)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstauto incidentbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "4 - IJsselland (VRIJ)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstbus incidentenbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstauto incidentbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Asbreuk haakarmbak Incidentenbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstauto incidentbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstauto incidentbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstauto incidentbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstauto incidentbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstauto incidentbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstauto incidentbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstauto incidentbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "22 - Brabant-Zuidoost (VRBZO)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstauto incidentbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "22 - Brabant-Zuidoost (VRBZO)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Dienstbus incidentenbestrijding' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "'GEEN' omgenummerd naar '26-8893'",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "GEEN: Afkorting van 'DB-ICB' naar 'OVDRAIL' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "GEEN: TypeVoertuig van 'Invoer Error' naar 'Officier van dienst ProRail' aangepast",
+        "Time": "20-12-2026 15:03:54"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "GEEN: Kenteken van 'ONBEKEND' naar 'KFZ-74-F' aangepast",
+        "Time": "20-12-2026 15:03:54"
       }
     ]
   },
