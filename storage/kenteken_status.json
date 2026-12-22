@@ -41566,19 +41566,6 @@
     "last_tenaamstelling_check_date": "2026-12-17",
     "aantal_zitplaatsen": "2"
   },
-  "19-BPD-7": {
-    "expiry": "2027-11-08",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "17-2731"
-    ],
-    "last_check_date": "2026-11-09",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2020-01-27",
-    "last_tenaamstelling_check_date": "2026-12-21",
-    "aantal_zitplaatsen": "2"
-  },
   "95-BSF-2": {
     "expiry": "2027-10-21",
     "checked": true,
@@ -110108,5 +110095,18 @@
     "datum_tenaamstelling_dt": "2026-11-27",
     "last_tenaamstelling_check_date": "2026-12-22",
     "aantal_zitplaatsen": "4"
+  },
+  "19-BDP-7": {
+    "expiry": "2027-04-12",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "17-2731"
+    ],
+    "last_check_date": "2026-12-22",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2014-02-25",
+    "last_tenaamstelling_check_date": "2026-12-22",
+    "aantal_zitplaatsen": "7"
   }
 }
