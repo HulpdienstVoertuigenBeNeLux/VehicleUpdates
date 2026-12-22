@@ -146,13 +146,13 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,765  (of 11,171 total)
+  Records checked : 7,777  (of 11,185 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  560 value(s) affected
+  Duplicate Roepnummer  --  565 value(s) affected
 --------------------------------------------------------------------------------
 
-  >> '1'  (4x)
+  >> '1'  (5x)
       Adres       : Zoersel
       Hulpdienst  : Brandweer
       Roepnummer  : 1
@@ -165,6 +165,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : 1
       Kenteken    : 
+      Adres       : Sambreville
+      Hulpdienst  : Brandweer
+      Roepnummer  : 1
+      Kenteken    : GEEN
       Adres       : Luik
       Hulpdienst  : Brandweer
       Roepnummer  : 1
@@ -184,7 +188,7 @@
       Roepnummer  : 10
       Kenteken    : 1-VLM-204
 
-  >> '2'  (4x)
+  >> '2'  (5x)
       Adres       : Oostmalle
       Hulpdienst  : Brandweer
       Roepnummer  : 2
@@ -197,6 +201,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : 2
       Kenteken    : 
+      Adres       : Sambreville
+      Hulpdienst  : Brandweer
+      Roepnummer  : 2
+      Kenteken    : GEEN
       Adres       : Luik
       Hulpdienst  : Brandweer
       Roepnummer  : 2
@@ -2094,7 +2102,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : C1
-      Kenteken    : 
+      Kenteken    : 1-XHV-968
 
   >> 'C10'  (3x)
       Adres       : Tessenderlo
@@ -2120,7 +2128,7 @@
       Roepnummer  : C101
       Kenteken    : 1-JVZ-435
 
-  >> 'C102'  (2x)
+  >> 'C102'  (3x)
       Adres       : Brugge
       Hulpdienst  : Brandweer
       Roepnummer  : C102
@@ -2128,7 +2136,11 @@
       Adres       : Waremme
       Hulpdienst  : Brandweer
       Roepnummer  : C102
-      Kenteken    : 
+      Kenteken    : 1-JVZ-177
+      Adres       : Aubange
+      Hulpdienst  : Brandweer
+      Roepnummer  : C102
+      Kenteken    : 1-KGF-553
 
   >> 'C103'  (3x)
       Adres       : Oostende
@@ -2324,7 +2336,7 @@
       Roepnummer  : C19
       Kenteken    : 1-UJN-960
 
-  >> 'C2'  (8x)
+  >> 'C2'  (9x)
       Adres       : Lier
       Hulpdienst  : Brandweer
       Roepnummer  : C2
@@ -2357,6 +2369,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C2
       Kenteken    : 
+      Adres       : Sambreville
+      Hulpdienst  : Brandweer
+      Roepnummer  : C2
+      Kenteken    : 1-KXF-460
 
   >> 'C201'  (2x)
       Adres       : Liège
@@ -2397,16 +2413,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C21
       Kenteken    : 1-NXB-933
-
-  >> 'C212'  (2x)
-      Adres       : Aubange
-      Hulpdienst  : Brandweer
-      Roepnummer  : C212
-      Kenteken    : 1-KGF-553
-      Adres       : Saint-Hubert
-      Hulpdienst  : Brandweer
-      Roepnummer  : C212
-      Kenteken    : 
 
   >> 'C22'  (2x)
       Adres       : Leopoldsburg
@@ -2474,7 +2480,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : C3
-      Kenteken    : 1-XHV-968
+      Kenteken    : 1-KXD-681
 
   >> 'C30'  (2x)
       Adres       : Vilvoorde
@@ -2690,7 +2696,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : C5
-      Kenteken    : 
+      Kenteken    : 1-WHF-955
 
   >> 'C50'  (2x)
       Adres       : Zaventem
@@ -3044,6 +3050,26 @@
       Roepnummer  : D31
       Kenteken    : 1-YET-927
 
+  >> 'D401'  (2x)
+      Adres       : Veurne
+      Hulpdienst  : Brandweer
+      Roepnummer  : D401
+      Kenteken    : 1-NPS-248
+      Adres       : Theux
+      Hulpdienst  : Brandweer
+      Roepnummer  : D401
+      Kenteken    : 2-GVK-010
+
+  >> 'D402'  (2x)
+      Adres       : Diksmuide
+      Hulpdienst  : Brandweer
+      Roepnummer  : D402
+      Kenteken    : 1-PTP-371
+      Adres       : Verviers
+      Hulpdienst  : Brandweer
+      Roepnummer  : D402
+      Kenteken    : 1-LUH-121
+
   >> 'D403'  (2x)
       Adres       : Ieper
       Hulpdienst  : Brandweer
@@ -3132,7 +3158,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : E1
-      Kenteken    : 
+      Kenteken    : 1-KXF-448
 
   >> 'E10'  (3x)
       Adres       : Tessenderlo
@@ -3158,15 +3184,15 @@
       Roepnummer  : E101
       Kenteken    : 2-GLH-047
 
-  >> 'E102'  (2x)
-      Adres       : Oostende
+  >> 'E104'  (2x)
+      Adres       : Oostkamp
       Hulpdienst  : Brandweer
-      Roepnummer  : E102
-      Kenteken    : 1-JNB-872
+      Roepnummer  : E104
+      Kenteken    : 1-JNP-343
       Adres       : Waremme
       Hulpdienst  : Brandweer
-      Roepnummer  : E102
-      Kenteken    : 
+      Roepnummer  : E104
+      Kenteken    : 2-GKV-328
 
   >> 'E11'  (6x)
       Adres       : Bree
@@ -3270,7 +3296,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : E2
-      Kenteken    : 
+      Kenteken    : 1-PAZ-776
 
   >> 'E204'  (2x)
       Adres       : Liège
@@ -3433,16 +3459,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : E404
       Kenteken    : 1-LSN-886
-
-  >> 'E405'  (2x)
-      Adres       : Theux
-      Hulpdienst  : Brandweer
-      Roepnummer  : E405
-      Kenteken    : 
-      Adres       : Verviers
-      Hulpdienst  : Brandweer
-      Roepnummer  : E405
-      Kenteken    : 
 
   >> 'E41'  (4x)
       Adres       : Lanaken
@@ -4808,7 +4824,7 @@
       Roepnummer  : P09
       Kenteken    : 
 
-  >> 'P1'  (5x)
+  >> 'P1'  (6x)
       Adres       : Duffel
       Hulpdienst  : Brandweer
       Roepnummer  : P1
@@ -4829,6 +4845,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P1
       Kenteken    : 1-KHN-026
+      Adres       : Sambreville
+      Hulpdienst  : Brandweer
+      Roepnummer  : P1
+      Kenteken    : 1-DYP-817
 
   >> 'P10'  (2x)
       Adres       : Tollembeek
@@ -5266,7 +5286,7 @@
       Roepnummer  : P37
       Kenteken    : XZU-017
 
-  >> 'P4'  (2x)
+  >> 'P4'  (3x)
       Adres       : Asse
       Hulpdienst  : Brandweer
       Roepnummer  : P4
@@ -5275,6 +5295,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P4
       Kenteken    : 
+      Adres       : Sambreville
+      Hulpdienst  : Brandweer
+      Roepnummer  : P4
+      Kenteken    : 1-KXF-360
 
   >> 'P406'  (2x)
       Adres       : Herve
@@ -5295,6 +5319,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P41
       Kenteken    : 1-CYG-178
+
+  >> 'P410'  (2x)
+      Adres       : Pepinster
+      Hulpdienst  : Brandweer
+      Roepnummer  : P410
+      Kenteken    : 
+      Adres       : Theux
+      Hulpdienst  : Brandweer
+      Roepnummer  : P410
+      Kenteken    : 1-LSN-102
 
   >> 'P412'  (2x)
       Adres       : Verviers
@@ -5338,7 +5372,7 @@
       Roepnummer  : P43
       Kenteken    : 1-NXB-578
 
-  >> 'P5'  (2x)
+  >> 'P5'  (3x)
       Adres       : Tienen
       Hulpdienst  : Brandweer
       Roepnummer  : P5
@@ -5347,6 +5381,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P5
       Kenteken    : 1-CIJ-604
+      Adres       : Sambreville
+      Hulpdienst  : Brandweer
+      Roepnummer  : P5
+      Kenteken    : 1-KXD-642
 
   >> 'P502'  (2x)
       Adres       : Aywaille
@@ -5410,7 +5448,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : P7
-      Kenteken    : 
+      Kenteken    : 1-KXD-634
 
   >> 'P8'  (2x)
       Adres       : Anderlecht
@@ -5420,7 +5458,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : P8
-      Kenteken    : 
+      Kenteken    : 1-LAB-087
 
   >> 'P81'  (2x)
       Adres       : Vilvoorde
@@ -5442,7 +5480,7 @@
       Roepnummer  : P83
       Kenteken    : 
 
-  >> 'P9'  (2x)
+  >> 'P9'  (3x)
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : P9
@@ -5451,6 +5489,20 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P9
       Kenteken    : 1-GYR-180
+      Adres       : Sambreville
+      Hulpdienst  : Brandweer
+      Roepnummer  : P9
+      Kenteken    : 1-CYR-180
+
+  >> 'PF402'  (2x)
+      Adres       : Theux
+      Hulpdienst  : Brandweer
+      Roepnummer  : PF402
+      Kenteken    : 2-FKT-921
+      Adres       : Verviers
+      Hulpdienst  : Brandweer
+      Roepnummer  : PF402
+      Kenteken    : 
 
   >> 'PV1'  (14x)
       Adres       : Aarsele
@@ -5898,7 +5950,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : S1
-      Kenteken    : 
+      Kenteken    : 1-LFD-393
 
   >> 'S10'  (4x)
       Adres       : Sint-Truiden
@@ -6466,7 +6518,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : T1
-      Kenteken    : 
+      Kenteken    : 1-YFF-121
 
   >> 'T11'  (9x)
       Adres       : Bree
@@ -6648,7 +6700,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : T2
-      Kenteken    : 
+      Kenteken    : 1-LEZ-843
 
   >> 'T20'  (2x)
       Adres       : Aarschot
@@ -6818,7 +6870,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : T4
-      Kenteken    : 
+      Kenteken    : 1-LFF-619
 
   >> 'T401'  (2x)
       Adres       : Veurne
@@ -6898,7 +6950,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : T5
-      Kenteken    : 
+      Kenteken    : 1-LFD-406
 
   >> 'T51'  (3x)
       Adres       : Asse
@@ -6946,7 +6998,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : T6
-      Kenteken    : 
+      Kenteken    : 1-KXD-671
 
   >> 'T61'  (2x)
       Adres       : Lokeren
@@ -6986,7 +7038,7 @@
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : T7
-      Kenteken    : 
+      Kenteken    : 1-KXF-936
 
   >> 'T731'  (2x)
       Adres       : Beerse
@@ -7058,7 +7110,7 @@
       Roepnummer  : T876
       Kenteken    : 
 
-  >> 'T9'  (2x)
+  >> 'T9'  (3x)
       Adres       : Scherpenheuvel-Zichem
       Hulpdienst  : Brandweer
       Roepnummer  : T9
@@ -7067,6 +7119,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T9
       Kenteken    : 1-XLB-075
+      Adres       : Sambreville
+      Hulpdienst  : Brandweer
+      Roepnummer  : T9
+      Kenteken    : 1-WDC-317
 
   >> 'TC11'  (2x)
       Adres       : Héliport
@@ -7077,6 +7133,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : TC11
       Kenteken    : 1-NXB-581
+
+  >> 'TG401'  (2x)
+      Adres       : Theux
+      Hulpdienst  : Brandweer
+      Roepnummer  : TG401
+      Kenteken    : 1-LSN-948
+      Adres       : Welkenraedt
+      Hulpdienst  : Brandweer
+      Roepnummer  : TG401
+      Kenteken    : 
 
   >> 'TIELT'  (2x)
       Adres       : Tielt
@@ -7440,6 +7506,16 @@
       Roepnummer  : V409
       Kenteken    : 1-KGF-400
 
+  >> 'V412'  (2x)
+      Adres       : Theux
+      Hulpdienst  : Brandweer
+      Roepnummer  : V412
+      Kenteken    : 2-CHG-793
+      Adres       : Saint-Hubert
+      Hulpdienst  : Brandweer
+      Roepnummer  : V412
+      Kenteken    : 
+
   >> 'V421'  (2x)
       Adres       : Herve
       Hulpdienst  : Brandweer
@@ -7489,6 +7565,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : VC3
       Kenteken    : 
+
+  >> 'VC4'  (2x)
+      Adres       : Leuze-en-Hainaut
+      Hulpdienst  : Brandweer
+      Roepnummer  : VC4
+      Kenteken    : 1-KJR-648
+      Adres       : Sambreville
+      Hulpdienst  : Brandweer
+      Roepnummer  : VC4
+      Kenteken    : 2-FTS-316
 
   >> 'VC404'  (2x)
       Adres       : Herve
