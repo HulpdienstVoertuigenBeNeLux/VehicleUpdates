@@ -5,10 +5,10 @@
 ----------------------------------------------------------------------------------------
   Ambulance
 ----------------------------------------------------------------------------------------
-  HulpdienstvoertuigenBenelux : 1680
-  RDW inrichting dataset      : 1384
-  Missing in RDW              : 638
-  Extra in RDW                : 342
+  HulpdienstvoertuigenBenelux : 1678
+  RDW inrichting dataset      : 1387
+  Missing in RDW              : 636
+  Extra in RDW                : 345
 
   Kentekens in HulpdienstvoertuigenBenelux maar niet in RDW:
   - 17BNL2
@@ -251,7 +251,6 @@
   - K380PS
   - K381PS
   - K382PS
-  - K385VR
   - K577LS
   - K741JJ
   - K742JJ
@@ -617,7 +616,6 @@
   - X719ZG
   - X719ZH
   - X817NB
-  - X822LT
   - XD088F
   - XD866K
   - XD986J
@@ -763,8 +761,10 @@
   - J331DF
   - J332DF
   - J356HR
+  - J358HR
   - J360HR
   - J361HR
+  - J362HR
   - J365HR
   - J367HR
   - J368HR
@@ -795,6 +795,7 @@
   - JZL06K
   - K169RX
   - K170RX
+  - K252FK
   - K299VT
   - K318PZ
   - K489DD
@@ -809,7 +810,6 @@
   - KD919R
   - KLP34D
   - KR924P
-  - KRD89D
   - KRD90D
   - KRN01H
   - KRN76G
@@ -857,7 +857,6 @@
   - NGF95B
   - NGR81P
   - NHJ48T
-  - NHJ81S
   - NHJ82S
   - NHJ83S
   - NHJ85S
@@ -868,10 +867,12 @@
   - NJ932B
   - NJB17D
   - NJB76R
+  - NJH81F
   - NJJ75T
   - NJX30T
   - NJX36T
   - NKD22F
+  - NKG12G
   - NP152R
   - NV602R
   - NX502L
