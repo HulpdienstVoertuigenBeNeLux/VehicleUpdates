@@ -253,6 +253,62 @@
         "Regio": "Luxemburg Zone - Luxemburg",
         "Description": "RB223  toegevoegd aan Libramont",
         "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "EC12 LW toegevoegd aan Binche",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "LGx29 DAT toegevoegd aan Binche",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "EC16 LW toegevoegd aan Quiévrain",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hemeco",
+        "Description": "VS343 MFT toegevoegd aan Huy",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hemeco",
+        "Description": "V333 PM toegevoegd aan Huy",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hemeco",
+        "Description": "V334 PM toegevoegd aan Huy",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hemeco",
+        "Description": "Jet-Ski RBA toegevoegd aan Huy",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "KSS1122 ZZC toegevoegd aan Libramont",
+        "Time": "22-12-2026 16:03:06"
       }
     ],
     "removed": [
@@ -332,6 +388,13 @@
         "Regio": "Luxemburg Zone - Luxemburg",
         "Description": "P112 HZA verwijderd van Saint-Hubert",
         "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "EC18 LW verwijderd van Binche",
+        "Time": "22-12-2026 16:03:06"
       }
     ],
     "changed": [
@@ -684,6 +747,97 @@
         "Regio": "Henegouwen Zone - Wallonie Picarde",
         "Description": "'PB7' omgenummerd naar 'PB07'",
         "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "R19: Adres van 'Genk' naar 'Mouscron' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "R19: Afkorting van 'OR' naar 'BMA' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "R19: TypeVoertuig van 'Oppervlakte reddingsteam voertuig' naar 'Bijzondere Materialen Aanhanger' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "R19: Kenteken van '2-JDP-228' naar '' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Oost",
+        "Description": "R19: Bijzonderheden van '' naar 'Stroom aanhanger' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": ": Kenteken van '' naar 'GEEN' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "EL12: Afkorting van 'LW 24' naar 'LW' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "EL12: Bijzonderheden van '' naar 'Lengte: 30 meter.' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "LG47: Kenteken van '' naar '2-FWK-857' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "LG52: Kenteken van '' naar '2-GFH-839' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": ": Kenteken van '' naar 'GEEN' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "SAINT-GHISLAIN: Kenteken van '1-TKD-367' naar '2-HCX-384' aangepast",
+        "Time": "22-12-2026 16:03:06"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luik Zone - Hemeco",
+        "Description": "AMPSIN: Kenteken van '' naar '1-NRN-407' aangepast",
+        "Time": "22-12-2026 16:03:06"
       }
     ]
   },

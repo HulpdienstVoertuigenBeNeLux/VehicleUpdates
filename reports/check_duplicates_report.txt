@@ -146,10 +146,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,760  (of 11,166 total)
+  Records checked : 7,765  (of 11,171 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  561 value(s) affected
+  Duplicate Roepnummer  --  560 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (4x)
@@ -2078,7 +2078,7 @@
       Adres       : Quiévrain
       Hulpdienst  : Brandweer
       Roepnummer  : C1
-      Kenteken    : 1-JNP-080
+      Kenteken    : 
       Adres       : Soignies
       Hulpdienst  : Brandweer
       Roepnummer  : C1
@@ -5598,7 +5598,7 @@
       Roepnummer  : R15
       Kenteken    : 
 
-  >> 'R19'  (2x)
+  >> 'R19'  (3x)
       Adres       : Genk
       Hulpdienst  : Brandweer
       Roepnummer  : R19
@@ -5607,6 +5607,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : R19
       Kenteken    : 2-JDP-228
+      Adres       : Mouscron
+      Hulpdienst  : Brandweer
+      Roepnummer  : R19
+      Kenteken    : 
 
   >> 'R2'  (4x)
       Adres       : Lier
@@ -7521,16 +7525,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : VC?
       Kenteken    : 1-KAD-308
-
-  >> 'VCx23'  (2x)
-      Adres       : Binche
-      Hulpdienst  : Brandweer
-      Roepnummer  : VCx23
-      Kenteken    : 1-JUB-476
-      Adres       : La Louvière
-      Hulpdienst  : Brandweer
-      Roepnummer  : VCx23
-      Kenteken    : 1-JUB-774
 
   >> 'VEURNE'  (2x)
       Adres       : Veurne
