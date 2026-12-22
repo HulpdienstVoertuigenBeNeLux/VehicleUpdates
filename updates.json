@@ -197,6 +197,62 @@
         "Regio": "Northern Rescue Zone",
         "Description": " DB toegevoegd aan Bettendorf",
         "Time": "22-12-2026 14:03:51"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": "S428 PM toegevoegd aan Koksijde",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": " PM toegevoegd aan Koksijde",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": " BMA toegevoegd aan Koksijde",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": " RBA toegevoegd aan Zuid-IJzer",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "APX93 HZA toegevoegd aan Quiévrain",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "DF13 CCFM toegevoegd aan Vresse-sur-Semois",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "CX603 TW toegevoegd aan Burg-Reuland",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "RB223  toegevoegd aan Libramont",
+        "Time": "22-12-2026 15:04:47"
       }
     ],
     "removed": [
@@ -269,6 +325,13 @@
         "Regio": "Northern Rescue Zone",
         "Description": " DB verwijderd van Bettendorf",
         "Time": "22-12-2026 14:03:51"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "P112 HZA verwijderd van Saint-Hubert",
+        "Time": "22-12-2026 15:04:47"
       }
     ],
     "changed": [
@@ -558,6 +621,69 @@
         "Regio": "Luik Zone - Hemeco",
         "Description": "'PV326' omgenummerd naar 'VP326'",
         "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "P4: Adres van 'Quiévrain' naar 'VUB' aangepast",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": ": Afkorting van 'RBA' naar 'LBA' aangepast",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": ": TypeVoertuig van 'Reddings Boot Aanhanger' naar 'Laadbak Aanhanger' aangepast",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": ": Kenteken van '' naar 'GEEN' aangepast",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "P412: Adres van 'Verviers' naar 'Saint-Hubert' aangepast",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "P412: Kenteken van '' naar '1-GYX-415' aangepast",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "BLATON 1: Kenteken van '' naar '1-YWF-696' aangepast",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "BLATON 2: Kenteken van '' naar '1-UFT-478' aangepast",
+        "Time": "22-12-2026 15:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Wallonie Picarde",
+        "Description": "'PB7' omgenummerd naar 'PB07'",
+        "Time": "22-12-2026 15:04:47"
       }
     ]
   },

@@ -146,10 +146,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,753  (of 11,159 total)
+  Records checked : 7,760  (of 11,166 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  559 value(s) affected
+  Duplicate Roepnummer  --  561 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (4x)
@@ -2078,7 +2078,7 @@
       Adres       : Quiévrain
       Hulpdienst  : Brandweer
       Roepnummer  : C1
-      Kenteken    : 
+      Kenteken    : 1-JNP-080
       Adres       : Soignies
       Hulpdienst  : Brandweer
       Roepnummer  : C1
@@ -5266,16 +5266,12 @@
       Roepnummer  : P37
       Kenteken    : XZU-017
 
-  >> 'P4'  (3x)
+  >> 'P4'  (2x)
       Adres       : Asse
       Hulpdienst  : Brandweer
       Roepnummer  : P4
       Kenteken    : 1-JRP-595
       Adres       : VUB
-      Hulpdienst  : Brandweer
-      Roepnummer  : P4
-      Kenteken    : 
-      Adres       : Quiévrain
       Hulpdienst  : Brandweer
       Roepnummer  : P4
       Kenteken    : 
@@ -5299,6 +5295,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : P41
       Kenteken    : 1-CYG-178
+
+  >> 'P412'  (2x)
+      Adres       : Verviers
+      Hulpdienst  : Brandweer
+      Roepnummer  : P412
+      Kenteken    : 
+      Adres       : Saint-Hubert
+      Hulpdienst  : Brandweer
+      Roepnummer  : P412
+      Kenteken    : 1-GYX-415
 
   >> 'P42'  (4x)
       Adres       : Héliport
@@ -6727,6 +6733,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T26
       Kenteken    : 1-JXH-990
+
+  >> 'T29'  (2x)
+      Adres       : Tournai
+      Hulpdienst  : Brandweer
+      Roepnummer  : T29
+      Kenteken    : 2-CRA-537
+      Adres       : Andenne
+      Hulpdienst  : Brandweer
+      Roepnummer  : T29
+      Kenteken    : 1-PCB-511
 
   >> 'T3'  (4x)
       Adres       : Mouscron
