@@ -8,7 +8,7 @@
   Region: NL
 ================================================================================
 
-  Records checked : 11,239  (of 16,211 total)
+  Records checked : 11,241  (of 16,212 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  10 value(s) affected
@@ -146,10 +146,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,780  (of 11,189 total)
+  Records checked : 7,776  (of 11,185 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  564 value(s) affected
+  Duplicate Roepnummer  --  562 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (5x)
@@ -174,11 +174,7 @@
       Roepnummer  : 1
       Kenteken    : GEEN
 
-  >> '10'  (3x)
-      Adres       : Oostmalle
-      Hulpdienst  : Brandweer
-      Roepnummer  : 10
-      Kenteken    : 
+  >> '10'  (2x)
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 10
@@ -188,11 +184,7 @@
       Roepnummer  : 10
       Kenteken    : 1-VLM-204
 
-  >> '2'  (5x)
-      Adres       : Oostmalle
-      Hulpdienst  : Brandweer
-      Roepnummer  : 2
-      Kenteken    : 
+  >> '2'  (4x)
       Adres       : St-Antonius
       Hulpdienst  : Brandweer
       Roepnummer  : 2
@@ -400,11 +392,7 @@
       Roepnummer  : 604000
       Kenteken    : 
 
-  >> '7'  (4x)
-      Adres       : Oostmalle
-      Hulpdienst  : Brandweer
-      Roepnummer  : 7
-      Kenteken    : 
+  >> '7'  (3x)
       Adres       : St-Antonius
       Hulpdienst  : Brandweer
       Roepnummer  : 7
@@ -2338,7 +2326,7 @@
       Adres       : Opwijk
       Hulpdienst  : Brandweer
       Roepnummer  : C2
-      Kenteken    : 
+      Kenteken    : 1-KCV-237
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : C2
@@ -2408,11 +2396,15 @@
       Roepnummer  : C21
       Kenteken    : 1-NXB-933
 
-  >> 'C22'  (2x)
+  >> 'C22'  (3x)
       Adres       : Leopoldsburg
       Hulpdienst  : Brandweer
       Roepnummer  : C22
       Kenteken    : 2-HDL-987
+      Adres       : Opwijk
+      Hulpdienst  : Brandweer
+      Roepnummer  : C22
+      Kenteken    : 1-KDZ-945
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : C22
@@ -3944,16 +3936,6 @@
       Roepnummer  : L15
       Kenteken    : 2-DWZ-900
 
-  >> 'L16'  (2x)
-      Adres       : Hasselt
-      Hulpdienst  : Brandweer
-      Roepnummer  : L16
-      Kenteken    : 1-BYZ-928
-      Adres       : Asse
-      Hulpdienst  : Brandweer
-      Roepnummer  : L16
-      Kenteken    : 1-JRP-581
-
   >> 'L17'  (2x)
       Adres       : Hasselt
       Hulpdienst  : Brandweer
@@ -4034,16 +4016,6 @@
       Adres       : Saint-Hubert
       Hulpdienst  : Brandweer
       Roepnummer  : L212
-      Kenteken    : 
-
-  >> 'L22'  (2x)
-      Adres       : Borgloon
-      Hulpdienst  : Brandweer
-      Roepnummer  : L22
-      Kenteken    : 1-VGS-583
-      Adres       : Opwijk
-      Hulpdienst  : Brandweer
-      Roepnummer  : L22
       Kenteken    : 
 
   >> 'L23'  (2x)
@@ -4520,7 +4492,7 @@
       Roepnummer  : M24
       Kenteken    : 
 
-  >> 'M28'  (2x)
+  >> 'M28'  (3x)
       Adres       : Scherpenheuvel-Zichem
       Hulpdienst  : Brandweer
       Roepnummer  : M28
@@ -4529,6 +4501,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : M28
       Kenteken    : 2-AGA-543
+      Adres       : Opwijk
+      Hulpdienst  : Brandweer
+      Roepnummer  : M28
+      Kenteken    : 1-JRP-642
 
   >> 'M29'  (2x)
       Adres       : Bilzen-Hoeselt
@@ -4934,7 +4910,7 @@
       Adres       : Opwijk
       Hulpdienst  : Brandweer
       Roepnummer  : P15
-      Kenteken    : 
+      Kenteken    : 1-JRE-494
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : P15
@@ -5218,15 +5194,11 @@
       Roepnummer  : P32
       Kenteken    : 1-AZN-515
 
-  >> 'P33'  (3x)
+  >> 'P33'  (2x)
       Adres       : Lennik
       Hulpdienst  : Brandweer
       Roepnummer  : P33
       Kenteken    : 2-JTM-699
-      Adres       : Opwijk
-      Hulpdienst  : Brandweer
-      Roepnummer  : P33
-      Kenteken    : 
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : P33
@@ -6274,11 +6246,7 @@
       Roepnummer  : S59
       Kenteken    : 1-XAR-727
 
-  >> 'S6'  (3x)
-      Adres       : Opwijk
-      Hulpdienst  : Brandweer
-      Roepnummer  : S6
-      Kenteken    : 
+  >> 'S6'  (2x)
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : S6
@@ -6446,7 +6414,7 @@
       Roepnummer  : T04
       Kenteken    : 1-JRF-523
 
-  >> 'T06'  (2x)
+  >> 'T06'  (3x)
       Adres       : Herk-de-Stad
       Hulpdienst  : Brandweer
       Roepnummer  : T06
@@ -6455,6 +6423,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T06
       Kenteken    : 
+      Adres       : Opwijk
+      Hulpdienst  : Brandweer
+      Roepnummer  : T06
+      Kenteken    : 1-JRE-464
 
   >> 'T07'  (2x)
       Adres       : Borgloon
@@ -6980,11 +6952,7 @@
       Roepnummer  : T551
       Kenteken    : 1-JRY-107
 
-  >> 'T6'  (3x)
-      Adres       : Opwijk
-      Hulpdienst  : Brandweer
-      Roepnummer  : T6
-      Kenteken    : 
+  >> 'T6'  (2x)
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : T6
@@ -7302,7 +7270,7 @@
       Adres       : Oostkamp
       Hulpdienst  : Brandweer
       Roepnummer  : V108
-      Kenteken    : 
+      Kenteken    : 1-KAU-831
       Adres       : Waremme
       Hulpdienst  : Brandweer
       Roepnummer  : V108

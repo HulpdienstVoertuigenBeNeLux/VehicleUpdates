@@ -1,5 +1,399 @@
 [
   {
+    "date": "2026-12-23",
+    "added": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "19 - Zeeland (VRZ)",
+        "Description": "GEEN AS toegevoegd aan Arnemuiden",
+        "Time": "23-12-2026 00:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "19 - Zeeland (VRZ)",
+        "Description": "GEEN PMT toegevoegd aan Arnemuiden",
+        "Time": "23-12-2026 00:04:42"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "OO-TW TW toegevoegd aan Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "OO-EV ELV toegevoegd aan Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "OO-MW HV toegevoegd aan Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "OO-DW-1 DB toegevoegd aan Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "OO-DW-2 DA toegevoegd aan Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "OO-CW CO toegevoegd aan Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "OO-BW-2 CCFM toegevoegd aan Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "OO-HA HA-KR toegevoegd aan Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L07 LW 30 toegevoegd aan Opwijk",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M36 PM toegevoegd aan Opwijk",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "S06 SIG toegevoegd aan Opwijk",
+        "Time": "23-12-2026 00:05:09"
+      }
+    ],
+    "removed": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "13 HV verwijderd van Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "12 DB verwijderd van Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "15 HA-KR verwijderd van Oostmalle",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L7 LW 30 verwijderd van Opwijk",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M16 HV verwijderd van Opwijk",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M4 HV verwijderd van Opwijk",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M27 (DB) ON verwijderd van Opwijk",
+        "Time": "23-12-2026 00:05:09"
+      }
+    ],
+    "changed": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "6 - Noord- en Oost-Gelderland (VNOG)",
+        "Description": "06-1642: Kenteken van 'BX-HS-03' naar 'BD-202-K' aangepast",
+        "Time": "23-12-2026 00:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "19 - Zeeland (VRZ)",
+        "Description": "19-4330: Kenteken van 'BZ-XN-93' naar 'BF-230-D' aangepast",
+        "Time": "23-12-2026 00:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "19 - Zeeland (VRZ)",
+        "Description": "19-4431: Kenteken van 'BX-VH-81' naar 'BF-986-D' aangepast",
+        "Time": "23-12-2026 00:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Kustwacht",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN: Adres van 'Rotterdam' naar 'Rozenburg' aangepast",
+        "Time": "23-12-2026 00:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Kustwacht",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "RR 837: Adres van 'Rotterdam' naar 'Rozenburg' aangepast",
+        "Time": "23-12-2026 00:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "6 - Noord- en Oost-Gelderland (VNOG)",
+        "Description": "06-7344: Adres van 'Doetinchem' naar 'Nunspeet' aangepast",
+        "Time": "23-12-2026 00:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "6 - Noord- en Oost-Gelderland (VNOG)",
+        "Description": "'06-7344' omgenummerd naar '06-1642'",
+        "Time": "23-12-2026 00:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "6 - Noord- en Oost-Gelderland (VNOG)",
+        "Description": "06-7344: Bijzonderheden van 'Reservevoertuig. Bezetting: 7 personen.' naar 'Bezetting: 8 personen.' aangepast",
+        "Time": "23-12-2026 00:04:42"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L22: Adres van 'Opwijk' naar 'Borgloon' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L22: Afkorting van 'LW 32' naar 'PM' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L22: TypeVoertuig van 'Ladderwagen' naar 'Personeel / Materiaal Voertuig' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L22: Kenteken van '' naar '1-VGS-583' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L16: Adres van 'Asse' naar 'Hasselt' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L16: Afkorting van 'ELV' naar 'LO' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L16: TypeVoertuig van 'Elevator' naar 'Logistiek voertuig' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L16: Kenteken van '1-JRP-581' naar '1-BYZ-928' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "L16: Bijzonderheden van 'Lengte: 30 meter.' naar '' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "T06: Adres van 'Sint-Truiden' naar 'Opwijk' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "T06: Kenteken van '' naar '1-JRE-464' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M28: Adres van 'Dilbeek' naar 'Opwijk' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M28: Kenteken van '2-AGA-543' naar '1-JRP-642' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "I30: Kenteken van '' naar '1-TAW-442' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "AW32: Kenteken van '' naar 'QBC-684' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "E106: Afkorting van 'LW 30' naar 'LW' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "E106: Bijzonderheden van '' naar 'Lengte: 30 meter.' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "L127: Kenteken van '' naar '1-JNC-438' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "L124: Kenteken van '' naar '1-JNC-447' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "T158: Kenteken van '' naar '1-BYZ-609' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "M119: Afkorting van 'HV' naar 'SH' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "M119: TypeVoertuig van 'Hulpverleningsvoertuig' naar 'Snelle Hulpwagen' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "M119: Kenteken van '1-XCZ-925' naar '1-XCZ-927' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "L129: Kenteken van '' naar '1-JNP-351' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "OOSTMALLE / ZW WESTMALLE: Kenteken van '' naar '1-YNA-539' aangepast",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "'' omgenummerd naar 'OO-KW'",
+        "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "'OO-BW' omgenummerd naar 'OO-BW-1'",
+        "Time": "23-12-2026 00:05:09"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "added": [
       {
@@ -17965,92 +18359,6 @@
         "Regio": "5 - Twente (VRT)",
         "Description": "05-5261: Kenteken van '39-BBB-6' naar 'BF-362-D' aangepast",
         "Time": "22-11-2026 21:02:30"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "added": [
-      {
-        "Land": "NL",
-        "Hulpdienst": "KNRM",
-        "Regio": "10 - Noord-Holland-Noord (VRNHN)",
-        "Description": "GEEN RMV toegevoegd aan IJmuiden",
-        "Time": "21-11-2026 11:03:39"
-      },
-      {
-        "Land": "NL",
-        "Hulpdienst": "Brandweer",
-        "Regio": "14 - Gooi en Vechtstreek (VRGV)",
-        "Description": "14-2313 VK toegevoegd aan Laren",
-        "Time": "21-11-2026 23:02:38"
-      }
-    ],
-    "removed": [
-      {
-        "Land": "BE",
-        "Hulpdienst": "Bergingsbedrijf",
-        "Regio": "Vlaams-Brabant Zone - Oost",
-        "Description": " IM Berger verwijderd van Leuvense Sleepdienst, Brusselsesteenweg 26 3020 Herent",
-        "Time": "21-11-2026 01:02:53"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Bergingsbedrijf",
-        "Regio": "Namen Zone - Val de Sambre",
-        "Description": "haussée de Nivelles, 130 5140 Sombreffe  verwijderd van Garage Dépannage JJ Gadisseur (hors arrondissement), haussée de Nivelles, 130 5140 Sombreffe",
-        "Time": "21-11-2026 01:02:53"
-      }
-    ],
-    "changed": [
-      {
-        "Land": "BE",
-        "Hulpdienst": "Ambulance",
-        "Regio": "Luik Zone - IILE-SRI",
-        "Description": "ANS: Kenteken van '' naar '1-UQM-983' aangepast",
-        "Time": "21-11-2026 00:02:58"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Ambulance",
-        "Regio": "Luik Zone - IILE-SRI",
-        "Description": ": Adres van '' naar 'Ans' aangepast",
-        "Time": "21-11-2026 00:02:58"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Ambulance",
-        "Regio": "Luik Zone - IILE-SRI",
-        "Description": "'' omgenummerd naar 'ANS'",
-        "Time": "21-11-2026 00:02:58"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Ambulance",
-        "Regio": "Luik Zone - IILE-SRI",
-        "Description": ": Afkorting van '' naar 'ZW' aangepast",
-        "Time": "21-11-2026 00:02:58"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Ambulance",
-        "Regio": "Luik Zone - IILE-SRI",
-        "Description": ": TypeVoertuig van '' naar 'Ziekenwagen' aangepast",
-        "Time": "21-11-2026 00:02:58"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Ambulance",
-        "Regio": "Luik Zone - IILE-SRI",
-        "Description": ": Bijzonderheden van '' naar '(Team: AGANS_01A)' aangepast",
-        "Time": "21-11-2026 00:02:58"
-      },
-      {
-        "Land": "BE",
-        "Hulpdienst": "Ambulance",
-        "Regio": "Limburg Zone - Noord",
-        "Description": "LOMMEL 1: Kenteken van '' naar '1-TGK-484' aangepast",
-        "Time": "21-11-2026 22:02:43"
       }
     ]
   }

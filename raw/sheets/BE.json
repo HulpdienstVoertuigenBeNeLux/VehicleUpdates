@@ -8927,10 +8927,10 @@
     ],
     [
       "Oostmalle",
-      "10",
+      "OO-TW",
       "TW",
       "Tankwagen",
-      "",
+      "1-RSR-640",
       "",
       "",
       "Brandweer",
@@ -8942,11 +8942,11 @@
     ],
     [
       "Oostmalle",
-      "7",
-      "HW 27",
-      "Hoogwerker",
-      "",
-      "",
+      "OO-EV",
+      "ELV",
+      "Elevator",
+      "1-LHY-063",
+      "Lengte: 27 meter.",
       "",
       "Brandweer",
       "Antwerpen Zone - Rand",
@@ -8957,10 +8957,10 @@
     ],
     [
       "Oostmalle",
-      "13",
+      "OO-MW",
       "HV",
       "Hulpverleningsvoertuig",
-      "",
+      "1-LHY-862",
       "",
       "",
       "Brandweer",
@@ -8972,7 +8972,7 @@
     ],
     [
       "Oostmalle",
-      "",
+      "OO-KW",
       "PM",
       "Personeel / Materiaal Voertuig",
       "2-BNC-521",
@@ -8987,10 +8987,10 @@
     ],
     [
       "Oostmalle",
-      "2",
-      "CO",
-      "Commandowagen",
-      "",
+      "OO-DW-1",
+      "DB",
+      "Dienstbus",
+      "1-NHE-073",
       "",
       "",
       "Brandweer",
@@ -9002,10 +9002,10 @@
     ],
     [
       "Oostmalle",
-      "",
-      "CO",
-      "Commandowagen",
-      "",
+      "OO-DW-2",
+      "DA",
+      "Dienstauto",
+      "1-CYL-531",
       "",
       "",
       "Brandweer",
@@ -9017,7 +9017,22 @@
     ],
     [
       "Oostmalle",
-      "OO-BW",
+      "OO-CW",
+      "CO",
+      "Commandowagen",
+      "1-VUK-326",
+      "",
+      "",
+      "Brandweer",
+      "Antwerpen Zone - Rand",
+      "",
+      "",
+      "",
+      "VEH-008-POST-037"
+    ],
+    [
+      "Oostmalle",
+      "OO-BW-1",
       "CCFM",
       "Bosbrand Autopomp Terreinvaardig",
       "1-LHY-138",
@@ -9028,29 +9043,14 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/OO-BW-1-LHY-138-1795699312469.webp",
       "",
-      "VEH-008-POST-037"
-    ],
-    [
-      "Oostmalle",
-      "12",
-      "DB",
-      "Dienstbus",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Antwerpen Zone - Rand",
-      "",
-      "",
-      "",
       "VEH-009-POST-037"
     ],
     [
       "Oostmalle",
-      "15",
-      "HA-KR",
-      "Haakarmvoertuig (Met kraan)",
-      "",
+      "OO-BW-2",
+      "CCFM",
+      "Bosbrand Autopomp Terreinvaardig",
+      "1-TSF458",
       "",
       "",
       "Brandweer",
@@ -9059,6 +9059,21 @@
       "",
       "",
       "VEH-010-POST-037"
+    ],
+    [
+      "Oostmalle",
+      "OO-HA",
+      "HA-KR",
+      "Haakarmvoertuig (Met kraan)",
+      "1-LHX-397",
+      "",
+      "",
+      "Brandweer",
+      "Antwerpen Zone - Rand",
+      "",
+      "",
+      "",
+      "VEH-011-POST-037"
     ],
     [
       "Oostmalle",
@@ -9073,7 +9088,7 @@
       "",
       "",
       "",
-      "VEH-011-POST-037"
+      "VEH-012-POST-037"
     ],
     [
       "Oostmalle",
@@ -9088,7 +9103,7 @@
       "",
       "",
       "",
-      "VEH-012-POST-037"
+      "VEH-013-POST-037"
     ],
     [
       "Oostmalle",
@@ -9103,7 +9118,7 @@
       "",
       "",
       "",
-      "VEH-013-POST-037"
+      "VEH-014-POST-037"
     ],
     [
       "Oostmalle",
@@ -9118,7 +9133,7 @@
       "",
       "",
       "",
-      "VEH-014-POST-037"
+      "VEH-015-POST-037"
     ],
     [
       "Oostmalle",
@@ -9133,7 +9148,7 @@
       "",
       "",
       "",
-      "VEH-015-POST-037"
+      "VEH-016-POST-037"
     ],
     [
       "Ranst - Sintelweg 27",
@@ -25307,21 +25322,6 @@
     ],
     [
       "Asse",
-      "L16",
-      "ELV",
-      "Elevator",
-      "1-JRP-581",
-      "Lengte: 30 meter.",
-      "",
-      "Brandweer",
-      "Vlaams-Brabant Zone - West",
-      "",
-      "",
-      "",
-      "VEH-006-POST-101"
-    ],
-    [
-      "Asse",
       "M3",
       "HV",
       "Hulpverleningsvoertuig",
@@ -25333,7 +25333,7 @@
       "",
       "",
       "",
-      "VEH-007-POST-101"
+      "VEH-006-POST-101"
     ],
     [
       "Asse",
@@ -25348,7 +25348,7 @@
       "",
       "",
       "",
-      "VEH-008-POST-101"
+      "VEH-007-POST-101"
     ],
     [
       "Asse",
@@ -25363,7 +25363,7 @@
       "",
       "",
       "",
-      "VEH-009-POST-101"
+      "VEH-008-POST-101"
     ],
     [
       "Asse",
@@ -25378,7 +25378,7 @@
       "",
       "",
       "",
-      "VEH-010-POST-101"
+      "VEH-009-POST-101"
     ],
     [
       "Asse",
@@ -25393,7 +25393,7 @@
       "",
       "",
       "",
-      "VEH-011-POST-101"
+      "VEH-010-POST-101"
     ],
     [
       "Asse",
@@ -25408,7 +25408,7 @@
       "",
       "",
       "",
-      "VEH-012-POST-101"
+      "VEH-011-POST-101"
     ],
     [
       "Asse",
@@ -25423,7 +25423,7 @@
       "",
       "",
       "",
-      "VEH-013-POST-101"
+      "VEH-012-POST-101"
     ],
     [
       "Asse",
@@ -25438,7 +25438,7 @@
       "",
       "",
       "",
-      "VEH-014-POST-101"
+      "VEH-013-POST-101"
     ],
     [
       "Asse",
@@ -25453,7 +25453,7 @@
       "",
       "",
       "",
-      "VEH-015-POST-101"
+      "VEH-014-POST-101"
     ],
     [
       "Asse",
@@ -25468,7 +25468,7 @@
       "",
       "",
       "",
-      "VEH-016-POST-101"
+      "VEH-015-POST-101"
     ],
     [
       "Asse",
@@ -25483,7 +25483,7 @@
       "",
       "",
       "",
-      "VEH-017-POST-101"
+      "VEH-016-POST-101"
     ],
     [
       "Asse",
@@ -25498,7 +25498,7 @@
       "",
       "",
       "",
-      "VEH-018-POST-101"
+      "VEH-017-POST-101"
     ],
     [
       "Dilbeek - De Heetveldelaan 8",
@@ -26792,10 +26792,10 @@
     ],
     [
       "Opwijk",
-      "P33",
-      "LA",
-      "Lichte Autopomp",
-      "",
+      "P15",
+      "HZA",
+      "Halfzware Autopomp",
+      "1-JRE-494",
       "",
       "",
       "Brandweer",
@@ -26807,10 +26807,10 @@
     ],
     [
       "Opwijk",
-      "P15",
-      "HZA",
-      "Halfzware Autopomp",
-      "",
+      "T06",
+      "TW",
+      "Tankwagen",
+      "1-JRE-464",
       "",
       "",
       "Brandweer",
@@ -26822,11 +26822,11 @@
     ],
     [
       "Opwijk",
-      "T6",
-      "TW",
-      "Tankwagen",
-      "",
-      "",
+      "L07",
+      "LW 30",
+      "Ladderwagen",
+      "1-JRP-581",
+      "Lengte: 30 meter.",
       "",
       "Brandweer",
       "Vlaams-Brabant Zone - West",
@@ -26837,10 +26837,10 @@
     ],
     [
       "Opwijk",
-      "L22",
-      "LW 32",
-      "Ladderwagen",
-      "",
+      "M28",
+      "SH",
+      "Snelle Hulpwagen",
+      "1-JRP-642",
       "",
       "",
       "Brandweer",
@@ -26849,51 +26849,6 @@
       "",
       "",
       "VEH-004-POST-106"
-    ],
-    [
-      "Opwijk",
-      "L7",
-      "LW 30",
-      "Ladderwagen",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Vlaams-Brabant Zone - West",
-      "",
-      "",
-      "",
-      "VEH-005-POST-106"
-    ],
-    [
-      "Opwijk",
-      "M16",
-      "HV",
-      "Hulpverleningsvoertuig",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Vlaams-Brabant Zone - West",
-      "",
-      "",
-      "",
-      "VEH-006-POST-106"
-    ],
-    [
-      "Opwijk",
-      "M4",
-      "HV",
-      "Hulpverleningsvoertuig",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Vlaams-Brabant Zone - West",
-      "",
-      "",
-      "",
-      "VEH-007-POST-106"
     ],
     [
       "Opwijk",
@@ -26908,7 +26863,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/I24-2-DTX-060-1795704977165.webp",
       "",
-      "VEH-008-POST-106"
+      "VEH-005-POST-106"
     ],
     [
       "Opwijk",
@@ -26923,14 +26878,59 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/I31-1-VEN-201-1794689824770.webp",
       "",
-      "VEH-009-POST-106"
+      "VEH-006-POST-106"
     ],
     [
       "Opwijk",
       "I30",
       "PM",
       "Personeel / Materiaal Voertuig",
+      "1-TAW-442",
       "",
+      "",
+      "Brandweer",
+      "Vlaams-Brabant Zone - West",
+      "",
+      "",
+      "",
+      "VEH-007-POST-106"
+    ],
+    [
+      "Opwijk",
+      "M36",
+      "PM",
+      "Personeel / Materiaal Voertuig",
+      "1-XWR-738",
+      "",
+      "",
+      "Brandweer",
+      "Vlaams-Brabant Zone - West",
+      "",
+      "",
+      "",
+      "VEH-008-POST-106"
+    ],
+    [
+      "Opwijk",
+      "S06",
+      "SIG",
+      "Signalisatievoertuig",
+      "1-KCV-228",
+      "",
+      "",
+      "Brandweer",
+      "Vlaams-Brabant Zone - West",
+      "",
+      "",
+      "",
+      "VEH-009-POST-106"
+    ],
+    [
+      "Opwijk",
+      "C2",
+      "CO",
+      "Commandowagen",
+      "1-KCV-237",
       "",
       "",
       "Brandweer",
@@ -26942,10 +26942,10 @@
     ],
     [
       "Opwijk",
-      "M27",
-      "(DB) ON",
-      "Dienstbus Ondersteuning",
-      "",
+      "C22",
+      "CP-OPS",
+      "Commandowagen",
+      "1-KDZ-945",
       "",
       "",
       "Brandweer",
@@ -26957,10 +26957,10 @@
     ],
     [
       "Opwijk",
-      "S6",
-      "SIG",
-      "Signalisatievoertuig",
-      "",
+      "AW32",
+      "LBA",
+      "Laadbak Aanhanger",
+      "QBC-684",
       "",
       "",
       "Brandweer",
@@ -26969,36 +26969,6 @@
       "",
       "",
       "VEH-012-POST-106"
-    ],
-    [
-      "Opwijk",
-      "C2",
-      "CO",
-      "Commandowagen",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Vlaams-Brabant Zone - West",
-      "",
-      "",
-      "",
-      "VEH-013-POST-106"
-    ],
-    [
-      "Opwijk",
-      "AW32",
-      "LBA",
-      "Laadbak Aanhanger",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "Vlaams-Brabant Zone - West",
-      "",
-      "",
-      "",
-      "VEH-014-POST-106"
     ],
     [
       "Opwijk",
@@ -27013,7 +26983,7 @@
       "",
       "",
       "",
-      "VEH-015-POST-106"
+      "VEH-013-POST-106"
     ],
     [
       "Tollembeek - Hernestraat 51",
@@ -48228,10 +48198,10 @@
     [
       "Oostende",
       "E106",
-      "LW 30",
+      "LW",
       "Ladderwagen",
       "1-JNN-950",
-      "",
+      "Lengte: 30 meter.",
       "",
       "Brandweer",
       "West-Vlaanderen Zone - 1",
@@ -48251,7 +48221,7 @@
       "Brandweer",
       "West-Vlaanderen Zone - 1",
       "",
-      "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/M150-1-YTW-909-1795344085702.webp",
+      "",
       "",
       "VEH-007-POST-1901"
     ],
@@ -48266,7 +48236,7 @@
       "Brandweer",
       "West-Vlaanderen Zone - 1",
       "",
-      "",
+      "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/M150-1-YTW-909-1795344085702.webp",
       "",
       "VEH-008-POST-1901"
     ],
@@ -48332,21 +48302,6 @@
     ],
     [
       "Oostende",
-      "L108",
-      "HA",
-      "Haakarmvoertuig",
-      "1-JNP-165",
-      "",
-      "",
-      "Brandweer",
-      "West-Vlaanderen Zone - 1",
-      "",
-      "",
-      "",
-      "VEH-013-POST-1901"
-    ],
-    [
-      "Oostende",
       "L122",
       "PM",
       "Personeel / Materiaal Voertuig",
@@ -48358,7 +48313,7 @@
       "",
       "",
       "",
-      "VEH-014-POST-1901"
+      "VEH-013-POST-1901"
     ],
     [
       "Oostende",
@@ -48373,7 +48328,7 @@
       "",
       "",
       "",
-      "VEH-015-POST-1901"
+      "VEH-014-POST-1901"
     ],
     [
       "Oostende",
@@ -48388,7 +48343,7 @@
       "",
       "",
       "",
-      "VEH-016-POST-1901"
+      "VEH-015-POST-1901"
     ],
     [
       "Oostende",
@@ -48403,7 +48358,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/D102-1-VQE-940-1795344084153.webp",
       "",
-      "VEH-017-POST-1901"
+      "VEH-016-POST-1901"
     ],
     [
       "Oostende",
@@ -48418,22 +48373,7 @@
       "",
       "",
       "",
-      "VEH-018-POST-1901"
-    ],
-    [
-      "Oostende",
-      "",
-      "DW",
-      "Duikerswagen",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "West-Vlaanderen Zone - 1",
-      "",
-      "",
-      "",
-      "VEH-019-POST-1901"
+      "VEH-017-POST-1901"
     ],
     [
       "Oostende",
@@ -48448,7 +48388,7 @@
       "",
       "",
       "",
-      "VEH-020-POST-1901"
+      "VEH-018-POST-1901"
     ],
     [
       "Oostende",
@@ -48463,7 +48403,7 @@
       "",
       "https://hulpdienstvoertuigenbenelux.nl/media/vehicles/images/S161-2-BHP-292-1794689827660.webp",
       "",
-      "VEH-021-POST-1901"
+      "VEH-019-POST-1901"
     ],
     [
       "Oostende",
@@ -48478,7 +48418,7 @@
       "",
       "",
       "",
-      "VEH-022-POST-1901"
+      "VEH-020-POST-1901"
     ],
     [
       "Oostende",
@@ -48493,14 +48433,44 @@
       "",
       "",
       "",
+      "VEH-021-POST-1901"
+    ],
+    [
+      "Oostende",
+      "COBRA",
+      "BM",
+      "Bijzonder Materiaal",
+      "2-CLK-642",
+      "Cobracutter",
+      "",
+      "Brandweer",
+      "West-Vlaanderen Zone - 1",
+      "",
+      "",
+      "",
+      "VEH-022-POST-1901"
+    ],
+    [
+      "Oostende",
+      "L108",
+      "HA",
+      "Haakarmvoertuig",
+      "1-JNP-165",
+      "",
+      "",
+      "Brandweer",
+      "West-Vlaanderen Zone - 1",
+      "",
+      "",
+      "",
       "VEH-023-POST-1901"
     ],
     [
       "Oostende",
-      "",
-      "CO",
-      "Commandowagen",
-      "",
+      "L127",
+      "HA-KR",
+      "Haakarmvoertuig (Met kraan)",
+      "1-JNC-438",
       "",
       "",
       "Brandweer",
@@ -48512,10 +48482,10 @@
     ],
     [
       "Oostende",
-      "L127",
-      "HA-KR",
-      "Haakarmvoertuig (Met kraan)",
-      "",
+      "L124",
+      "HA",
+      "Haakarmvoertuig",
+      "1-JNC-447",
       "",
       "",
       "Brandweer",
@@ -48524,21 +48494,6 @@
       "",
       "",
       "VEH-025-POST-1901"
-    ],
-    [
-      "Oostende",
-      "L124",
-      "HA",
-      "Haakarmvoertuig",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "West-Vlaanderen Zone - 1",
-      "",
-      "",
-      "",
-      "VEH-026-POST-1901"
     ],
     [
       "Oostende",
@@ -48553,7 +48508,7 @@
       "",
       "",
       "",
-      "VEH-027-POST-1901"
+      "VEH-026-POST-1901"
     ],
     [
       "Oostende",
@@ -48568,7 +48523,7 @@
       "",
       "",
       "",
-      "VEH-028-POST-1901"
+      "VEH-027-POST-1901"
     ],
     [
       "Oostende",
@@ -48583,13 +48538,28 @@
       "",
       "",
       "",
-      "VEH-029-POST-1901"
+      "VEH-028-POST-1901"
     ],
     [
       "Oostende",
       "K116",
       "GP/ABC",
       "Gaspakken / Adembeschermings Container",
+      "",
+      "",
+      "",
+      "Brandweer",
+      "West-Vlaanderen Zone - 1",
+      "",
+      "",
+      "",
+      "VEH-029-POST-1901"
+    ],
+    [
+      "Oostende",
+      "",
+      "RBA",
+      "Reddings Boot Aanhanger",
       "",
       "",
       "",
@@ -48614,51 +48584,6 @@
       "",
       "",
       "VEH-031-POST-1901"
-    ],
-    [
-      "Oostende",
-      "",
-      "RBA",
-      "Reddings Boot Aanhanger",
-      "",
-      "",
-      "",
-      "Brandweer",
-      "West-Vlaanderen Zone - 1",
-      "",
-      "",
-      "",
-      "VEH-032-POST-1901"
-    ],
-    [
-      "Oostende",
-      "",
-      "BM",
-      "Bijzonder Materiaal",
-      "",
-      "Vorkheftuck",
-      "",
-      "Brandweer",
-      "West-Vlaanderen Zone - 1",
-      "",
-      "",
-      "",
-      "VEH-033-POST-1901"
-    ],
-    [
-      "Oostende",
-      "COBRA",
-      "BM",
-      "Bijzonder Materiaal",
-      "2-CLK-642",
-      "Cobracutter",
-      "",
-      "Brandweer",
-      "West-Vlaanderen Zone - 1",
-      "",
-      "",
-      "",
-      "VEH-034-POST-1901"
     ],
     [
       "Oostkamp - Siemenslaan 8",
@@ -48710,7 +48635,7 @@
       "T158",
       "TW",
       "Tankwagen",
-      "",
+      "1-BYZ-609",
       "",
       "",
       "Brandweer",
@@ -48723,10 +48648,10 @@
     [
       "Oostkamp",
       "E104",
-      "LW 30",
+      "LW",
       "Ladderwagen",
       "1-JNP-343",
-      "",
+      "Lengte: 30 meter.",
       "",
       "Brandweer",
       "West-Vlaanderen Zone - 1",
@@ -48738,9 +48663,9 @@
     [
       "Oostkamp",
       "M119",
-      "HV",
-      "Hulpverleningsvoertuig",
-      "1-XCZ-925",
+      "SH",
+      "Snelle Hulpwagen",
+      "1-XCZ-927",
       "",
       "",
       "Brandweer",
@@ -48785,7 +48710,7 @@
       "V108",
       "SIG",
       "Signalisatievoertuig",
-      "",
+      "1-KAU-831",
       "",
       "",
       "Brandweer",
@@ -48800,7 +48725,7 @@
       "L129",
       "(VW) IGS",
       "Vrachtwagen IGS / milieu ( Incident Gevaarlijke Stoffen )",
-      "",
+      "1-JNP-351",
       "",
       "",
       "Brandweer",
@@ -48888,9 +48813,9 @@
     [
       "Oostkamp",
       "",
-      "DMA",
-      "Draagbare Motorpomp Aanhanger",
-      "",
+      "RBA",
+      "Reddings Boot Aanhanger",
+      "GEEN",
       "",
       "",
       "Brandweer",
@@ -48905,7 +48830,7 @@
       "",
       "DMA",
       "Draagbare Motorpomp Aanhanger",
-      "",
+      "GEEN",
       "",
       "",
       "Brandweer",
@@ -48914,6 +48839,21 @@
       "",
       "",
       "VEH-016-POST-1903"
+    ],
+    [
+      "Oostkamp",
+      "",
+      "DMA",
+      "Draagbare Motorpomp Aanhanger",
+      "",
+      "",
+      "",
+      "Brandweer",
+      "West-Vlaanderen Zone - 1",
+      "",
+      "",
+      "",
+      "VEH-017-POST-1903"
     ],
     [
       "Ruddervoorde - Hofstraat 26",
@@ -86210,7 +86150,7 @@
       "OOSTMALLE / ZW WESTMALLE",
       "ZW",
       "Ziekenwagen",
-      "",
+      "1-YNA-539",
       "(Team: AAMALL02A)",
       "",
       "Ambulance",
