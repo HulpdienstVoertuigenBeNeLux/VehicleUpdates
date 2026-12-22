@@ -155,6 +155,48 @@
         "Regio": "Central Rescue Zone",
         "Description": " VK-GS toegevoegd aan Luxembourg",
         "Time": "22-12-2026 12:05:13"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "DP10 HZA toegevoegd aan Philippeville",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "DC10 TW toegevoegd aan Philippeville",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "DL10 SH toegevoegd aan Philippeville",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "DT10 PM toegevoegd aan Philippeville",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "DA10 ZW toegevoegd aan Philippeville",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "LUX",
+        "Hulpdienst": "Feuerwehr",
+        "Regio": "Northern Rescue Zone",
+        "Description": " DB toegevoegd aan Bettendorf",
+        "Time": "22-12-2026 14:03:51"
       }
     ],
     "removed": [
@@ -213,6 +255,20 @@
         "Regio": "Brussel Zone - Brussel",
         "Description": " AMBU-RK verwijderd van Brussel",
         "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "PHILIPEVILLE ZW verwijderd van Philippeville",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "LUX",
+        "Hulpdienst": "Feuerwehr",
+        "Regio": "Northern Rescue Zone",
+        "Description": " DB verwijderd van Bettendorf",
+        "Time": "22-12-2026 14:03:51"
       }
     ],
     "changed": [
@@ -397,6 +453,111 @@
         "Regio": "Antwerpen Zone - Rivierenland",
         "Description": "21041: Kenteken van 'ONBEKEND' naar '1-XWU-908' aangepast",
         "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "C2: Adres van 'Philippeville' naar 'Kortrijk' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "C2: Afkorting van 'TW' naar 'RBC' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "C2: TypeVoertuig van 'Tankwagen' naar 'Reddings Boot Container' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "AP3: Adres van 'Philippeville' naar 'Roeselare' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "AP3: Kenteken van '' naar '1-JTA-625' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": ": Afkorting van 'SH' naar 'PM' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": ": TypeVoertuig van 'Snelle Hulpwagen' naar 'Personeel / Materiaal Voertuig' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luik Zone - Hemeco",
+        "Description": "HAMOIR 2: Kenteken van '' naar '1-SUT-678' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "'' omgenummerd naar 'DO20'",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": ": Adres van 'Couvin' naar 'Philippeville' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "'' omgenummerd naar 'DF10'",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "'' omgenummerd naar 'DO10'",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": ": Afkorting van 'DA' naar 'CO' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": ": TypeVoertuig van 'Dienstauto' naar 'Commandowagen' aangepast",
+        "Time": "22-12-2026 14:03:03"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hemeco",
+        "Description": "'PV326' omgenummerd naar 'VP326'",
+        "Time": "22-12-2026 14:03:03"
       }
     ]
   },
