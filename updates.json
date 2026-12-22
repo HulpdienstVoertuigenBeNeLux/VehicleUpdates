@@ -57,6 +57,104 @@
         "Regio": "Antwerpen Zone - Rand",
         "Description": " CMV Berger toegevoegd aan Brecht",
         "Time": "22-12-2026 11:05:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "I53 PM toegevoegd aan Overijse",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "P93 CCFM toegevoegd aan Overijse",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "I51 DAT toegevoegd aan Overijse",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "CT85 IGS-CMIC toegevoegd aan Overijse",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "Z25 ZW toegevoegd aan Overijse",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "Z28 ZW toegevoegd aan Overijse",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "GEEN LO-RK toegevoegd aan Mechelen",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " RK toegevoegd aan Brussel",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " DB-RK toegevoegd aan Brussel",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " DB-RK toegevoegd aan Brussel",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "GEEN LO-RK toegevoegd aan Brussel",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " AMBU-RK toegevoegd aan Brussel",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " AMBU-RK toegevoegd aan Brussel",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "LUX",
+        "Hulpdienst": "Feuerwehr",
+        "Regio": "Central Rescue Zone",
+        "Description": " VK-GS toegevoegd aan Luxembourg",
+        "Time": "22-12-2026 12:05:13"
       }
     ],
     "removed": [
@@ -80,6 +178,41 @@
         "Regio": "24 - Zuid-Limburg (VRZL)",
         "Description": "24-2284 LO verwijderd van Maastricht-Noord",
         "Time": "22-12-2026 10:04:44"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "I54 DAT verwijderd van Overijse",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "OVERIJSE 2 ZW verwijderd van Overijse",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "OVERIJSE 3 ZW verwijderd van Overijse",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " DB-RK verwijderd van Brussel",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " AMBU-RK verwijderd van Brussel",
+        "Time": "22-12-2026 12:03:49"
       }
     ],
     "changed": [
@@ -201,6 +334,69 @@
         "Regio": "Brussel Zone - Brussel",
         "Description": "523000: Kenteken van '' naar '2-BKP-229' aangepast",
         "Time": "22-12-2026 11:05:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "L19: Afkorting van 'LW 30' naar 'LW' aangepast",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "L19: Kenteken van '' naar '2-DRW-349' aangepast",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "L19: Bijzonderheden van '' naar 'Lengte: 32 meter.' aangepast",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "C15: Kenteken van '' naar '1-LKT-793' aangepast",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "I52: Kenteken van '' naar '1-LKT-212' aangepast",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "P94: Kenteken van '1-LKT-429' naar '1-LKT-276' aangepast",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "M50: Kenteken van '' naar '1-WLU-327' aangepast",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Oost-Vlaanderen Zone - Zuid Oost-Vlaanderen",
+        "Description": "205100: Kenteken van '' naar '2-BOR-790' aangepast",
+        "Time": "22-12-2026 12:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "21041: Kenteken van 'ONBEKEND' naar '1-XWU-908' aangepast",
+        "Time": "22-12-2026 12:03:49"
       }
     ]
   },
