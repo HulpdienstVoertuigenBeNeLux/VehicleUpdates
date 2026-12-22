@@ -8,7 +8,7 @@
   Region: NL
 ================================================================================
 
-  Records checked : 11,239  (of 16,211 total)
+  Records checked : 11,240  (of 16,212 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  10 value(s) affected
@@ -146,10 +146,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,777  (of 11,185 total)
+  Records checked : 7,780  (of 11,188 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  565 value(s) affected
+  Duplicate Roepnummer  --  564 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (5x)
@@ -540,7 +540,7 @@
       Roepnummer  : A102
       Kenteken    : 2-GLV-509
 
-  >> 'A103'  (3x)
+  >> 'A103'  (4x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A103
@@ -549,6 +549,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A103
       Kenteken    : 1-JNB-710
+      Adres       : Waremme
+      Hulpdienst  : Ambulance
+      Roepnummer  : A103
+      Kenteken    : 2-BUP-101
       Adres       : Bastogne
       Hulpdienst  : Ambulance
       Roepnummer  : A103
@@ -1683,16 +1687,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : B101
       Kenteken    : 1-KNZ-232
-
-  >> 'B102'  (2x)
-      Adres       : Waremme
-      Hulpdienst  : Brandweer
-      Roepnummer  : B102
-      Kenteken    : 
-      Adres       : Aubange
-      Hulpdienst  : Brandweer
-      Roepnummer  : B102
-      Kenteken    : 1-PSX-396
 
   >> 'B11'  (6x)
       Adres       : Sint-Job-in-'t-Goor
@@ -2986,16 +2980,6 @@
       Roepnummer  : D1
       Kenteken    : 
 
-  >> 'D102'  (2x)
-      Adres       : Oostende
-      Hulpdienst  : Brandweer
-      Roepnummer  : D102
-      Kenteken    : 1-VQE-940
-      Adres       : Waremme
-      Hulpdienst  : Brandweer
-      Roepnummer  : D102
-      Kenteken    : 
-
   >> 'D106'  (2x)
       Adres       : Wevelgem
       Hulpdienst  : Brandweer
@@ -3183,6 +3167,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : E101
       Kenteken    : 2-GLH-047
+
+  >> 'E102'  (2x)
+      Adres       : Oostende
+      Hulpdienst  : Brandweer
+      Roepnummer  : E102
+      Kenteken    : 1-JNB-872
+      Adres       : Waremme
+      Hulpdienst  : Brandweer
+      Roepnummer  : E102
+      Kenteken    : 2-FXT-844
 
   >> 'E104'  (2x)
       Adres       : Oostkamp
@@ -7230,11 +7224,15 @@
       Roepnummer  : V101
       Kenteken    : 1-VBY-201
 
-  >> 'V102'  (3x)
+  >> 'V102'  (4x)
       Adres       : De Haan-Wenduine
       Hulpdienst  : Brandweer
       Roepnummer  : V102
       Kenteken    : 1-KAR-865
+      Adres       : Waremme
+      Hulpdienst  : Brandweer
+      Roepnummer  : V102
+      Kenteken    : 1-JVY-437
       Adres       : Waremme
       Hulpdienst  : Brandweer
       Roepnummer  : V102
@@ -7266,7 +7264,7 @@
       Adres       : Waremme
       Hulpdienst  : Brandweer
       Roepnummer  : V104
-      Kenteken    : 
+      Kenteken    : 1-VQX-499
       Adres       : Bertrix
       Hulpdienst  : Brandweer
       Roepnummer  : V104
@@ -7280,7 +7278,7 @@
       Adres       : Waremme
       Hulpdienst  : Brandweer
       Roepnummer  : V106
-      Kenteken    : 
+      Kenteken    : 2-DXQ-245
       Adres       : Bastogne
       Hulpdienst  : Brandweer
       Roepnummer  : V106
@@ -7300,25 +7298,25 @@
       Roepnummer  : V107
       Kenteken    : 1-WQX-292
 
-  >> 'V108'  (2x)
+  >> 'V108'  (3x)
       Adres       : Oostkamp
       Hulpdienst  : Brandweer
       Roepnummer  : V108
       Kenteken    : 
+      Adres       : Waremme
+      Hulpdienst  : Brandweer
+      Roepnummer  : V108
+      Kenteken    : 1-JRX-495
       Adres       : Houffalize
       Hulpdienst  : Brandweer
       Roepnummer  : V108
       Kenteken    : 1-XWX-110
 
-  >> 'V109'  (3x)
+  >> 'V109'  (2x)
       Adres       : Middelkerke
       Hulpdienst  : Brandweer
       Roepnummer  : V109
       Kenteken    : 1-KDP-258
-      Adres       : Waremme
-      Hulpdienst  : Brandweer
-      Roepnummer  : V109
-      Kenteken    : 
       Adres       : Marche-en-Famenne
       Hulpdienst  : Brandweer
       Roepnummer  : V109
@@ -8078,7 +8076,7 @@
   Region: LUX
 ================================================================================
 
-  Records checked : 0  (of 1,489 total)
+  Records checked : 0  (of 1,490 total)
   Roepnummer     : no duplicates
   Kenteken       : no duplicates
 

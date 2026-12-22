@@ -414,6 +414,55 @@
         "Regio": "Luik Zone - IILE-SRI",
         "Description": "3028 RBA-PCB toegevoegd aan Crisnée",
         "Time": "22-12-2026 17:04:28"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "22 - Brabant-Zuidoost (VRBZO)",
+        "Description": "22-5184 DB toegevoegd aan ROC Waalre",
+        "Time": "22-12-2026 18:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "VX102 VR toegevoegd aan Waremme",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "VS101 MFT-VER toegevoegd aan Waremme",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "VP102 DB toegevoegd aan Waremme",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "VC102 CO toegevoegd aan Waremme",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "VC104 CO toegevoegd aan Waremme",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "LUX",
+        "Hulpdienst": "Feuerwehr",
+        "Regio": "Northern Rescue Zone",
+        "Description": " VNA toegevoegd aan Diekirch",
+        "Time": "22-12-2026 18:04:38"
       }
     ],
     "removed": [
@@ -542,6 +591,13 @@
         "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
         "Description": "VS406 SH verwijderd van Verviers",
         "Time": "22-12-2026 17:04:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "WAREM 1 ZW verwijderd van Waremme",
+        "Time": "22-12-2026 18:03:50"
       }
     ],
     "changed": [
@@ -1552,6 +1608,125 @@
         "Regio": "Luik Zone - IILE-SRI",
         "Description": "2325: Kenteken van '' naar '2-BXM-261' aangepast",
         "Time": "22-12-2026 17:04:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "E102: Adres van 'Oostende' naar 'Waremme' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "E102: Afkorting van 'HW 32' naar 'LW' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "E102: TypeVoertuig van 'Hoogwerker' naar 'Ladderwagen' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "E102: Kenteken van '1-JNB-872' naar '2-FXT-844' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "E102: Bijzonderheden van '' naar 'Lengte: 30 meter.' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "D102: Adres van 'Waremme' naar 'Oostende' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "D102: Afkorting van 'SH' naar 'DW' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "D102: TypeVoertuig van 'Snelle Hulpwagen' naar 'Duikerswagen' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "D102: Kenteken van '' naar '1-VQE-940' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Hesbaye",
+        "Description": "E104: Afkorting van '' naar 'LW' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "EL13: Kenteken van '1-VMF-267' naar '1-VMF-276' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Civiele Bescherming",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "1062: Afkorting van 'KW-PCB' naar 'CMDW-PCB' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Civiele Bescherming",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "1062: TypeVoertuig van 'Karweiwagen Civiele Bescherming' naar 'Commandowagen Civiele Bescherming' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Civiele Bescherming",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "1062: Kenteken van '' naar '1-JNH-730' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Civiele Bescherming",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "2207: Kenteken van '' naar '184-BYU' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Civiele Bescherming",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "2406: Kenteken van '' naar '1-FGJ-344' aangepast",
+        "Time": "22-12-2026 18:03:50"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Civiele Bescherming",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "2457: Kenteken van '' naar '1-SJH-670' aangepast",
+        "Time": "22-12-2026 18:03:50"
       }
     ]
   },
