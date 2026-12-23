@@ -27725,19 +27725,6 @@
     "last_tenaamstelling_check_date": "2026-12-21",
     "aantal_zitplaatsen": "8"
   },
-  "13-BLK-1": {
-    "expiry": "2027-10-05",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "10-4731"
-    ],
-    "last_check_date": "2026-10-06",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2018-10-09",
-    "last_tenaamstelling_check_date": "2026-12-22",
-    "aantal_zitplaatsen": "7"
-  },
   "BZ-RL-89": {
     "expiry": "2027-01-15",
     "checked": true,
@@ -28336,18 +28323,6 @@
     "last_tenaamstelling_check_date": "2026-12-21",
     "aantal_zitplaatsen": "7"
   },
-  "87-BSS-1": {
-    "expiry": null,
-    "checked": true,
-    "unknown": true,
-    "roepnummers": [
-      "10-5232"
-    ],
-    "last_check_date": "2026-12-21",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": null,
-    "last_tenaamstelling_check_date": "2026-12-21"
-  },
   "T-114-SV": {
     "expiry": "2027-10-18",
     "checked": true,
@@ -28801,19 +28776,6 @@
     "datum_tenaamstelling_dt": "2019-07-24",
     "last_tenaamstelling_check_date": "2026-12-21",
     "aantal_zitplaatsen": "9"
-  },
-  "BX-SZ-55": {
-    "expiry": "2027-03-01",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "10-5636"
-    ],
-    "last_check_date": "2026-05-24",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2013-12-18",
-    "last_tenaamstelling_check_date": "2026-12-21",
-    "aantal_zitplaatsen": "8"
   },
   "ZK-142-B": {
     "expiry": "2027-07-24",
@@ -110135,5 +110097,44 @@
     "datum_tenaamstelling_dt": "2009-02-24",
     "last_tenaamstelling_check_date": "2026-12-23",
     "aantal_zitplaatsen": null
+  },
+  "BF-873-F": {
+    "expiry": "2027-12-18",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "10-4731"
+    ],
+    "last_check_date": "2026-12-23",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-12-18",
+    "last_tenaamstelling_check_date": "2026-12-23",
+    "aantal_zitplaatsen": "7"
+  },
+  "BF-882-F": {
+    "expiry": "2027-12-18",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "10-5232"
+    ],
+    "last_check_date": "2026-12-23",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-12-18",
+    "last_tenaamstelling_check_date": "2026-12-23",
+    "aantal_zitplaatsen": "7"
+  },
+  "BF-900-F": {
+    "expiry": "2027-12-18",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "10-5636"
+    ],
+    "last_check_date": "2026-12-23",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-12-18",
+    "last_tenaamstelling_check_date": "2026-12-23",
+    "aantal_zitplaatsen": "7"
   }
 }
