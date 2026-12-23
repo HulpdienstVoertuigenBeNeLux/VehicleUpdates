@@ -146,10 +146,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,775  (of 11,188 total)
+  Records checked : 7,773  (of 11,186 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  562 value(s) affected
+  Duplicate Roepnummer  --  564 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (5x)
@@ -1701,6 +1701,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : B11
       Kenteken    : 1-PCB-203
+
+  >> 'B111'  (2x)
+      Adres       : Paliseul
+      Hulpdienst  : Brandweer
+      Roepnummer  : B111
+      Kenteken    : 1-KGH-772
+      Adres       : Paliseul
+      Hulpdienst  : Brandweer
+      Roepnummer  : B111
+      Kenteken    : 
 
   >> 'B12'  (3x)
       Adres       : Bree
@@ -5172,11 +5182,7 @@
       Roepnummer  : P31
       Kenteken    : 1-NXC-089
 
-  >> 'P32'  (5x)
-      Adres       : Overijse
-      Hulpdienst  : Brandweer
-      Roepnummer  : P32
-      Kenteken    : 
+  >> 'P32'  (4x)
       Adres       : Londerzeel
       Hulpdienst  : Brandweer
       Roepnummer  : P32
@@ -5605,6 +5611,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : R12
       Kenteken    : 2-DKQ-220
+
+  >> 'R122'  (2x)
+      Adres       : Arlon
+      Hulpdienst  : Brandweer
+      Roepnummer  : R122
+      Kenteken    : 2-AXM-089
+      Adres       : Paliseul
+      Hulpdienst  : Brandweer
+      Roepnummer  : R122
+      Kenteken    : 2-AXM-098
 
   >> 'R15'  (2x)
       Adres       : Charleroi
@@ -6486,7 +6502,7 @@
       Roepnummer  : T1
       Kenteken    : 1-YFF-121
 
-  >> 'T11'  (9x)
+  >> 'T11'  (8x)
       Adres       : Bree
       Hulpdienst  : Brandweer
       Roepnummer  : T11
@@ -6499,10 +6515,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : T11
       Kenteken    : 1-JSC-426
-      Adres       : Overijse
-      Hulpdienst  : Brandweer
-      Roepnummer  : T11
-      Kenteken    : 
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : T11

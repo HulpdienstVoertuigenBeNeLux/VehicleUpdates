@@ -127,6 +127,20 @@
         "Regio": "Antwerpen Zone - Rand",
         "Description": "7552 HA-PCB toegevoegd aan Brasschaat",
         "Time": "23-12-2026 18:04:27"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "L111 PM toegevoegd aan Paliseul",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "V111 DA toegevoegd aan Paliseul",
+        "Time": "23-12-2026 23:03:28"
       }
     ],
     "removed": [
@@ -178,6 +192,41 @@
         "Regio": "Vlaams-Brabant Zone - West",
         "Description": "M27 (DB) ON verwijderd van Opwijk",
         "Time": "23-12-2026 00:05:09"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "L33 HW 18 verwijderd van Overijse",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "M8 HV verwijderd van Overijse",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "C211 TW verwijderd van Paliseul",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "V411 PM verwijderd van Paliseul",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "PF811 CCFM verwijderd van Paliseul",
+        "Time": "23-12-2026 23:03:28"
       }
     ],
     "changed": [
@@ -691,6 +740,104 @@
         "Regio": "Antwerpen Zone - Rand",
         "Description": "7510: Kenteken van '' naar '1-RJR-794' aangepast",
         "Time": "23-12-2026 18:04:27"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "R122: Adres van 'Arlon' naar 'Paliseul' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "R122: Kenteken van '2-AXM-089' naar '2-AXM-098' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "P111: Kenteken van '' naar '1-KGH-781' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "P511: Kenteken van '' naar '1-KGH-798' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "C311: Kenteken van '' naar '1-KGH-789' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "E211: Afkorting van 'HW 30' naar 'ELV' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "E211: TypeVoertuig van 'Hoogwerker' naar 'Elevator' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "E211: Kenteken van '' naar '1-KGH-806' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "E211: Bijzonderheden van '' naar 'Lengte: 29 meter.' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "L211: Afkorting van 'HV' naar 'PM' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "L211: TypeVoertuig van 'Hulpverleningsvoertuig' naar 'Personeel / Materiaal Voertuig' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "L211: Kenteken van '' naar '1-YNW-846' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "P911: Kenteken van '' naar '1-KKR-763' aangepast",
+        "Time": "23-12-2026 23:03:28"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "V911: Kenteken van '' naar '1-CYD-577' aangepast",
+        "Time": "23-12-2026 23:03:28"
       }
     ]
   },
