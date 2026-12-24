@@ -1,7 +1,78 @@
 [
   {
     "date": "2026-12-24",
-    "added": [],
+    "added": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "GEEN HZA toegevoegd aan Eupen",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "VP646 PM toegevoegd aan Eupen",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "V651 DA toegevoegd aan Eupen",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "CTRB601 LBC toegevoegd aan Eupen",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "CTRS603 STC toegevoegd aan Eupen",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "PF672 CCFM toegevoegd aan Sankt-Vith",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "V616 LO toegevoegd aan Sankt-Vith",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "R671 BMA toegevoegd aan Sankt-Vith",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luik Zone - DG",
+        "Description": "A601 ZW toegevoegd aan Sankt-Vith",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luik Zone - DG",
+        "Description": "A674 ZW toegevoegd aan Sankt-Vith",
+        "Time": "24-12-2026 19:04:24"
+      }
+    ],
     "removed": [
       {
         "Land": "NL",
@@ -16,6 +87,20 @@
         "Regio": "24 - Zuid-Limburg (VRZL)",
         "Description": " DA verwijderd van Heerlen",
         "Time": "24-12-2026 11:03:58"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "PF673 CCFM verwijderd van Sankt-Vith",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luik Zone - DG",
+        "Description": "STVITH 1 ZW verwijderd van Sankt-Vith",
+        "Time": "24-12-2026 19:04:24"
       }
     ],
     "changed": [
@@ -60,6 +145,48 @@
         "Regio": "4 - IJsselland (VRIJ)",
         "Description": "04-1833: Bijzonderheden van 'Bezetting: 3 personen' naar 'Bezetting: 7 personen' aangepast",
         "Time": "24-12-2026 17:03:52"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "VS645: Kenteken van '2-FMV-495' naar 'ONBEKEND' aangepast",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "CTRC602: Kenteken van '' naar 'GEEN' aangepast",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "'' omgenummerd naar 'ONBEKEND'",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": ": Kenteken van '' naar 'ONBEKEND' aangepast",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - DG",
+        "Description": "'PF943' omgenummerd naar 'PF643'",
+        "Time": "24-12-2026 19:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luik Zone - DG",
+        "Description": "'EUPEN 2' omgenummerd naar 'A645'",
+        "Time": "24-12-2026 19:04:24"
       }
     ]
   },
