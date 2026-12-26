@@ -71,6 +71,27 @@
         "Regio": "Antwerpen Zone - Rivierenland",
         "Description": " SH toegevoegd aan Mechelen",
         "Time": "26-12-2026 20:03:53"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "GEEN RMV toegevoegd aan IJmuiden",
+        "Time": "26-12-2026 21:04:51"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Centrum",
+        "Description": " DA toegevoegd aan Gent",
+        "Time": "26-12-2026 21:05:22"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "ANTWERPEN HAVEN 3 ZW toegevoegd aan Antwerpen",
+        "Time": "26-12-2026 21:05:22"
       }
     ],
     "removed": [
@@ -87,6 +108,62 @@
         "Regio": "Antwerpen Zone - Rivierenland",
         "Description": " SH verwijderd van Mechelen",
         "Time": "26-12-2026 20:03:53"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "2 - Fryslân (VRF)",
+        "Description": "35-7332 RMV verwijderd van Terschelling-West",
+        "Time": "26-12-2026 21:04:51"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "GEEN RMV verwijderd van IJmuiden",
+        "Time": "26-12-2026 21:04:51"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "GEEN RMV verwijderd van IJmuiden",
+        "Time": "26-12-2026 21:04:51"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "GEEN RMV verwijderd van IJmuiden",
+        "Time": "26-12-2026 21:04:51"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "GEEN RMV verwijderd van IJmuiden",
+        "Time": "26-12-2026 21:04:51"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "GEEN RMV verwijderd van IJmuiden",
+        "Time": "26-12-2026 21:04:51"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "GEEN RMV verwijderd van IJmuiden",
+        "Time": "26-12-2026 21:04:51"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "KNRM",
+        "Regio": "12 - Kennemerland (VRK)",
+        "Description": "GEEN RMV verwijderd van IJmuiden",
+        "Time": "26-12-2026 21:04:51"
       }
     ],
     "changed": [
@@ -215,6 +292,13 @@
         "Regio": "17 - Rotterdam-Rijnmond (VRR)",
         "Description": "GEEN: Adres van 'Rotterdam' naar 'ProRail ICB Rotterdam' aangepast",
         "Time": "26-12-2026 20:03:49"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Oost-Vlaanderen Zone - Centrum",
+        "Description": "LOCHRISTI 1: Kenteken van '' naar '2-JJD-084' aangepast",
+        "Time": "26-12-2026 21:05:22"
       }
     ]
   },
