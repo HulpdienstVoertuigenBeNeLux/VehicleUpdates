@@ -146,10 +146,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,763  (of 11,176 total)
+  Records checked : 7,769  (of 11,182 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  560 value(s) affected
+  Duplicate Roepnummer  --  562 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (5x)
@@ -1628,7 +1628,7 @@
       Roepnummer  : AW15
       Kenteken    : 
 
-  >> 'B01'  (2x)
+  >> 'B01'  (3x)
       Adres       : Lommel
       Hulpdienst  : Brandweer
       Roepnummer  : B01
@@ -1637,6 +1637,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : B01
       Kenteken    : 1-CYB-029
+      Adres       : Namur
+      Hulpdienst  : Brandweer
+      Roepnummer  : B01
+      Kenteken    : 1-PCB-203
 
   >> 'B03'  (2x)
       Adres       : Lommel
@@ -1672,7 +1676,7 @@
       Roepnummer  : B101
       Kenteken    : 1-KNZ-232
 
-  >> 'B11'  (6x)
+  >> 'B11'  (5x)
       Adres       : Sint-Job-in-'t-Goor
       Hulpdienst  : Brandweer
       Roepnummer  : B11
@@ -1693,10 +1697,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : B11
       Kenteken    : 
-      Adres       : Namur
-      Hulpdienst  : Brandweer
-      Roepnummer  : B11
-      Kenteken    : 1-PCB-203
 
   >> 'B12'  (3x)
       Adres       : Bree
@@ -3706,6 +3706,16 @@
       Roepnummer  : L02
       Kenteken    : 1-JSA-951
 
+  >> 'L03'  (2x)
+      Adres       : Halle
+      Hulpdienst  : Brandweer
+      Roepnummer  : L03
+      Kenteken    : 1-YJL-759
+      Adres       : Namur
+      Hulpdienst  : Brandweer
+      Roepnummer  : L03
+      Kenteken    : 1-PCB-167
+
   >> 'L09'  (3x)
       Adres       : Bilzen-Hoeselt
       Hulpdienst  : Brandweer
@@ -4743,6 +4753,16 @@
       Hulpdienst  : Ambulance
       Roepnummer  : NAMUR 1
       Kenteken    : 
+
+  >> 'NAMUR 5'  (2x)
+      Adres       : Namur
+      Hulpdienst  : Ambulance
+      Roepnummer  : NAMUR 5
+      Kenteken    : 1-VWY-925
+      Adres       : Namur
+      Hulpdienst  : Ambulance
+      Roepnummer  : NAMUR 5
+      Kenteken    : 1-NCA-637
 
   >> 'P01'  (2x)
       Adres       : Koksijde
