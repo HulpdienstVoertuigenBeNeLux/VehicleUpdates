@@ -64,6 +64,13 @@
         "Regio": "West-Vlaanderen Zone - Westhoek",
         "Description": " DMA toegevoegd aan Kortemark",
         "Time": "26-12-2026 19:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " SH toegevoegd aan Mechelen",
+        "Time": "26-12-2026 20:03:53"
       }
     ],
     "removed": [
@@ -73,6 +80,13 @@
         "Regio": "West-Vlaanderen Zone - Westhoek",
         "Description": "GEEN DB-RK verwijderd van Kortemark",
         "Time": "26-12-2026 19:04:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Elevator",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " SH verwijderd van Mechelen",
+        "Time": "26-12-2026 20:03:53"
       }
     ],
     "changed": [
@@ -194,6 +208,13 @@
         "Regio": "West-Vlaanderen Zone - Westhoek",
         "Description": "MERKEM: Kenteken van '' naar '2-AHS-183' aangepast",
         "Time": "26-12-2026 19:04:47"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "ProRail",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN: Adres van 'Rotterdam' naar 'ProRail ICB Rotterdam' aangepast",
+        "Time": "26-12-2026 20:03:49"
       }
     ]
   },
