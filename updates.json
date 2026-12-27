@@ -127,6 +127,27 @@
         "Regio": "4 - IJsselland (VRIJ)",
         "Description": "04-1667 PBA toegevoegd aan Zwolle (Hoofdpost)",
         "Time": "27-12-2026 15:03:29"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": " CO toegevoegd aan Lokeren",
+        "Time": "27-12-2026 20:03:30"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "GEEN DB-RK toegevoegd aan Beauraing",
+        "Time": "27-12-2026 20:03:30"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": " RBA toegevoegd aan Beauraing",
+        "Time": "27-12-2026 20:03:30"
       }
     ],
     "removed": [
@@ -150,6 +171,13 @@
         "Regio": "West-Vlaanderen Zone - Westhoek",
         "Description": "  verwijderd van Nieuwpoort",
         "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Namen Zone - Dinaphi",
+        "Description": "GEEN DB-RK verwijderd van Beauraing",
+        "Time": "27-12-2026 20:03:30"
       }
     ],
     "changed": [
@@ -180,6 +208,34 @@
         "Regio": "4 - IJsselland (VRIJ)",
         "Description": "04-1666: TypeVoertuig van 'Poederblusaanhanger' naar 'Dompelpomphaakarmbak grootschalige watervoorziening' aangepast",
         "Time": "27-12-2026 15:03:29"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L22: Adres van 'Borgloon' naar 'Buggenhout' aangepast",
+        "Time": "27-12-2026 20:03:30"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L22: Afkorting van 'PM' naar 'LO' aangepast",
+        "Time": "27-12-2026 20:03:30"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L22: TypeVoertuig van 'Personeel / Materiaal Voertuig' naar 'Logistiek voertuig' aangepast",
+        "Time": "27-12-2026 20:03:30"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "L22: Kenteken van '1-VGS-583' naar '1-JLV-479' aangepast",
+        "Time": "27-12-2026 20:03:30"
       }
     ]
   },

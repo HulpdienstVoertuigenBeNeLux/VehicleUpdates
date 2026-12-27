@@ -136,10 +136,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,764  (of 11,193 total)
+  Records checked : 7,766  (of 11,195 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  561 value(s) affected
+  Duplicate Roepnummer  --  562 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (5x)
@@ -3995,6 +3995,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : L212
       Kenteken    : 
+
+  >> 'L22'  (2x)
+      Adres       : Borgloon
+      Hulpdienst  : Brandweer
+      Roepnummer  : L22
+      Kenteken    : 1-VGS-583
+      Adres       : Buggenhout
+      Hulpdienst  : Brandweer
+      Roepnummer  : L22
+      Kenteken    : 1-JLV-479
 
   >> 'L23'  (2x)
       Adres       : Hasselt
