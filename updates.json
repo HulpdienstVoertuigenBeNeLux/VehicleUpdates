@@ -1,9 +1,166 @@
 [
   {
     "date": "2026-12-27",
-    "added": [],
-    "removed": [],
-    "changed": []
+    "added": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "ARGUS 22 RHIB toegevoegd aan Antwerpen",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Oost-Vlaanderen Zone - Centrum",
+        "Description": "SPN-07 RHIB toegevoegd aan Gent",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Oost-Vlaanderen Zone - Centrum",
+        "Description": "SPN-23 PB-G toegevoegd aan Gent",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "SPN-15 RHIB toegevoegd aan Bergen",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "SPN 08 RHIB toegevoegd aan Blankenberge",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": "SPN-10 RHIB toegevoegd aan Nieuwpoort",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "SPN-24 PB-G toegevoegd aan Luik",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "SPN-20 RHIB toegevoegd aan Luik",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "SPN-25 PB-G toegevoegd aan Bergen",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "SPN-17 RHIB toegevoegd aan Antwerpen",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "SPN-19 PB-G toegevoegd aan Antwerpen",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "SPN-21 PB-G toegevoegd aan Antwerpen",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "SPN-26 PB-G toegevoegd aan Hasselt",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "SPN-03 RHIB toegevoegd aan Brussel",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "SPN-12 RHIB toegevoegd aan Brussel",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Waasland",
+        "Description": " STW toegevoegd aan Kallo",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": " BMA toegevoegd aan Nieuwpoort",
+        "Time": "27-12-2026 14:04:24"
+      }
+    ],
+    "removed": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "  verwijderd van Zeerugge",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "  verwijderd van Kallo",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "West-Vlaanderen Zone - Westhoek",
+        "Description": "  verwijderd van Nieuwpoort",
+        "Time": "27-12-2026 14:04:24"
+      }
+    ],
+    "changed": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": ": TypeVoertuig van 'Scheepsvaart Politie Luik' naar 'Spoorweg Politie (SPC Oost) Liege' aangepast",
+        "Time": "27-12-2026 14:04:24"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Politie",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": ": TypeVoertuig van 'Scheepsvaart Politie Bergen' naar 'Spoorweg Politie (SPC Zuid) Mons' aangepast",
+        "Time": "27-12-2026 14:04:24"
+      }
+    ]
   },
   {
     "date": "2026-12-26",
