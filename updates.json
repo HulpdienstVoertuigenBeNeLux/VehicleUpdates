@@ -57,9 +57,52 @@
         "Regio": "6 - Noord- en Oost-Gelderland (VNOG)",
         "Description": "06-7149 TST-NB toegevoegd aan Apeldoorn Zuid",
         "Time": "28-12-2026 20:03:46"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-9499 OO toegevoegd aan Regionaal/Dordrecht Leerpark",
+        "Time": "28-12-2026 21:04:41"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-9591 AC-B toegevoegd aan Regionaal/Dordrecht Leerpark",
+        "Time": "28-12-2026 21:04:41"
       }
     ],
-    "removed": [],
+    "removed": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-9494 OVD-B verwijderd van Regionaal/Dordrecht Leerpark",
+        "Time": "28-12-2026 21:04:41"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-9592 HOVD-B verwijderd van Regionaal/Dordrecht Leerpark",
+        "Time": "28-12-2026 21:04:41"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-9795 IM-COPI verwijderd van Regionaal/Dordrecht Leerpark",
+        "Time": "28-12-2026 21:04:41"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-9799 CDT-B verwijderd van Regionaal/Dordrecht Leerpark",
+        "Time": "28-12-2026 21:04:41"
+      }
+    ],
     "changed": [
       {
         "Land": "NL",
@@ -263,6 +306,34 @@
         "Regio": "7 - Gelderland-Midden (VGGM)",
         "Description": "07-9681: TypeVoertuig van 'Arbeidshygiëne voertuig' naar 'Technische dienst' aangepast",
         "Time": "28-12-2026 20:03:46"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-5412: Extra Afkortingen van '' naar 'BRV-M' aangepast",
+        "Time": "28-12-2026 21:04:41"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-9793: Bijzonderheden van 'Onbekend welke functie dit voertuig heeft.' naar 'Reserve coördinatie piketvoertuig.' aangepast",
+        "Time": "28-12-2026 21:04:41"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-9794: Bijzonderheden van 'Onbekend welke functie dit voertuig heeft.' naar 'Reserve coördinatie piketvoertuig.' aangepast",
+        "Time": "28-12-2026 21:04:41"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-9796: Afkorting van 'IM-COPI' naar 'IM-ROT' aangepast",
+        "Time": "28-12-2026 21:04:41"
       }
     ]
   },
