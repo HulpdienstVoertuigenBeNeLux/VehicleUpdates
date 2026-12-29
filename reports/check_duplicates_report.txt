@@ -139,7 +139,7 @@
   Records checked : 7,766  (of 11,195 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  562 value(s) affected
+  Duplicate Roepnummer  --  563 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (5x)
@@ -4513,6 +4513,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : M29
       Kenteken    : 
+
+  >> 'M30'  (2x)
+      Adres       : Diest
+      Hulpdienst  : Brandweer
+      Roepnummer  : M30
+      Kenteken    : 1-LPJ-704
+      Adres       : Dilbeek
+      Hulpdienst  : Brandweer
+      Roepnummer  : M30
+      Kenteken    : 1-KEF-428
 
   >> 'M301'  (2x)
       Adres       : Menen
