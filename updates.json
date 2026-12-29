@@ -1,7 +1,43 @@
 [
   {
     "date": "2026-12-29",
-    "added": [],
+    "added": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "09-8092 OVD-B toegevoegd aan Zeist",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "13 - Amsterdam-Amstelland (VRAA)",
+        "Description": "13-9402 DA toegevoegd aan OpleidingsCentrum BOCAS",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "17-9093 DA toegevoegd aan Regionaal/Wilhelminakade",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "18 - Zuid-Holland-Zuid (VRZHZ)",
+        "Description": "18-6384 BMA-OTO toegevoegd aan Zwijndrecht",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "10 - Noord-Holland-Noord (VRNHN)",
+        "Description": "10-7531 TS-BB toegevoegd aan Wormer",
+        "Time": "29-12-2026 18:03:05"
+      }
+    ],
     "removed": [
       {
         "Land": "NL",
@@ -9,6 +45,13 @@
         "Regio": "9 - Utrecht (VRU)",
         "Description": "GEEN ICB verwijderd van ProRail ICB Amersfoort",
         "Time": "29-12-2026 16:04:42"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "09-8632 TS verwijderd van Utrecht Leidsche Rijn",
+        "Time": "29-12-2026 18:03:05"
       }
     ],
     "changed": [
@@ -74,6 +117,76 @@
         "Regio": "Vlaams-Brabant Zone - Oost",
         "Description": "P26: Kenteken van '' naar '1-LDJ-139' aangepast",
         "Time": "29-12-2026 17:03:57"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "09-8591: Kenteken van 'XT-615-S' naar '1-THL-05' aangepast",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "9 - Utrecht (VRU)",
+        "Description": "09-9089: Kenteken van 'TX-130-J' naar 'XT-615-S' aangepast",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "10 - Noord-Holland-Noord (VRNHN)",
+        "Description": "10-5931: Kenteken van 'BZ-HR-44' naar 'BD-652-Z' aangepast",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "10 - Noord-Holland-Noord (VRNHN)",
+        "Description": "10-6690: Kenteken van 'PX-601-V' naar 'ONBEKEND' aangepast",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "19 - Zeeland (VRZ)",
+        "Description": "19-2234: Kenteken van 'BT-BV-85' naar 'BF-238-D' aangepast",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "6 - Noord- en Oost-Gelderland (VNOG)",
+        "Description": "06-1631: Adres van 'Nunspeet' naar 'Ermelo' aangepast",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "6 - Noord- en Oost-Gelderland (VNOG)",
+        "Description": "'06-1631' omgenummerd naar '06-1231'",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN: Adres van 'Regionaal/Wilhelminakade' naar 'Vlaardingen' aangepast",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "'GEEN' omgenummerd naar '17-0390'",
+        "Time": "29-12-2026 18:03:05"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "17 - Rotterdam-Rijnmond (VRR)",
+        "Description": "GEEN: Bijzonderheden van 'Bezetting: 5 personen.' naar 'Clustercommandant. Bezetting: 5 personen.' aangepast",
+        "Time": "29-12-2026 18:03:05"
       }
     ]
   },
