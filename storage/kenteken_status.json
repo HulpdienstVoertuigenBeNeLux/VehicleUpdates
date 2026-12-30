@@ -18491,7 +18491,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": [
-      "07-DA002"
+      "07-7103"
     ],
     "last_check_date": "2026-06-24",
     "last_expired_notification_date": null,
@@ -46691,19 +46691,6 @@
     "datum_tenaamstelling_dt": "2020-06-09",
     "last_tenaamstelling_check_date": "2026-12-29",
     "aantal_zitplaatsen": "2"
-  },
-  "BS-DT-15": {
-    "expiry": "2027-07-24",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": [
-      "19-2830"
-    ],
-    "last_check_date": "2026-07-25",
-    "last_expired_notification_date": null,
-    "datum_tenaamstelling_dt": "2014-09-22",
-    "last_tenaamstelling_check_date": "2026-12-28",
-    "aantal_zitplaatsen": "7"
   },
   "KK-387-B": {
     "expiry": "2027-11-14",
@@ -110425,5 +110412,18 @@
     "datum_tenaamstelling_dt": "2017-01-24",
     "last_tenaamstelling_check_date": "2026-12-30",
     "aantal_zitplaatsen": "5"
+  },
+  "BF-419-F": {
+    "expiry": "2027-12-14",
+    "checked": true,
+    "unknown": false,
+    "roepnummers": [
+      "19-2830"
+    ],
+    "last_check_date": "2026-12-30",
+    "last_expired_notification_date": null,
+    "datum_tenaamstelling_dt": "2026-12-14",
+    "last_tenaamstelling_check_date": "2026-12-30",
+    "aantal_zitplaatsen": "7"
   }
 }
