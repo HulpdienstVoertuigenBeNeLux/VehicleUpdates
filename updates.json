@@ -1,5 +1,567 @@
 [
   {
+    "date": "2027-01-02",
+    "added": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " CO toegevoegd aan Boom",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " HZA toegevoegd aan Rumst",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " PM toegevoegd aan Rumst",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " DA toegevoegd aan Rumst",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Vlaamse Ardennen",
+        "Description": "RO-CMDW-1 CO toegevoegd aan Ronse",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Vlaamse Ardennen",
+        "Description": " DMA toegevoegd aan Ronse",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Midwest",
+        "Description": " DB toegevoegd aan Roeselare",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Midwest",
+        "Description": " DMA toegevoegd aan Ruiselede",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "P112 HZA toegevoegd aan Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "C312 TW toegevoegd aan Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "E212 ELV toegevoegd aan Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": " LBA toegevoegd aan Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Academies",
+        "Regio": "Oost-Vlaanderen Zone - Centrum",
+        "Description": "  toegevoegd aan Paulo",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Academies",
+        "Regio": "Oost-Vlaanderen Zone - Centrum",
+        "Description": "GEEN HA-KR toegevoegd aan Paulo",
+        "Time": "02-01-2027 00:03:47"
+      }
+    ],
+    "removed": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " CO verwijderd van Boom",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " DA verwijderd van Rumst",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Vlaamse Ardennen",
+        "Description": "I2 SH verwijderd van Ronse",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Midwest",
+        "Description": "DW2 DW verwijderd van Roeselare",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "SP3 HZA verwijderd van Saint-Ghislain",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "SD2 SH verwijderd van Saint-Ghislain",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "STM HV verwijderd van Saint-Ghislain",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "SO1 CO verwijderd van Saint-Ghislain",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": " SIGA verwijderd van Sart Tilman",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "CTR218 WTC verwijderd van Sart Tilman",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "P612 HZA verwijderd van Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "C112 TW verwijderd van Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "C212 TW verwijderd van Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "D112 SH verwijderd van Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "PF912 LAT verwijderd van Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "B112 SIG verwijderd van Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "R120 CO verwijderd van Saint-Hubert",
+        "Time": "02-01-2027 00:03:47"
+      }
+    ],
+    "changed": [
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "P2: Adres van 'Anderlecht' naar 'Mettet' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "P2: Kenteken van '180-BYB' naar '1-FYG-399' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "P2: Bijzonderheden van 'T.b.v Opleiding' naar '' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Vlaamse Ardennen",
+        "Description": "RO-HW-1: Afkorting van 'HW 32' naar 'ELV' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Vlaamse Ardennen",
+        "Description": "RO-HW-1: TypeVoertuig van 'Hoogwerker' naar 'Elevator' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "E112: Adres van 'Saint-Hubert' naar 'Brugge' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "E112: Afkorting van 'HW 30' naar 'LW' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "E112: TypeVoertuig van 'Hoogwerker' naar 'Ladderwagen' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "E112: Kenteken van '' naar '1-PSX-086' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "E112: Bijzonderheden van '' naar 'Lengte: 30 meter.' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "L128: Afkorting van 'HV' naar 'SH' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "L128: TypeVoertuig van 'Hulpverleningsvoertuig' naar 'Snelle Hulpwagen' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "L128: Kenteken van '' naar '1-KFH-784' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "L112: Afkorting van 'SH' naar 'SIG' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "L112: TypeVoertuig van 'Snelle Hulpwagen' naar 'Signalisatievoertuig' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "L112: Kenteken van '' naar '1-KCT-101' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Midwest",
+        "Description": "CW2: Kenteken van '' naar '1-LCR-677' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Midwest",
+        "Description": "SW1: Adres van 'Roeselare' naar 'Meulebeke' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Midwest",
+        "Description": "SW1: Kenteken van '' naar '1-JTA-619' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Midwest",
+        "Description": "CW4: Kenteken van '' naar '1-JTA-583' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Midwest",
+        "Description": "SC1: Kenteken van '' naar 'GEEN' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Midwest",
+        "Description": "RC2: Kenteken van '' naar 'GEEN' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - Midwest",
+        "Description": ": Kenteken van '' naar 'ONBEKEND' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Val de Sambre",
+        "Description": "VC3: Adres van 'Sambreville' naar 'Ath' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Val de Sambre",
+        "Description": "VC3: Afkorting van 'DA' naar 'CO' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Val de Sambre",
+        "Description": "VC3: TypeVoertuig van 'Dienstauto' naar 'Commandowagen' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Val de Sambre",
+        "Description": "VC3: Kenteken van '' naar '2-JCL-342' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Val de Sambre",
+        "Description": "T3: Kenteken van '' naar '1-LFB-668' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "LG31: Afkorting van 'PM' naar 'SH' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "LG31: TypeVoertuig van 'Personeel / Materiaal Voertuig' naar 'Snelle Hulpwagen' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Henegouwen Zone - Hainaut-Centre",
+        "Description": "VCx33: Adres van 'La Louvière' naar 'Saint-Ghislain' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Val de Sambre",
+        "Description": "VC2: Kenteken van '' naar '1-LFD-408' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "D253: Adres van 'Liège' naar 'Sart Tilman' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "V412: Adres van 'Saint-Hubert' naar 'Theux' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "V412: Kenteken van '' naar '2-CHG-793' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "L212: Kenteken van '' naar '2-FSL-898' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "P512: Kenteken van '' naar '1-DYR-790' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "PF812: Kenteken van '' naar '1-KGF-581' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "L912: Kenteken van '' naar '1-CYC-711' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "V112: Kenteken van '' naar '1-WQX-293' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "V512: Kenteken van '' naar '1-KKR-664' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "R723: Afkorting van 'DA' naar 'CO' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "R723: TypeVoertuig van 'Dienstauto' naar 'Commandowagen' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "R723: Kenteken van '' naar '1-UNG-073' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": ": Afkorting van 'PM' naar 'BMA' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": ": TypeVoertuig van 'Personeel / Materiaal Voertuig' naar 'Bijzondere Materialen Aanhanger' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": ": Bijzonderheden van '' naar 'Rampen Aanhanger' aangepast",
+        "Time": "02-01-2027 00:03:47"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Namen Zone - Val de Sambre",
+        "Description": "'' omgenummerd naar 'P2'",
+        "Time": "02-01-2027 00:03:47"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "added": [
       {
@@ -17418,11 +17980,5 @@
         "Time": "02-12-2026 20:02:40"
       }
     ]
-  },
-  {
-    "date": "2026-12-01",
-    "added": [],
-    "removed": [],
-    "changed": []
   }
 ]
