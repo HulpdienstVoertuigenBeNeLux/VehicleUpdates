@@ -1,9 +1,110 @@
 [
   {
     "date": "2027-01-01",
-    "added": [],
-    "removed": [],
-    "changed": []
+    "added": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "25 - Flevoland (VRFL)",
+        "Description": "GEEN MMTL toegevoegd aan Lelystad Airport",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "25 - Flevoland (VRFL)",
+        "Description": "GEEN MMTL toegevoegd aan Lelystad Airport",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "6 - Noord- en Oost-Gelderland (VNOG)",
+        "Description": "GEEN TS-BB toegevoegd aan Bedrijfsbrandweer Eerbeek",
+        "Time": "01-01-2027 13:03:40"
+      }
+    ],
+    "removed": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "6 - Noord- en Oost-Gelderland (VNOG)",
+        "Description": "GEEN TS-BB verwijderd van Bedrijfsbrandweer Eerbeek",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "16 - Hollands Midden (VRHM)",
+        "Description": "16-958 RK verwijderd van Katwijk",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Bergingsbedrijf",
+        "Regio": "10 - Noord-Holland-Noord (VRNHN)",
+        "Description": "GEEN IM Berger verwijderd van Zwaag",
+        "Time": "01-01-2027 13:03:40"
+      }
+    ],
+    "changed": [
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "13 - Amsterdam-Amstelland (VRAA)",
+        "Description": "13-991: Kenteken van 'PH-TTR' naar 'PH-HLP' aangepast",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "3 - Drenthe (VRD)",
+        "Description": "03-994: Kenteken van 'PH-DOC' naar 'PH-LLN' aangepast",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "25 - Flevoland (VRFL)",
+        "Description": "GEEN: Adres van 'Lelystad Airport' naar 'Eelde Airport' aangepast",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "25 - Flevoland (VRFL)",
+        "Description": "'GEEN' omgenummerd naar '03-994'",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "25 - Flevoland (VRFL)",
+        "Description": "GEEN: Bijzonderheden van 'Reserveluchtvaartuig.' naar 'Lifeliner 4.' aangepast",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "25 - Flevoland (VRFL)",
+        "Description": "GEEN: Adres van 'Lelystad Airport' naar 'Heliport Amsterdam' aangepast",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "25 - Flevoland (VRFL)",
+        "Description": "'GEEN' omgenummerd naar '13-991'",
+        "Time": "01-01-2027 13:03:40"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "25 - Flevoland (VRFL)",
+        "Description": "GEEN: Bijzonderheden van 'Reserveluchtvaartuig.' naar 'Lifeliner 1.' aangepast",
+        "Time": "01-01-2027 13:03:40"
+      }
+    ]
   },
   {
     "date": "2026-12-31",
