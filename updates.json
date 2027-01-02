@@ -295,6 +295,97 @@
         "Regio": "Brussel Zone - Brussel",
         "Description": "A48 ZW toegevoegd aan Brussel",
         "Time": "02-01-2027 11:04:15"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Ambulance",
+        "Regio": "2 - Fryslân (VRF)",
+        "Description": "02-804 OVD-G toegevoegd aan Heerenveen",
+        "Time": "02-01-2027 12:03:42"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "C158 IMC toegevoegd aan Antwerpen-Noord",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "C165 IGS-CMIC toegevoegd aan Antwerpen-Noord",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " PM toegevoegd aan Hemiksem",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " PM toegevoegd aan Hemiksem",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " SIG toegevoegd aan Hemiksem",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " PM toegevoegd aan Lier",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "KO-MW PM toegevoegd aan Kontich",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "KO-CW CO toegevoegd aan Kontich",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S37 PM toegevoegd aan Dendermonde",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "W32 RBA toegevoegd aan Dendermonde",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": " ZW toegevoegd aan Dendermonde",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "ONBEKEND AMBU-RK toegevoegd aan Tienen",
+        "Time": "02-01-2027 12:03:46"
       }
     ],
     "removed": [
@@ -577,6 +668,48 @@
         "Regio": "",
         "Description": "A48 ZW verwijderd van ",
         "Time": "02-01-2027 11:04:15"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "AC158 IMC verwijderd van Antwerpen-Noord",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "AC165 IGS-CMIC verwijderd van Antwerpen-Noord",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "KO-CW1 CO verwijderd van Kontich",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " SLA verwijderd van Kontich",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "DENDERMONDE 1 ZW verwijderd van Dendermonde",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "DENDERMONDE 2 ZW verwijderd van Dendermonde",
+        "Time": "02-01-2027 12:03:46"
       }
     ],
     "changed": [
@@ -971,6 +1104,111 @@
         "Regio": "Antwerpen Zone - Taxandria",
         "Description": "'T826' omgenummerd naar 'T882'",
         "Time": "02-01-2027 11:04:15"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": ": Afkorting van 'LBA' naar 'LBC' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": ": TypeVoertuig van 'Laadbak Aanhanger' naar 'Laadbak Container' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": ": Kenteken van '' naar 'GEEN' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "S36: Kenteken van '1-JLH-220' naar '1-JLG-675' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "W31: Kenteken van 'Q-AAJ-226' naar 'ONBEKEND' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "WIJNEGEM: Kenteken van '' naar '2-FVA-660' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "KONTICH 2: Kenteken van '' naar '1-TWX-034' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "MECHELEN: Kenteken van '' naar '2-EXE-127' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "BONHEIDEN: Kenteken van '' naar '2-FGS-214' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": ": Bijzonderheden van '' naar '(Team: AODENM01A)' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": ": Bijzonderheden van '' naar '(Team: AODENM02A)' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "40062: Kenteken van 'YYA-960' naar 'YYA-690' aangepast",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "'KO-CW2' omgenummerd naar 'KO-DW'",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "'' omgenummerd naar 'C62'",
+        "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "'' omgenummerd naar '3'",
+        "Time": "02-01-2027 12:03:46"
       }
     ]
   },

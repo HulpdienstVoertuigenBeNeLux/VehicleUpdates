@@ -8,7 +8,7 @@
   Region: NL
 ================================================================================
 
-  Records checked : 11,252  (of 16,306 total)
+  Records checked : 11,253  (of 16,307 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  10 value(s) affected
@@ -136,10 +136,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,777  (of 11,183 total)
+  Records checked : 7,784  (of 11,190 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  575 value(s) affected
+  Duplicate Roepnummer  --  576 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (5x)
@@ -212,7 +212,7 @@
       Roepnummer  : 205000
       Kenteken    : 2-BQR-790
 
-  >> '3'  (4x)
+  >> '3'  (5x)
       Adres       : Wommelgem
       Hulpdienst  : Brandweer
       Roepnummer  : 3
@@ -221,6 +221,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : 3
       Kenteken    : 
+      Adres       : Lokeren
+      Hulpdienst  : Brandweer
+      Roepnummer  : 3
+      Kenteken    : 1-TVE-389
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 3
@@ -906,7 +910,7 @@
       Roepnummer  : A19
       Kenteken    : 1-JUF-910
 
-  >> 'A2'  (4x)
+  >> 'A2'  (5x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A2
@@ -915,6 +919,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A2
       Kenteken    : 1-JKZ-040
+      Adres       : Willebroek
+      Hulpdienst  : Brandweer
+      Roepnummer  : A2
+      Kenteken    : 1-JKV-702
       Adres       : Zoersel
       Hulpdienst  : Brandweer
       Roepnummer  : A2
@@ -2888,6 +2896,20 @@
       Roepnummer  : C54
       Kenteken    : HDM-666
 
+  >> 'C6'  (3x)
+      Adres       : Lier
+      Hulpdienst  : Brandweer
+      Roepnummer  : C6
+      Kenteken    : GEEN
+      Adres       : Lier
+      Hulpdienst  : Brandweer
+      Roepnummer  : C6
+      Kenteken    : GEEN
+      Adres       : Oudenaarde
+      Hulpdienst  : Brandweer
+      Roepnummer  : C6
+      Kenteken    : 
+
   >> 'C61'  (5x)
       Adres       : Maasmechelen
       Hulpdienst  : Brandweer
@@ -2910,7 +2932,7 @@
       Roepnummer  : C61
       Kenteken    : 
 
-  >> 'C62'  (4x)
+  >> 'C62'  (5x)
       Adres       : Maasmechelen
       Hulpdienst  : Brandweer
       Roepnummer  : C62
@@ -2923,6 +2945,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C62
       Kenteken    : 1-BGW-600
+      Adres       : Lokeren
+      Hulpdienst  : Brandweer
+      Roepnummer  : C62
+      Kenteken    : 1-NNP-563
       Adres       : Wavre
       Hulpdienst  : Brandweer
       Roepnummer  : C62
@@ -6358,7 +6384,7 @@
       Adres       : Dendermonde
       Hulpdienst  : Brandweer
       Roepnummer  : S36
-      Kenteken    : 1-JLH-220
+      Kenteken    : 1-JLG-675
 
   >> 'S4'  (2x)
       Adres       : Héliport
