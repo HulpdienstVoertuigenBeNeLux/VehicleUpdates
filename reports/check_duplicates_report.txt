@@ -8,7 +8,7 @@
   Region: NL
 ================================================================================
 
-  Records checked : 11,253  (of 16,307 total)
+  Records checked : 11,252  (of 16,306 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  10 value(s) affected
@@ -136,7 +136,7 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,816  (of 11,222 total)
+  Records checked : 7,818  (of 11,224 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  581 value(s) affected
@@ -234,7 +234,7 @@
       Adres       : Izegem
       Hulpdienst  : Ambulance
       Roepnummer  : 308000
-      Kenteken    : 
+      Kenteken    : 1-SEN-621
       Adres       : Roeselare
       Hulpdienst  : Ambulance
       Roepnummer  : 308000
@@ -4488,7 +4488,11 @@
       Roepnummer  : M01
       Kenteken    : 1-KBK-302
 
-  >> 'M1'  (3x)
+  >> 'M1'  (4x)
+      Adres       : Duffel
+      Hulpdienst  : Brandweer
+      Roepnummer  : M1
+      Kenteken    : 1-JKU-771
       Adres       : Mechelen
       Hulpdienst  : Brandweer
       Roepnummer  : M1

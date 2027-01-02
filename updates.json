@@ -673,6 +673,13 @@
         "Regio": "Antwerpen Zone - Rivierenland",
         "Description": "ONBEKEND DB-RK toegevoegd aan Berlaar",
         "Time": "02-01-2027 17:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": " LBA toegevoegd aan Brugge",
+        "Time": "02-01-2027 18:04:44"
       }
     ],
     "removed": [
@@ -1060,6 +1067,13 @@
         "Regio": "Antwerpen Zone - Kempen",
         "Description": " ZW verwijderd van Dessel",
         "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "NL",
+        "Hulpdienst": "Brandweer",
+        "Regio": "14 - Gooi en Vechtstreek (VRGV)",
+        "Description": "14-7163 SI verwijderd van Hilversum",
+        "Time": "02-01-2027 18:04:40"
       }
     ],
     "changed": [
@@ -1839,6 +1853,27 @@
         "Regio": "Limburg Zone - Zuid-West",
         "Description": "402000: Kenteken van '' naar '1-UAA-450' aangepast",
         "Time": "02-01-2027 17:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "West-Vlaanderen Zone - 1",
+        "Description": "S133: Kenteken van '1-NN-024' naar '1-NNN-024' aangepast",
+        "Time": "02-01-2027 18:04:44"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "521000: Kenteken van '' naar '1-SNE-179' aangepast",
+        "Time": "02-01-2027 18:04:44"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Waals-Brabant Zone - Brabant-Wallon",
+        "Description": "WAVRE 2: Kenteken van '' naar '1-SSA-951' aangepast",
+        "Time": "02-01-2027 18:04:44"
       }
     ]
   },

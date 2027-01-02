@@ -1,21 +1,21 @@
 ==========================================================================================
   Bezetting Check Report
 ==========================================================================================
-  Totaal records                   : 16307
-  Records met parsebare bezetting : 3378
-  Vergeleken met RDW               : 3158
+  Totaal records                   : 16306
+  Records met parsebare bezetting : 3377
+  Vergeleken met RDW               : 3157
   RDW data ontbreekt               : 220
   Onjuist geformatteerde bezetting: 0
   Buiten range (1-12)              : 0
-  Bezetting != RDW zitplaatsen     : 48
+  Bezetting != RDW zitplaatsen     : 47
   Bezetting > RDW zitplaatsen      : 21
-  RDW zitplaatsen > bezetting      : 27
+  RDW zitplaatsen > bezetting      : 26
 
 ------------------------------------------------------------------------------------------
   Verdeling bezetting
 ------------------------------------------------------------------------------------------
    1 personen : 10
-   2 personen : 131
+   2 personen : 130
    3 personen : 64
    4 personen : 148
    5 personen : 755
@@ -74,7 +74,6 @@
   06-7237      | 22-BNH-6   |         6 |             8
   13-9303      | X-069-GR   |         5 |             7
   14-2131      | 97-BZX-3   |         6 |             7
-  14-7163      | VG-112-R   |         2 |             3
   14-2301      | 77-TB-TT   |         2 |             7
   16-1200      | KB-165-R   |         8 |             9
   16-1800      | KF-666-G   |         8 |             9
