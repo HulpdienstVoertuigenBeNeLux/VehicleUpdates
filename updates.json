@@ -407,6 +407,76 @@
         "Regio": "Vlaams-Brabant Zone - Oost",
         "Description": "  toegevoegd aan Leuven",
         "Time": "02-01-2027 13:04:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " DW toegevoegd aan Lier",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " DW toegevoegd aan Nijlen",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "VX402 DAT toegevoegd aan Verviers",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "ARLON PIT toegevoegd aan Arlon",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "GEEN DB-RK toegevoegd aan Haacht",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "GEEN DB-RK toegevoegd aan Tienen",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": " RR-RK toegevoegd aan Brussel",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "22039 DB-RK toegevoegd aan Brussel",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "GEEN DB-RK toegevoegd aan Arlon",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "A80 ZW toegevoegd aan Brussel",
+        "Time": "02-01-2027 14:04:36"
       }
     ],
     "removed": [
@@ -731,6 +801,62 @@
         "Regio": "Oost-Vlaanderen Zone - Oost",
         "Description": "DENDERMONDE 2 ZW verwijderd van Dendermonde",
         "Time": "02-01-2027 12:03:46"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " DW verwijderd van Lier",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " DW verwijderd van Nijlen",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Waals-Brabant Zone - Brabant-Wallon",
+        "Description": "E63 LW 30 verwijderd van Wavre",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Vlaams-Brabant Zone - Oost",
+        "Description": "GEEN DB-RK verwijderd van Tienen",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "A60 TW verwijderd van Antwerpen-Noord",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "A80 HR verwijderd van Deurne",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "M23 SH verwijderd van Vilvoorde",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "K109 HA verwijderd van Marche-en-Famenne",
+        "Time": "02-01-2027 14:04:36"
       }
     ],
     "changed": [
@@ -1286,6 +1412,160 @@
         "Regio": "Vlaams-Brabant Zone - Oost",
         "Description": "ONBEKEND: Bijzonderheden van '' naar 'Regionaal voertuig' aangepast",
         "Time": "02-01-2027 13:04:16"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "E62: Adres van 'Lokeren' naar 'Wavre' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "E62: Afkorting van 'ELV' naar 'LW' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "E62: TypeVoertuig van 'Elevator' naar 'Ladderwagen' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "E62: Kenteken van '1-JLC-879' naar '2-BQB-171' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Oost-Vlaanderen Zone - Oost",
+        "Description": "E62: Bijzonderheden van 'Lengte: 30 meter.' naar 'Lengte: 32 meter.' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "VX401: Afkorting van 'DA' naar 'DAT' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Luik Zone - Vesdre-Hoëgne & Plateau",
+        "Description": "VX401: TypeVoertuig van 'Dienstauto' naar 'Dienstauto Terreinvaardig' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Antwerpen",
+        "Description": "ANTW VINCENTIUS: Kenteken van '' naar '2-EXE-128' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luik Zone - DG",
+        "Description": "806000: Kenteken van '' naar '2-DVF-579' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Luxemburg Zone - Luxemburg",
+        "Description": "901000: Kenteken van '' naar '2-DHX-709' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Waals-Brabant Zone - Brabant-Wallon",
+        "Description": "LA HULPE 7: Kenteken van '' naar '1-GAK-933' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Civiele Bescherming",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "0200: Kenteken van '' naar '1-HBZ-194' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Civiele Bescherming",
+        "Regio": "Luik Zone - IILE-SRI",
+        "Description": "8260: Kenteken van '' naar 'ONBEKEND' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Civiele Bescherming",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "2282: Kenteken van '' naar '1-XTA-547' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "21026: Afkorting van 'DB-RK' naar 'DA-RK' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Vlaams-Brabant Zone - West",
+        "Description": "21026: TypeVoertuig van 'Dienstbus Rode Kruis' naar 'Dienstauto Rode Kruis' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "'ONBEKEND' omgenummerd naar 'K109'",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "ONBEKEND: Afkorting van 'DB-RK' naar 'DA-RK' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "ONBEKEND: TypeVoertuig van 'Dienstbus Rode Kruis' naar 'Dienstauto Rode Kruis' aangepast",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "'' omgenummerd naar 'A60'",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Brussel Zone - Brussel",
+        "Description": "'' omgenummerd naar '23018'",
+        "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Luik Zone - DG",
+        "Description": "'ONBEKEND' omgenummerd naar 'M23'",
+        "Time": "02-01-2027 14:04:36"
       }
     ]
   },

@@ -136,10 +136,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,784  (of 11,190 total)
+  Records checked : 7,790  (of 11,196 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  576 value(s) affected
+  Duplicate Roepnummer  --  580 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (5x)
@@ -1398,6 +1398,16 @@
       Roepnummer  : A52
       Kenteken    : 2-EFY-196
 
+  >> 'A60'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A60
+      Kenteken    : 1-JHF-281
+      Adres       : Brussel
+      Hulpdienst  : Rode Kruis
+      Roepnummer  : A60
+      Kenteken    : 2-DRR-714
+
   >> 'A61'  (4x)
       Adres       : Lillo
       Hulpdienst  : Brandweer
@@ -1540,6 +1550,16 @@
       Roepnummer  : A77
       Kenteken    : 2-DDV-868
 
+  >> 'A80'  (2x)
+      Adres       : Deurne
+      Hulpdienst  : Brandweer
+      Roepnummer  : A80
+      Kenteken    : 1-JHJ-345
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A80
+      Kenteken    : 2-DDV-860
+
   >> 'A81'  (2x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
@@ -1648,7 +1668,7 @@
       Adres       : Antwerpen
       Hulpdienst  : Ambulance
       Roepnummer  : ANTW VINCENTIUS
-      Kenteken    : 
+      Kenteken    : 2-EXE-128
 
   >> 'ANTW ZUID'  (3x)
       Adres       : Antwerpen
@@ -3694,6 +3714,16 @@
       Roepnummer  : E61
       Kenteken    : 
 
+  >> 'E62'  (2x)
+      Adres       : Lokeren
+      Hulpdienst  : Brandweer
+      Roepnummer  : E62
+      Kenteken    : 1-JLC-879
+      Adres       : Wavre
+      Hulpdienst  : Brandweer
+      Roepnummer  : E62
+      Kenteken    : 2-BQB-171
+
   >> 'E7'  (2x)
       Adres       : VUB
       Hulpdienst  : Brandweer
@@ -3866,7 +3896,7 @@
       Roepnummer  : K107
       Kenteken    : 2-HEN-367
 
-  >> 'K109'  (2x)
+  >> 'K109'  (3x)
       Adres       : Brugge
       Hulpdienst  : Brandweer
       Roepnummer  : K109
@@ -3875,6 +3905,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : K109
       Kenteken    : 1-KGF-365
+      Adres       : Mechelen
+      Hulpdienst  : Rode Kruis
+      Roepnummer  : K109
+      Kenteken    : 2-DPH-278
 
   >> 'K437'  (2x)
       Adres       : Heule
@@ -4679,6 +4713,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : M22
       Kenteken    : 1-XWR-676
+
+  >> 'M23'  (2x)
+      Adres       : Vilvoorde
+      Hulpdienst  : Brandweer
+      Roepnummer  : M23
+      Kenteken    : 
+      Adres       : Bütgenbach
+      Hulpdienst  : Rode Kruis
+      Roepnummer  : M23
+      Kenteken    : 2-AUW-009
 
   >> 'M24'  (2x)
       Adres       : Londerzeel
