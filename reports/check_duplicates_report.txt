@@ -136,10 +136,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,825  (of 11,232 total)
+  Records checked : 7,825  (of 11,233 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  579 value(s) affected
+  Duplicate Roepnummer  --  580 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (4x)
@@ -150,7 +150,7 @@
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 1
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : 1
@@ -164,17 +164,21 @@
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 10
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Luik
       Hulpdienst  : Brandweer
       Roepnummer  : 10
       Kenteken    : 1-VLM-204
 
-  >> '2'  (3x)
+  >> '2'  (4x)
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : 2
+      Kenteken    : 1-TMK-853
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 2
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Sambreville
       Hulpdienst  : Brandweer
       Roepnummer  : 2
@@ -212,7 +216,7 @@
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 3
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Luik
       Hulpdienst  : Brandweer
       Roepnummer  : 3
@@ -232,7 +236,7 @@
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 4
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Brugge
       Hulpdienst  : Brandweer
       Roepnummer  : 4
@@ -300,7 +304,7 @@
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 5
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Luik
       Hulpdienst  : Brandweer
       Roepnummer  : 5
@@ -318,7 +322,7 @@
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 6
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Mons
       Hulpdienst  : Brandweer
       Roepnummer  : 6
@@ -382,7 +386,7 @@
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 9
-      Kenteken    : 
+      Kenteken    : GEEN
       Adres       : Luik
       Hulpdienst  : Brandweer
       Roepnummer  : 9
@@ -842,7 +846,7 @@
       Roepnummer  : A19
       Kenteken    : 1-JUF-910
 
-  >> 'A2'  (4x)
+  >> 'A2'  (5x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A2
@@ -851,6 +855,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A2
       Kenteken    : 1-JKZ-040
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : A2
+      Kenteken    : 1-JLA-864
       Adres       : Willebroek
       Hulpdienst  : Brandweer
       Roepnummer  : A2
@@ -2148,7 +2156,7 @@
       Roepnummer  : C06
       Kenteken    : 11267
 
-  >> 'C1'  (12x)
+  >> 'C1'  (13x)
       Adres       : Duffel
       Hulpdienst  : Brandweer
       Roepnummer  : C1
@@ -2157,6 +2165,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : C1
       Kenteken    : GEEN
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : C1
+      Kenteken    : 1-JLA-655
       Adres       : Tienen
       Hulpdienst  : Brandweer
       Roepnummer  : C1
@@ -3084,7 +3096,11 @@
       Roepnummer  : D01
       Kenteken    : 1-NXB-721
 
-  >> 'D1'  (2x)
+  >> 'D1'  (3x)
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : D1
+      Kenteken    : 1-JLB-209
       Adres       : Soignies
       Hulpdienst  : Brandweer
       Roepnummer  : D1
@@ -4686,6 +4702,16 @@
       Roepnummer  : M29
       Kenteken    : 
 
+  >> 'M3'  (2x)
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : M3
+      Kenteken    : 1-JLA-639
+      Adres       : Asse
+      Hulpdienst  : Brandweer
+      Roepnummer  : M3
+      Kenteken    : 1-JRP-537
+
   >> 'M30'  (2x)
       Adres       : Diest
       Hulpdienst  : Brandweer
@@ -5034,7 +5060,7 @@
       Adres       : Scherpenheuvel-Zichem
       Hulpdienst  : Brandweer
       Roepnummer  : P11
-      Kenteken    : 
+      Kenteken    : 1-KXY-940
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : P11
@@ -6084,11 +6110,15 @@
       Roepnummer  : S09
       Kenteken    : 1-KCV-188
 
-  >> 'S1'  (6x)
+  >> 'S1'  (7x)
       Adres       : Duffel
       Hulpdienst  : Brandweer
       Roepnummer  : S1
       Kenteken    : 1-JKU-782
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : S1
+      Kenteken    : 1-JLB-190
       Adres       : Vilvoorde
       Hulpdienst  : Brandweer
       Roepnummer  : S1
@@ -6514,7 +6544,11 @@
       Roepnummer  : S8
       Kenteken    : 
 
-  >> 'SH1'  (3x)
+  >> 'SH1'  (4x)
+      Adres       : Mechelen
+      Hulpdienst  : Brandweer
+      Roepnummer  : SH1
+      Kenteken    : 1-JLA-852
       Adres       : Ardooie
       Hulpdienst  : Brandweer
       Roepnummer  : SH1
