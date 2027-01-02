@@ -66293,6 +66293,27 @@
     "technisch_toegestane_maximum_aslast": "9300"
   },
   {
+    "kenteken": "BSVL06",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "aangedreven_as": "N",
+    "hefas": "N",
+    "plaatscode_as": "V",
+    "wettelijk_toegestane_maximum_aslast": "5700",
+    "technisch_toegestane_maximum_aslast": "5700"
+  },
+  {
+    "kenteken": "BSVL06",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "aangedreven_as": "J",
+    "hefas": "N",
+    "plaatscode_as": "A",
+    "weggedrag_code": "A",
+    "wettelijk_toegestane_maximum_aslast": "10500",
+    "technisch_toegestane_maximum_aslast": "10500"
+  },
+  {
     "kenteken": "BSBB19",
     "as_nummer": "1",
     "aantal_assen": "2",
@@ -85517,24 +85538,6 @@
     "technisch_toegestane_maximum_aslast": "1725"
   },
   {
-    "kenteken": "H485TD",
-    "as_nummer": "1",
-    "aantal_assen": "2",
-    "plaatscode_as": "V",
-    "spoorbreedte": "154",
-    "wettelijk_toegestane_maximum_aslast": "980",
-    "technisch_toegestane_maximum_aslast": "980"
-  },
-  {
-    "kenteken": "H485TD",
-    "as_nummer": "2",
-    "aantal_assen": "2",
-    "plaatscode_as": "A",
-    "spoorbreedte": "153",
-    "wettelijk_toegestane_maximum_aslast": "930",
-    "technisch_toegestane_maximum_aslast": "930"
-  },
-  {
     "kenteken": "H055PZ",
     "as_nummer": "1",
     "aantal_assen": "2",
@@ -86679,6 +86682,24 @@
   },
   {
     "kenteken": "H479TD",
+    "as_nummer": "2",
+    "aantal_assen": "2",
+    "plaatscode_as": "A",
+    "spoorbreedte": "153",
+    "wettelijk_toegestane_maximum_aslast": "930",
+    "technisch_toegestane_maximum_aslast": "930"
+  },
+  {
+    "kenteken": "H485TD",
+    "as_nummer": "1",
+    "aantal_assen": "2",
+    "plaatscode_as": "V",
+    "spoorbreedte": "154",
+    "wettelijk_toegestane_maximum_aslast": "980",
+    "technisch_toegestane_maximum_aslast": "980"
+  },
+  {
+    "kenteken": "H485TD",
     "as_nummer": "2",
     "aantal_assen": "2",
     "plaatscode_as": "A",
