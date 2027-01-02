@@ -547,6 +547,97 @@
         "Regio": "Limburg Zone - Zuid-West",
         "Description": "GEEN FR toegevoegd aan Heers",
         "Time": "02-01-2027 15:03:40"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " HZA toegevoegd aan Wommelgem",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " HZA toegevoegd aan Wommelgem",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " ELV toegevoegd aan Wommelgem",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " PM toegevoegd aan Wommelgem",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " PM toegevoegd aan Wommelgem",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " PM toegevoegd aan Wommelgem",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " HA toegevoegd aan Wommelgem",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": " CO toegevoegd aan Zoersel",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "BEERSE 2 ZW toegevoegd aan Beerse",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "KONTICH 3 ZW toegevoegd aan Kontich",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": " ZW toegevoegd aan Heist op den Berg",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "MECHELEN 1 ZW toegevoegd aan Mechelen",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "ONBEKEND AMBU-RK toegevoegd aan Berlaar",
+        "Time": "02-01-2027 16:04:34"
       }
     ],
     "removed": [
@@ -927,6 +1018,13 @@
         "Regio": "Luxemburg Zone - Luxemburg",
         "Description": "K109 HA verwijderd van Marche-en-Famenne",
         "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Kempen",
+        "Description": " ZW verwijderd van Dessel",
+        "Time": "02-01-2027 16:04:34"
       }
     ],
     "changed": [
@@ -1636,6 +1734,41 @@
         "Regio": "Luik Zone - DG",
         "Description": "'ONBEKEND' omgenummerd naar 'M23'",
         "Time": "02-01-2027 14:04:36"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Brandweer",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "T838: Kenteken van '' naar '1-YTA-735' aangepast",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Rivierenland",
+        "Description": "MECHELEN 2: Kenteken van '' naar '1-UWK-194' aangepast",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Limburg Zone - Zuid-West",
+        "Description": "TONGEREN: Kenteken van '' naar '1-VVJ-753' aangepast",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Ambulance",
+        "Regio": "Antwerpen Zone - Taxandria",
+        "Description": "'BEERSE' omgenummerd naar 'BEERSE 1'",
+        "Time": "02-01-2027 16:04:34"
+      },
+      {
+        "Land": "BE",
+        "Hulpdienst": "Rode Kruis",
+        "Regio": "Antwerpen Zone - Rand",
+        "Description": "'ONBEKEND' omgenummerd naar '21053'",
+        "Time": "02-01-2027 16:04:34"
       }
     ]
   },
