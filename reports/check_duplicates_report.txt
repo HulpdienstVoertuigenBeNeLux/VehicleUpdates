@@ -136,10 +136,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,809  (of 11,215 total)
+  Records checked : 7,816  (of 11,222 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  580 value(s) affected
+  Duplicate Roepnummer  --  581 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (5x)
@@ -2346,11 +2346,7 @@
       Roepnummer  : C11
       Kenteken    : 1-NXC-428
 
-  >> 'C12'  (10x)
-      Adres       : Geel
-      Hulpdienst  : Brandweer
-      Roepnummer  : C12
-      Kenteken    : 
+  >> 'C12'  (9x)
       Adres       : Bree
       Hulpdienst  : Brandweer
       Roepnummer  : C12
@@ -6069,6 +6065,16 @@
       Hulpdienst  : Brandweer
       Roepnummer  : R9
       Kenteken    : QAI-795
+
+  >> 'RA-SW'  (2x)
+      Adres       : Ranst
+      Hulpdienst  : Brandweer
+      Roepnummer  : RA-SW
+      Kenteken    : 1-HKP-677
+      Adres       : Ranst
+      Hulpdienst  : Brandweer
+      Roepnummer  : RA-SW
+      Kenteken    : 2-GCG-846
 
   >> 'S01'  (2x)
       Adres       : Lommel
