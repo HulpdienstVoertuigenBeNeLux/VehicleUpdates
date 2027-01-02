@@ -8,7 +8,7 @@
   Region: NL
 ================================================================================
 
-  Records checked : 11,253  (of 16,307 total)
+  Records checked : 11,252  (of 16,306 total)
 
 --------------------------------------------------------------------------------
   Duplicate Roepnummer  --  10 value(s) affected
@@ -136,10 +136,10 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,746  (of 11,176 total)
+  Records checked : 7,777  (of 11,183 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  558 value(s) affected
+  Duplicate Roepnummer  --  575 value(s) affected
 --------------------------------------------------------------------------------
 
   >> '1'  (5x)
@@ -508,17 +508,21 @@
       Roepnummer  : A101
       Kenteken    : 1-PJN-374
 
-  >> 'A102'  (2x)
+  >> 'A102'  (3x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A102
       Kenteken    : 1-RRV-986
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A102
+      Kenteken    : 2-DHX-314
       Adres       : Aubange
       Hulpdienst  : Ambulance
       Roepnummer  : A102
       Kenteken    : 2-GLV-509
 
-  >> 'A103'  (4x)
+  >> 'A103'  (5x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A103
@@ -527,6 +531,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A103
       Kenteken    : 1-JNB-710
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A103
+      Kenteken    : 2-DHX-330
       Adres       : Waremme
       Hulpdienst  : Ambulance
       Roepnummer  : A103
@@ -860,7 +868,17 @@
       Roepnummer  : A15
       Kenteken    : 2-FXU-632
 
-  >> 'A18'  (2x)
+  >> 'A17'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A17
+      Kenteken    : 1-GYJ-529
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A17
+      Kenteken    : 1-DML-844
+
+  >> 'A18'  (3x)
       Adres       : Lillo
       Hulpdienst  : Brandweer
       Roepnummer  : A18
@@ -869,6 +887,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A18
       Kenteken    : 
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A18
+      Kenteken    : 1-DUH-856
 
   >> 'A19'  (3x)
       Adres       : Antwerpen-Noord
@@ -884,7 +906,7 @@
       Roepnummer  : A19
       Kenteken    : 1-JUF-910
 
-  >> 'A2'  (3x)
+  >> 'A2'  (4x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A2
@@ -897,6 +919,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A2
       Kenteken    : 
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A2
+      Kenteken    : 166-CBM
 
   >> 'A201'  (3x)
       Adres       : Antwerpen-Noord
@@ -1038,7 +1064,7 @@
       Roepnummer  : A27
       Kenteken    : 1-HZE-971
 
-  >> 'A28'  (2x)
+  >> 'A28'  (3x)
       Adres       : Antwerpen-Centrum
       Hulpdienst  : Brandweer
       Roepnummer  : A28
@@ -1047,6 +1073,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A28
       Kenteken    : 1-JUJ-233
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A28
+      Kenteken    : 1-HZE-987
 
   >> 'A29'  (3x)
       Adres       : Wilrijk
@@ -1216,6 +1246,16 @@
       Roepnummer  : A36
       Kenteken    : 1-NLR-819
 
+  >> 'A37'  (2x)
+      Adres       : Bernissart
+      Hulpdienst  : Brandweer
+      Roepnummer  : A37
+      Kenteken    : 1-SSL-111
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A37
+      Kenteken    : 1-NLR-781
+
   >> 'A404'  (2x)
       Adres       : Poperinge
       Hulpdienst  : Brandweer
@@ -1254,7 +1294,7 @@
       Roepnummer  : A412
       Kenteken    : 2-ESC-595
 
-  >> 'A42'  (3x)
+  >> 'A42'  (4x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A42
@@ -1263,6 +1303,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A42
       Kenteken    : 1-KEH-835
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A42
+      Kenteken    : 1-YAN-986
       Adres       : Éghezée
       Hulpdienst  : Ambulance
       Roepnummer  : A42
@@ -1291,6 +1335,16 @@
       Hulpdienst  : Ambulance
       Roepnummer  : A46
       Kenteken    : 1-YXH-796
+
+  >> 'A49'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A49
+      Kenteken    : 2-GER-712
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A49
+      Kenteken    : 1-YXH-782
 
   >> 'A5'  (2x)
       Adres       : Antwerpen-Zuid
@@ -1336,7 +1390,7 @@
       Roepnummer  : A52
       Kenteken    : 2-EFY-196
 
-  >> 'A61'  (3x)
+  >> 'A61'  (4x)
       Adres       : Lillo
       Hulpdienst  : Brandweer
       Roepnummer  : A61
@@ -1349,6 +1403,10 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A61
       Kenteken    : 1-JUD-396
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A61
+      Kenteken    : 2-ATC-252
 
   >> 'A62'  (3x)
       Adres       : Linkeroever
@@ -1373,6 +1431,26 @@
       Hulpdienst  : Ambulance
       Roepnummer  : A64
       Kenteken    : 2-ATC-369
+
+  >> 'A66'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A66
+      Kenteken    : 1-JHF-548
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A66
+      Kenteken    : 2-BUW-248
+
+  >> 'A67'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A67
+      Kenteken    : 1-JHS-685
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A67
+      Kenteken    : 2-BVD-069
 
   >> 'A68'  (2x)
       Adres       : Antwerpen-Noord
@@ -1404,6 +1482,36 @@
       Roepnummer  : A71
       Kenteken    : 2-BKN-237
 
+  >> 'A73'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A73
+      Kenteken    : 2-GFS-388
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A73
+      Kenteken    : 2-CLX-446
+
+  >> 'A74'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A74
+      Kenteken    : 1-HKD-924
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A74
+      Kenteken    : 2-CLX-447
+
+  >> 'A75'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A75
+      Kenteken    : 2-FNH-844
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A75
+      Kenteken    : 2-CLX-450
+
   >> 'A76'  (2x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
@@ -1414,6 +1522,36 @@
       Roepnummer  : A76
       Kenteken    : 2-DDV-832
 
+  >> 'A77'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A77
+      Kenteken    : 1-JLD-902
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A77
+      Kenteken    : 2-DDV-868
+
+  >> 'A81'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A81
+      Kenteken    : 1-KNF-740
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A81
+      Kenteken    : 2-FBR-254
+
+  >> 'A83'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A83
+      Kenteken    : 1-LUX-922
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A83
+      Kenteken    : 2-FBR-270
+
   >> 'A84'  (2x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
@@ -1423,6 +1561,56 @@
       Hulpdienst  : Ambulance
       Roepnummer  : A84
       Kenteken    : 2-FBR-279
+
+  >> 'A86'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A86
+      Kenteken    : 1-LUX-847
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A86
+      Kenteken    : 2-HJN-927
+
+  >> 'A87'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A87
+      Kenteken    : 1-CMA-058
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A87
+      Kenteken    : 2-HJN-955
+
+  >> 'A88'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A88
+      Kenteken    : 1-CMA-045
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A88
+      Kenteken    : 2-HJN-966
+
+  >> 'A89'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A89
+      Kenteken    : 1-HBG-289
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A89
+      Kenteken    : 2-HJN-988
+
+  >> 'A90'  (2x)
+      Adres       : Antwerpen-Noord
+      Hulpdienst  : Brandweer
+      Roepnummer  : A90
+      Kenteken    : 2-GKF-629
+      Adres       : Brussel
+      Hulpdienst  : Ambulance
+      Roepnummer  : A90
+      Kenteken    : 2-HJP-001
 
   >> 'AND 1'  (2x)
       Adres       : Anderlecht
@@ -1472,7 +1660,7 @@
       Adres       : Zottegem
       Hulpdienst  : Brandweer
       Roepnummer  : AP1
-      Kenteken    : 
+      Kenteken    : 1-CYP-426
       Adres       : Aarsele
       Hulpdienst  : Brandweer
       Roepnummer  : AP1
@@ -3584,7 +3772,7 @@
       Adres       : Zottegem
       Hulpdienst  : Brandweer
       Roepnummer  : H2
-      Kenteken    : 
+      Kenteken    : 1-JPG-105
 
   >> 'HA1'  (2x)
       Adres       : Ardooie
@@ -5222,7 +5410,7 @@
       Adres       : Héliport
       Hulpdienst  : Brandweer
       Roepnummer  : P35
-      Kenteken    : YXD-770
+      Kenteken    : VXD-770
 
   >> 'P36'  (3x)
       Adres       : Halle
@@ -7532,11 +7720,7 @@
       Roepnummer  : VP643
       Kenteken    : 1-XMN-546
 
-  >> 'Z11'  (3x)
-      Adres       : Hasselt
-      Hulpdienst  : Ambulance
-      Roepnummer  : Z11
-      Kenteken    : 1-JSB-084
+  >> 'Z11'  (2x)
       Adres       : Genk
       Hulpdienst  : Ambulance
       Roepnummer  : Z11
@@ -7573,6 +7757,16 @@
       Hulpdienst  : Ambulance
       Roepnummer  : Z13
       Kenteken    : 1-JSD-080
+
+  >> 'Z22'  (2x)
+      Adres       : Hasselt
+      Hulpdienst  : Ambulance
+      Roepnummer  : Z22
+      Kenteken    : 2-JHA-287
+      Adres       : Landen
+      Hulpdienst  : Ambulance
+      Roepnummer  : Z22
+      Kenteken    : 1-VGX-597
 
 --------------------------------------------------------------------------------
   Duplicate Kenteken  --  1 value(s) affected
