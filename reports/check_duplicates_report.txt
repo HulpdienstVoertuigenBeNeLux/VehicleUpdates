@@ -136,17 +136,13 @@
   Region: BE
 ================================================================================
 
-  Records checked : 7,818  (of 11,224 total)
+  Records checked : 7,825  (of 11,232 total)
 
 --------------------------------------------------------------------------------
-  Duplicate Roepnummer  --  581 value(s) affected
+  Duplicate Roepnummer  --  579 value(s) affected
 --------------------------------------------------------------------------------
 
-  >> '1'  (5x)
-      Adres       : Zoersel
-      Hulpdienst  : Brandweer
-      Roepnummer  : 1
-      Kenteken    : 
+  >> '1'  (4x)
       Adres       : Balen
       Hulpdienst  : Brandweer
       Roepnummer  : 1
@@ -174,11 +170,7 @@
       Roepnummer  : 10
       Kenteken    : 1-VLM-204
 
-  >> '2'  (4x)
-      Adres       : St-Antonius
-      Hulpdienst  : Brandweer
-      Roepnummer  : 2
-      Kenteken    : 
+  >> '2'  (3x)
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 2
@@ -212,11 +204,7 @@
       Roepnummer  : 205000
       Kenteken    : 2-BQR-790
 
-  >> '3'  (4x)
-      Adres       : Zoersel
-      Hulpdienst  : Brandweer
-      Roepnummer  : 3
-      Kenteken    : 
+  >> '3'  (3x)
       Adres       : Lokeren
       Hulpdienst  : Brandweer
       Roepnummer  : 3
@@ -240,11 +228,7 @@
       Roepnummer  : 308000
       Kenteken    : 
 
-  >> '4'  (5x)
-      Adres       : Zoersel
-      Hulpdienst  : Brandweer
-      Roepnummer  : 4
-      Kenteken    : 
+  >> '4'  (4x)
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 4
@@ -312,11 +296,7 @@
       Roepnummer  : 469401
       Kenteken    : 1-JUT-741
 
-  >> '5'  (4x)
-      Adres       : Zoersel
-      Hulpdienst  : Brandweer
-      Roepnummer  : 5
-      Kenteken    : 
+  >> '5'  (3x)
       Adres       : Wetteren
       Hulpdienst  : Brandweer
       Roepnummer  : 5
@@ -374,26 +354,6 @@
       Roepnummer  : 604000
       Kenteken    : 
 
-  >> '7'  (2x)
-      Adres       : St-Antonius
-      Hulpdienst  : Brandweer
-      Roepnummer  : 7
-      Kenteken    : 
-      Adres       : Wetteren
-      Hulpdienst  : Brandweer
-      Roepnummer  : 7
-      Kenteken    : 
-
-  >> '8'  (2x)
-      Adres       : Zoersel
-      Hulpdienst  : Brandweer
-      Roepnummer  : 8
-      Kenteken    : 
-      Adres       : Wetteren
-      Hulpdienst  : Brandweer
-      Roepnummer  : 8
-      Kenteken    : 
-
   >> '803000'  (2x)
       Adres       : Seraing
       Hulpdienst  : Ambulance
@@ -414,12 +374,8 @@
       Roepnummer  : 804000
       Kenteken    : 
 
-  >> '9'  (4x)
+  >> '9'  (3x)
       Adres       : Schilde
-      Hulpdienst  : Brandweer
-      Roepnummer  : 9
-      Kenteken    : 
-      Adres       : Zoersel
       Hulpdienst  : Brandweer
       Roepnummer  : 9
       Kenteken    : 
@@ -886,7 +842,7 @@
       Roepnummer  : A19
       Kenteken    : 1-JUF-910
 
-  >> 'A2'  (5x)
+  >> 'A2'  (4x)
       Adres       : Antwerpen-Noord
       Hulpdienst  : Brandweer
       Roepnummer  : A2
@@ -899,10 +855,6 @@
       Hulpdienst  : Brandweer
       Roepnummer  : A2
       Kenteken    : 1-JKV-702
-      Adres       : Zoersel
-      Hulpdienst  : Brandweer
-      Roepnummer  : A2
-      Kenteken    : 
       Adres       : Brussel
       Hulpdienst  : Ambulance
       Roepnummer  : A2
@@ -1862,7 +1814,7 @@
       Adres       : Sint-Job-in-'t-Goor
       Hulpdienst  : Brandweer
       Roepnummer  : B11
-      Kenteken    : 
+      Kenteken    : 1-NHV-076
       Adres       : Bree
       Hulpdienst  : Brandweer
       Roepnummer  : B11
